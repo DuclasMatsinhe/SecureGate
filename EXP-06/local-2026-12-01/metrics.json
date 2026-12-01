@@ -1,0 +1,89 @@
+{
+  "mutants": 1560,
+  "by_arm": {
+    "All operators": {
+      "S0": {
+        "n": 1560,
+        "ACCEPTED_SAME": 1271,
+        "ACCEPTED_CHANGED": 289,
+        "silent_pass": 10
+      },
+      "S1": {
+        "n": 1560,
+        "DETECTED": 648,
+        "ACCEPTED_SAME": 863,
+        "ACCEPTED_CHANGED": 49,
+        "silent_pass": 3
+      },
+      "S2": {
+        "n": 1560,
+        "DETECTED": 738,
+        "ACCEPTED_SAME": 784,
+        "ACCEPTED_CHANGED": 38,
+        "silent_pass": 0
+      },
+      "S3": {
+        "n": 1560,
+        "DETECTED": 738,
+        "ACCEPTED_SAME": 784,
+        "ACCEPTED_CHANGED": 38,
+        "silent_pass": 0
+      }
+    },
+    "Byte-level operators": {
+      "S0": {
+        "n": 859,
+        "ACCEPTED_SAME": 632,
+        "ACCEPTED_CHANGED": 227,
+        "silent_pass": 10
+      },
+      "S1": {
+        "n": 859,
+        "DETECTED": 588,
+        "ACCEPTED_SAME": 271,
+        "silent_pass": 0
+      },
+      "S2": {
+        "n": 859,
+        "DETECTED": 604,
+        "ACCEPTED_SAME": 255,
+        "silent_pass": 0
+      },
+      "S3": {
+        "n": 859,
+        "DETECTED": 604,
+        "ACCEPTED_SAME": 255,
+        "silent_pass": 0
+      }
+    },
+    "Structure-level operators (valid JSON)": {
+      "S0": {
+        "n": 701,
+        "ACCEPTED_SAME": 639,
+        "ACCEPTED_CHANGED": 62,
+        "silent_pass": 0
+      },
+      "S1": {
+        "n": 701,
+        "ACCEPTED_SAME": 592,
+        "DETECTED": 60,
+        "ACCEPTED_CHANGED": 49,
+        "silent_pass": 3
+      },
+      "S2": {
+        "n": 701,
+        "DETECTED": 134,
+        "ACCEPTED_SAME": 529,
+        "ACCEPTED_CHANGED": 38,
+        "silent_pass": 0
+      },
+      "S3": {
+        "n": 701,
+        "DETECTED": 134,
+        "ACCEPTED_SAME": 529,
+        "ACCEPTED_CHANGED": 38,
+        "silent_pass": 0
+      }
+    }
+  }
+}
