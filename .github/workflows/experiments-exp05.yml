@@ -1,0 +1,180 @@
+# EXP-05 (realistic rules) and the Python 2 parse probe. Runs SecureGate_Project/experiments/
+# EXP-05-realistic-rules/realistic.py with the pinned scanners and a copy of the public Semgrep
+# p/python pack downloaded once per workflow run and pinned by SHA-256. No faults are injected.
+# Runs only when the semester8-exp05-run branch is pushed (or by manual dispatch). Results are added
+# as a new folder under EXP-05/ on semester8-exp02-results; nothing is overwritten or force-pushed.
+name: experiments-exp05
+
+on:
+  push:
+    branches: [semester8-exp05-run]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: exp05
+  cancel-in-progress: false
+
+env:
+  PYTHON_VERSION: "3.13"
+  SEMGREP_VERSION: "1.180.0"
+  PIP_AUDIT_VERSION: "2.10.1"
+  GITLEAKS_VERSION: "8.30.1"
+  GITLEAKS_SHA256: "551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb"
+  EXP: SecureGate_Project/experiments/EXP-05-realistic-rules
+  RESULTS_BRANCH: semester8-exp02-results
+
+jobs:
+  rules:
+    name: Pin the p/python rule pack
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Download p/python once for the whole run
+        run: |
+          set -euo pipefail
+          mkdir -p rules
+          curl -sSfL -o rules/p_python.yml "https://semgrep.dev/c/p/python"
+          head -c 200 rules/p_python.yml
+          grep -q '^rules:' rules/p_python.yml || { echo "download is not a Semgrep rules file"; exit 1; }
+          sha256sum rules/p_python.yml | tee rules/p_python.sha256
+          echo "rules in pack: $(grep -c '^- id:\|^  - id:' rules/p_python.yml || true)"
+      - name: Upload rules
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: exp05-rules
+          path: rules/
+          retention-days: 90
+
+  run:
+    name: ${{ matrix.shard == 'probe' && 'Python 2 probe' || format('project {0}', matrix.shard) }}
+    needs: rules
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: ["probe", "1/13", "2/13", "3/13", "4/13", "5/13", "6/13", "7/13", "8/13", "9/13", "10/13", "11/13", "12/13", "13/13"]
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+
+      - name: Install pinned scanners and test dependencies
+        run: |
+          set -euo pipefail
+          python -m pip install --quiet -r requirements-dev.txt
+          python -m venv "$RUNNER_TEMP/scanners"
+          "$RUNNER_TEMP/scanners/bin/pip" install --quiet "semgrep==${SEMGREP_VERSION}" "pip-audit==${PIP_AUDIT_VERSION}"
+          curl -sSfL -o "$RUNNER_TEMP/gitleaks.tgz" \
+            "https://github.com/gitleaks/gitleaks/releases/download/v${GITLEAKS_VERSION}/gitleaks_${GITLEAKS_VERSION}_linux_x64.tar.gz"
+          echo "${GITLEAKS_SHA256}  $RUNNER_TEMP/gitleaks.tgz" | sha256sum -c -
+          mkdir -p "$RUNNER_TEMP/bin" && tar -xzf "$RUNNER_TEMP/gitleaks.tgz" -C "$RUNNER_TEMP/bin" gitleaks
+          for t in semgrep pysemgrep pip-audit; do
+            if [ -e "$RUNNER_TEMP/scanners/bin/$t" ]; then ln -s "$RUNNER_TEMP/scanners/bin/$t" "$RUNNER_TEMP/bin/$t"; fi
+          done
+          echo "$RUNNER_TEMP/bin" >> "$GITHUB_PATH"
+
+      - name: Download rules
+        uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7.0.0
+        with:
+          name: exp05-rules
+          path: rules
+
+      - name: Run
+        id: harness
+        env:
+          SHARD: ${{ matrix.shard }}
+        run: |
+          set -euo pipefail
+          sha256sum -c rules/p_python.sha256
+          if [ "$SHARD" = "probe" ]; then
+            name="probe"
+            echo "name=$name" >> "$GITHUB_OUTPUT"
+            python "$EXP/realistic.py" probe --rules rules/p_python.yml --out "shards/$name" 2>&1 | tee "$RUNNER_TEMP/$name.log"
+          else
+            name="X-$(echo "$SHARD" | cut -d/ -f1)"
+            echo "name=$name" >> "$GITHUB_OUTPUT"
+            python "$EXP/realistic.py" run --rules rules/p_python.yml --shard "$SHARD" --reps 3 --out "shards/$name" 2>&1 \
+              | tee "$RUNNER_TEMP/$name.log"
+          fi
+
+      - name: Check that no synthetic token is stored, then pack
+        if: always() && steps.harness.outputs.name != ''
+        env:
+          SHARD_NAME: ${{ steps.harness.outputs.name }}
+        run: |
+          set -euo pipefail
+          d="shards/$SHARD_NAME"
+          mkdir -p "$d" && cp "$RUNNER_TEMP/$SHARD_NAME.log" "$d/harness.log" || true
+          if grep -rEl 'ghp_[A-Za-z0-9]{36}|AKIA[A-Z0-9]{16}' "$d"; then echo "unredacted token found"; exit 1; fi
+          for sub in runs recordings gate; do
+            if [ -d "$d/$sub" ]; then tar -czf "$d/$sub.tar.gz" -C "$d" "$sub" && rm -rf "${d:?}/$sub"; fi
+          done
+
+      - name: Upload shard
+        if: always() && steps.harness.outputs.name != ''
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: exp05-shard-${{ steps.harness.outputs.name }}
+          path: shards/
+          retention-days: 90
+
+  collect:
+    needs: run
+    if: always()
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: write   # only to add results to the separate results branch
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+
+      - name: Download shards and rules
+        uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7.0.0
+        with:
+          pattern: exp05-*
+          path: downloaded
+
+      - name: Analyse
+        run: |
+          set -euo pipefail
+          mkdir -p results
+          cp -r downloaded/. results/
+          python "$EXP/analyse.py" results --out results/analysis
+          {
+            echo "EXP-05 workflow run $GITHUB_RUN_ID, commit $GITHUB_SHA, $(date -u +%FT%TZ)."
+            echo "X = real pinned binaries, p/python rule pack, thirteen real projects, no injected faults."
+          } > results/README.md
+          for f in results/*/*/errors.txt; do [ -e "$f" ] && { echo "== $f"; cat "$f"; } >> results/README.md; done
+          cat results/README.md results/analysis/summary.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Add results to the results branch (new folder, no force push)
+        run: |
+          set -euo pipefail
+          dest="EXP-05/run-${GITHUB_RUN_ID}"
+          mv results /tmp/results
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch -q origin "$RESULTS_BRANCH" && git checkout -q -B "$RESULTS_BRANCH" FETCH_HEAD
+          test ! -e "$dest" || { echo "$dest already exists"; exit 1; }
+          mkdir -p "$dest" && cp -r /tmp/results/. "$dest/"
+          git add "$dest"
+          git commit -q -m "EXP-05 results, run $GITHUB_RUN_ID [skip ci]"
+          git push -q origin "$RESULTS_BRANCH"
