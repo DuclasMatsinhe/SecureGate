@@ -1,0 +1,6008 @@
+{
+ "query": "semgrep path:.github/workflows language:YAML",
+ "total_count": 22848,
+ "retrieved": 1000,
+ "date_utc": "2026-12-01T04:20:51Z",
+ "items": [
+  {
+   "repo": "rtk-ai/rtk",
+   "path": ".github/workflows/ci.yml",
+   "sha": "0f089b482c58921d95ee2702f4c43bce249479d5",
+   "fork": false
+  },
+  {
+   "repo": "cloud-custodian/cloud-custodian",
+   "path": ".github/workflows/ci.yml",
+   "sha": "979543db29c813c87b83e47c5ee05fb02b76ce13",
+   "fork": false
+  },
+  {
+   "repo": "Dictionarry-Hub/profilarr",
+   "path": ".github/workflows/ci.yml",
+   "sha": "89d5c8283be284bfca05b7f170cea6759b4c8292",
+   "fork": false
+  },
+  {
+   "repo": "onflow/cadence",
+   "path": ".github/workflows/ci.yml",
+   "sha": "8f53b3f207a85093cfbc4cadadd71156d7854513",
+   "fork": false
+  },
+  {
+   "repo": "johannesjo/parallel-code",
+   "path": ".github/workflows/ci.yml",
+   "sha": "d3cc4a8952c70126bcfc7016a7b7fe723a9629e7",
+   "fork": false
+  },
+  {
+   "repo": "razorpay/alohomora",
+   "path": ".github/workflows/ci.yml",
+   "sha": "4715c1c41a9bc58d3f0eeb131adb85b01a436951",
+   "fork": false
+  },
+  {
+   "repo": "sparklabx/drawio-ai-kit",
+   "path": ".github/workflows/ci.yml",
+   "sha": "6922cf8e14f2fdd8d9e37544830af0550fec8afe",
+   "fork": false
+  },
+  {
+   "repo": "seyimusibau-cyber/hardenerAi",
+   "path": ".github/workflows/ci.yml",
+   "sha": "448f84c3954e73d0df6e502639dd0bc77bee832b",
+   "fork": false
+  },
+  {
+   "repo": "shukiv/jabali-panel",
+   "path": ".github/workflows/ci.yml",
+   "sha": "c05cc7142c7f0bea63affc9414b90113564520cc",
+   "fork": false
+  },
+  {
+   "repo": "mschwager/route-detect",
+   "path": ".github/workflows/ci.yml",
+   "sha": "bc22d5ab125be59d36ae221acd8cf7c991fbe199",
+   "fork": false
+  },
+  {
+   "repo": "Yakifo/amqtt",
+   "path": ".github/workflows/ci.yml",
+   "sha": "1c1175e743c541e6dbd968075df276eff0c91a34",
+   "fork": false
+  },
+  {
+   "repo": "0sec-labs/foxguard",
+   "path": ".github/workflows/ci.yml",
+   "sha": "d51f12364c04732c150b6d1b986019269dc1b5f5",
+   "fork": false
+  },
+  {
+   "repo": "hmcts/civil-service",
+   "path": ".github/workflows/ci.yml",
+   "sha": "190fe451d7dac1a499e9786c4a4921c6ebab0872",
+   "fork": false
+  },
+  {
+   "repo": "tufantunc/ssh-mcp",
+   "path": ".github/workflows/ci.yml",
+   "sha": "360a47d370353340f63488ec6e704921e8250b2e",
+   "fork": false
+  },
+  {
+   "repo": "cosanlab/nltools",
+   "path": ".github/workflows/ci.yml",
+   "sha": "012897ff7757d82e9d7251e66bd993354a95e3a0",
+   "fork": false
+  },
+  {
+   "repo": "TikiTribe/claude-secure-coding-rules",
+   "path": ".github/workflows/ci.yml",
+   "sha": "61bb19aa9c12d73b2ca782c491ca1520581f41df",
+   "fork": false
+  },
+  {
+   "repo": "samihalawa/email-smtp-imap-mcp",
+   "path": ".github/workflows/ci.yml",
+   "sha": "99b08eacbdd81b9709b417cd4d853bb8a24d845d",
+   "fork": false
+  },
+  {
+   "repo": "hmcts/civil-citizen-ui",
+   "path": ".github/workflows/ci.yml",
+   "sha": "ccd6cda4c79e0f0c81baaa75a185369a8f6dcded",
+   "fork": false
+  },
+  {
+   "repo": "ianchesal/dotfiles",
+   "path": ".github/workflows/ci.yml",
+   "sha": "590fbb5d17fb4b3fe5696a0500c3c719df08e992",
+   "fork": false
+  },
+  {
+   "repo": "mymi14s/frappe_paystack",
+   "path": ".github/workflows/ci.yml",
+   "sha": "faf426da802fbd76c00bfdb42687b8dc13cb4f7d",
+   "fork": false
+  },
+  {
+   "repo": "samjoshuadud/waylandar",
+   "path": ".github/workflows/ci.yml",
+   "sha": "517466611e773aeed7eaea8e31ce3237b03b52e3",
+   "fork": false
+  },
+  {
+   "repo": "BlkLeg/CircuitBreaker",
+   "path": ".github/workflows/ci.yml",
+   "sha": "03305035db5a46d23c89a259adcc319a05f837e3",
+   "fork": false
+  },
+  {
+   "repo": "dtbaker/ucm",
+   "path": ".github/workflows/ci.yml",
+   "sha": "6eee593e982999976e02b57fca783c03b7ee4e1b",
+   "fork": false
+  },
+  {
+   "repo": "rxdt/loopgate_harness",
+   "path": ".github/workflows/ci.yml",
+   "sha": "c4ee0e3e6cc62ea818d2d98f82d26c09605e1442",
+   "fork": false
+  },
+  {
+   "repo": "sis-factory/sis-factory",
+   "path": ".github/workflows/ci.yml",
+   "sha": "fd3e0fd8467f885ff446e99efcdb55b2af87b04f",
+   "fork": false
+  },
+  {
+   "repo": "frappe/taxjar_integration",
+   "path": ".github/workflows/ci.yml",
+   "sha": "8445a56d4585deb23af3c1f75d3fc3ba7af0b4d7",
+   "fork": false
+  },
+  {
+   "repo": "Coucoudb/OctoScan",
+   "path": ".github/workflows/ci.yml",
+   "sha": "bb227c646f18629edacc1b70f804313eb2545e2a",
+   "fork": false
+  },
+  {
+   "repo": "theexperiencecompany/gaia",
+   "path": ".github/workflows/ci.yml",
+   "sha": "1dec45a35a4aec6070b8f803cf69889e4933ab77",
+   "fork": false
+  },
+  {
+   "repo": "Doezer/Questarr",
+   "path": ".github/workflows/ci.yml",
+   "sha": "a6e2c6ea319c531ca80e34e07978ed9cea24d8db",
+   "fork": false
+  },
+  {
+   "repo": "komuw/ote",
+   "path": ".github/workflows/ci.yml",
+   "sha": "05db772cc6386082a60fa3c5a0a35140ac458517",
+   "fork": false
+  },
+  {
+   "repo": "aegis-boot/aegis-boot",
+   "path": ".github/workflows/ci.yml",
+   "sha": "c95338afaee362edbafb0c40fce4af058ac44851",
+   "fork": false
+  },
+  {
+   "repo": "cjrh/deadpool",
+   "path": ".github/workflows/ci.yml",
+   "sha": "857e3969794b2271214c36d7260139ba3e3ab053",
+   "fork": false
+  },
+  {
+   "repo": "dreamiurg/claude-mountaineering-skills",
+   "path": ".github/workflows/ci.yml",
+   "sha": "f089ceeb28c6e31893c69f4b06b31eceb9a78d55",
+   "fork": false
+  },
+  {
+   "repo": "irvanmalik48/realm",
+   "path": ".github/workflows/ci.yml",
+   "sha": "4a1fee5e2acf0d11c0f453fb00accfc0af8131ce",
+   "fork": false
+  },
+  {
+   "repo": "invidian/terraform-provider-gpg",
+   "path": ".github/workflows/ci.yml",
+   "sha": "f77a2a9e2d9b06af751f4ad35fea27344b894376",
+   "fork": false
+  },
+  {
+   "repo": "one-covenant/basilica",
+   "path": ".github/workflows/ci.yml",
+   "sha": "3d8378f67a5b69719a37fec91f6785552bb86f9a",
+   "fork": false
+  },
+  {
+   "repo": "wkd09/modern-java-guidance",
+   "path": ".github/workflows/ci.yml",
+   "sha": "91aa6f1ae940f3c0e4554acdaaedb7d47b77b722",
+   "fork": false
+  },
+  {
+   "repo": "itsystematic/optima_zatca",
+   "path": ".github/workflows/ci.yml",
+   "sha": "ef7f24dc9717be511c989f91c9a546a698bc2508",
+   "fork": false
+  },
+  {
+   "repo": "mywikis/CrawlerProtection",
+   "path": ".github/workflows/ci.yml",
+   "sha": "d85f63769e3435476cb4116dcce2d6d3c056cb67",
+   "fork": false
+  },
+  {
+   "repo": "Root0ne/Malspark",
+   "path": ".github/workflows/ci.yml",
+   "sha": "c260c67c007bef07d092384e1fc4dad4f64d34fe",
+   "fork": false
+  },
+  {
+   "repo": "troylar/devsync",
+   "path": ".github/workflows/ci.yml",
+   "sha": "7dba4684dfd2aa3c419df20338c3da713d7540fc",
+   "fork": false
+  },
+  {
+   "repo": "chad-loder/pyhaul",
+   "path": ".github/workflows/ci.yml",
+   "sha": "a2dd965a99e3f98f1258a4d179f10900b4532b41",
+   "fork": false
+  },
+  {
+   "repo": "chris-armstrong/ocgtk",
+   "path": ".github/workflows/ci.yml",
+   "sha": "5e46543f1495d3120200f5f7155389e42836b185",
+   "fork": false
+  },
+  {
+   "repo": "fulviofreitas/eero-ui",
+   "path": ".github/workflows/ci.yml",
+   "sha": "d63fec7ee2a9b768b6f09bd0f52902da8b372be1",
+   "fork": false
+  },
+  {
+   "repo": "grcengineering/OCEAN",
+   "path": ".github/workflows/ci.yml",
+   "sha": "5bc25cf28d76ef24ac218574972c0b2c8f752700",
+   "fork": false
+  },
+  {
+   "repo": "Sengtocxoen/sast-mcp",
+   "path": ".github/workflows/ci.yml",
+   "sha": "65418101065ab4a01db810fa6dd147b0cda7be0d",
+   "fork": false
+  },
+  {
+   "repo": "crmmc/grokforge",
+   "path": ".github/workflows/ci.yml",
+   "sha": "d45962dd6881ffb63277203da7edd48b9d2c0efd",
+   "fork": false
+  },
+  {
+   "repo": "mattrobinsonsre/bamf",
+   "path": ".github/workflows/ci.yml",
+   "sha": "a6dd3f47b5be67c67b85a4aa6f20e76017e4ce22",
+   "fork": false
+  },
+  {
+   "repo": "deathlabs/emu",
+   "path": ".github/workflows/ci.yml",
+   "sha": "310b3e1bc2b41797f460f74d798ad85fe77f4cc5",
+   "fork": false
+  },
+  {
+   "repo": "stimm-ai/stimm",
+   "path": ".github/workflows/ci.yml",
+   "sha": "3c254209b1857aae628e9b94a306775a21d1c59b",
+   "fork": false
+  },
+  {
+   "repo": "allsmog/vuln-scout",
+   "path": ".github/workflows/ci.yml",
+   "sha": "f37ea1a5fa084cbbc264d78adfa623fb2ba3e327",
+   "fork": false
+  },
+  {
+   "repo": "vtmocanu/uzi",
+   "path": ".github/workflows/ci.yml",
+   "sha": "553cbb19510c95694afea2c23de4aa16a8758021",
+   "fork": false
+  },
+  {
+   "repo": "moabualruz/crispy-tivi",
+   "path": ".github/workflows/ci.yml",
+   "sha": "33cb6b1d292ba583d7115333eab7c48195ec5724",
+   "fork": false
+  },
+  {
+   "repo": "skygazer42/pyimgano",
+   "path": ".github/workflows/ci.yml",
+   "sha": "006356c597368b860fafcce7212425f8802b7cb8",
+   "fork": false
+  },
+  {
+   "repo": "sachafaust/critique",
+   "path": ".github/workflows/ci.yml",
+   "sha": "3cb73617dcc49f49492f0211a3fd823bb188c375",
+   "fork": false
+  },
+  {
+   "repo": "Consensys/ask-o11y-plugin",
+   "path": ".github/workflows/ci.yml",
+   "sha": "ba3c40443f69fdad8f6469dc54b68a03add2bf40",
+   "fork": false
+  },
+  {
+   "repo": "leonamvasquez/terraview",
+   "path": ".github/workflows/ci.yml",
+   "sha": "067b9a6c7401e57859cdbccee7d014ff731d3625",
+   "fork": false
+  },
+  {
+   "repo": "joshuafuller/beacon",
+   "path": ".github/workflows/ci.yml",
+   "sha": "56c4540e39cdcf85d7c3de53e7c3132a72752cc1",
+   "fork": false
+  },
+  {
+   "repo": "BrightLeaf-Digital/asana-client",
+   "path": ".github/workflows/ci.yml",
+   "sha": "911ec06b123a3bf4d36ab128a66b880089b1fddc",
+   "fork": false
+  },
+  {
+   "repo": "GlobalEmergency/ResponseGrid",
+   "path": ".github/workflows/ci.yml",
+   "sha": "072538d0c87617ab9110e5e328b83a68397a5e07",
+   "fork": false
+  },
+  {
+   "repo": "sh-cho/idt",
+   "path": ".github/workflows/ci.yml",
+   "sha": "4a2f2f7634c4f70a3e3fbd84744690b0d7559d8e",
+   "fork": false
+  },
+  {
+   "repo": "physics91/openrouter-mcp",
+   "path": ".github/workflows/ci.yml",
+   "sha": "17bb1f697dcf71cbfb1622a9a2ea12ec9c5b1c31",
+   "fork": false
+  },
+  {
+   "repo": "harbr-hq/harbr-app",
+   "path": ".github/workflows/ci.yml",
+   "sha": "6ca0cdf50b8f7333f266bf4a3feae8f83ca81cf2",
+   "fork": false
+  },
+  {
+   "repo": "schmitthub/clawker",
+   "path": ".github/workflows/pr.yml",
+   "sha": "688ecdac8d57202aba42dce9dd9ded306ae1f03d",
+   "fork": false
+  },
+  {
+   "repo": "Docker-Hunterpedia/Helpdock",
+   "path": ".github/workflows/ci.yml",
+   "sha": "c52c349881c2dfa119820a32b5a9129c87aec4b2",
+   "fork": false
+  },
+  {
+   "repo": "Workiva/gha-security-scanner",
+   "path": ".github/workflows/ci.yml",
+   "sha": "04bdce38ea757ede33bc389ebbef3b0f79e12ece",
+   "fork": false
+  },
+  {
+   "repo": "3rg0n/thlibo",
+   "path": ".github/workflows/ci.yml",
+   "sha": "02f027d903f09a57526a56ccad7dc74916799de0",
+   "fork": false
+  },
+  {
+   "repo": "AlessandroFare/fluxychat",
+   "path": ".github/workflows/ci.yml",
+   "sha": "ec45d83ce5bafd7e5fdf82d1fa5b5c1da73d58c1",
+   "fork": false
+  },
+  {
+   "repo": "arunrajiah/odoopilot",
+   "path": ".github/workflows/ci.yml",
+   "sha": "adae58a75c4ac57a29180389046104b77149fb1e",
+   "fork": false
+  },
+  {
+   "repo": "sarapil/frappe_visual",
+   "path": ".github/workflows/ci.yml",
+   "sha": "a6ced3a44325a848b0eeec00f2fd0895b9c36682",
+   "fork": false
+  },
+  {
+   "repo": "silvertakana/worldwideview-marketplace",
+   "path": ".github/workflows/ci.yml",
+   "sha": "73f8c194d47c9b8a7401718491ae743f61c15b67",
+   "fork": false
+  },
+  {
+   "repo": "theMiddleBlue/vibegate",
+   "path": ".github/workflows/ci.yml",
+   "sha": "8740a9a8e4abb90b84bee027643b1be17a9d7f97",
+   "fork": false
+  },
+  {
+   "repo": "Gadsotek/artifactflow",
+   "path": ".github/workflows/ci.yml",
+   "sha": "b5837b3186f17340cef25ad9e3e39b4c6e00186e",
+   "fork": false
+  },
+  {
+   "repo": "uldyssian-sh/vmware-vcenter-mcp",
+   "path": ".github/workflows/ci.yml",
+   "sha": "e5674637af4bfdb113b5b9777485cd14e5863614",
+   "fork": false
+  },
+  {
+   "repo": "agentic-research/rosary",
+   "path": ".github/workflows/ci.yml",
+   "sha": "bd07e9ab54c78626f2672a9bac9ad701956cabf0",
+   "fork": false
+  },
+  {
+   "repo": "thomas-villani/all2md",
+   "path": ".github/workflows/ci.yml",
+   "sha": "77694d2b6be69ba731bf943a5859e50bb964d905",
+   "fork": false
+  },
+  {
+   "repo": "dreamiurg/peakbagger-cli",
+   "path": ".github/workflows/ci.yml",
+   "sha": "0ab70ac56c60806b29949e6faaa5c47063a38d1c",
+   "fork": false
+  },
+  {
+   "repo": "project-ax/ax-legacy",
+   "path": ".github/workflows/ci.yml",
+   "sha": "8b10c6f1aa53a07e5408f388c7cfc3fa3fa2b632",
+   "fork": false
+  },
+  {
+   "repo": "MapleSpire/maplespire",
+   "path": ".github/workflows/ci.yml",
+   "sha": "f65fc8c75918109532a5820b188add45e2d6066a",
+   "fork": false
+  },
+  {
+   "repo": "Remade-With-Rust/rusty_alloc",
+   "path": ".github/workflows/ci.yml",
+   "sha": "98d6e25d841afe8e19d5f08e62459281e078ea3e",
+   "fork": false
+  },
+  {
+   "repo": "rxdt/ai_deployment_calculator",
+   "path": ".github/workflows/ci.yml",
+   "sha": "7c4d2da9e1fa699d122add85cc86eed8e80d3544",
+   "fork": false
+  },
+  {
+   "repo": "bsrikumar855-dot/PRYSM",
+   "path": ".github/workflows/ci.yml",
+   "sha": "37f17365d715118196a6602b3f026b8a1b7bc9ef",
+   "fork": false
+  },
+  {
+   "repo": "TryMaveaAI/mavea",
+   "path": ".github/workflows/ci.yml",
+   "sha": "b021b0f026923d703caad03a07e77e1135706197",
+   "fork": false
+  },
+  {
+   "repo": "aws-samples/sample-managed-kb-connector-setup",
+   "path": ".github/workflows/ci.yml",
+   "sha": "a77170eeb9c45c147225ab8c5dba06d810a41ada",
+   "fork": false
+  },
+  {
+   "repo": "AristidesAI/IBKR-AIHedge",
+   "path": ".github/workflows/ci.yml",
+   "sha": "ecb8f296a0e1c51e67ac137baff1bb6b46d25b2d",
+   "fork": false
+  },
+  {
+   "repo": "JuliusScheuerer/document-anonymizer",
+   "path": ".github/workflows/ci.yml",
+   "sha": "077b436d9e28c6dd75fb9b3b8f2e15ad82909ec5",
+   "fork": false
+  },
+  {
+   "repo": "crockpotveggies/execlaw",
+   "path": ".github/workflows/ci.yml",
+   "sha": "edb0db0894683ea8fa28431e1f3385e3aa753080",
+   "fork": false
+  },
+  {
+   "repo": "Iago3-stack/ai-bug-triage-system",
+   "path": ".github/workflows/ci.yml",
+   "sha": "fb0317779f55794094cc6d5558e4317831fe6d06",
+   "fork": false
+  },
+  {
+   "repo": "amarjaleelbanbhan/CortexWard",
+   "path": ".github/workflows/ci.yml",
+   "sha": "b19408f8cca2c584db4e8b633c9fbbf799b70630",
+   "fork": false
+  },
+  {
+   "repo": "Locaryn/Locaryn",
+   "path": ".github/workflows/ci.yml",
+   "sha": "745165e87f4d4d14951ef2c66b5ba31287f57979",
+   "fork": false
+  },
+  {
+   "repo": "O2sa/DevSecOps-Monorepo-Shawcase",
+   "path": ".github/workflows/ci.yml",
+   "sha": "a28a59623f2db728b92c31d3c847fd6ae2e0fc3b",
+   "fork": false
+  },
+  {
+   "repo": "Guerilla-ops/floorvault",
+   "path": ".github/workflows/ci.yml",
+   "sha": "9a0aaa0cd62ddff497afbb6cb64579ab6ac8b61b",
+   "fork": false
+  },
+  {
+   "repo": "mediatis/form_fieldnames",
+   "path": ".github/workflows/ci.yml",
+   "sha": "15d184a29f644ae3af8c9e65d86396dcf254d65c",
+   "fork": false
+  },
+  {
+   "repo": "EDUlib/course-discovery",
+   "path": ".github/workflows/ci.yml",
+   "sha": "2998a99c84871581cf09e919ea56a54a6a9bc7ba",
+   "fork": false
+  },
+  {
+   "repo": "cleancoders/c3kit-scaffold",
+   "path": ".github/workflows/ci.yml",
+   "sha": "75a95dbcbed1f707c4b52091c1193bff7d16c2d1",
+   "fork": false
+  },
+  {
+   "repo": "Bulletdev/SiteExtractor",
+   "path": ".github/workflows/ci.yml",
+   "sha": "1ae53f0a15839180a5909cc29099663152981782",
+   "fork": false
+  },
+  {
+   "repo": "nfroze/End-to-End-DevSecOps-Transformation",
+   "path": ".github/workflows/ci.yml",
+   "sha": "23e08a5155066716bdb6fa148a1498d5265d7112",
+   "fork": false
+  },
+  {
+   "repo": "DamienReichhart/backtrade",
+   "path": ".github/workflows/ci.yml",
+   "sha": "8a1a027919ca4492553d68dfbe9ea49a6d2e7fcf",
+   "fork": false
+  },
+  {
+   "repo": "gmhoward9289-ops/roost",
+   "path": ".github/workflows/ci.yml",
+   "sha": "6e53cce6eaf53724a5b646a26a2cbbd5def8569d",
+   "fork": false
+  },
+  {
+   "repo": "Fendix-app/Fendix",
+   "path": ".github/workflows/ci.yml",
+   "sha": "52ad60692a45b3f597f6a57963ad29c258d621ae",
+   "fork": false
+  },
+  {
+   "repo": "maxmilton/new-tab",
+   "path": ".github/workflows/semgrep-pro.yml",
+   "sha": "32d3781e26750f172ccb26b80f8a6ca6d73f4840",
+   "fork": false
+  },
+  {
+   "repo": "anthonyharrison/sbomaudit",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "0d7df024cdf8c95fd602af62a72ab0fcab581f57",
+   "fork": false
+  },
+  {
+   "repo": "GeekMasher/gungnir",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "12fddaf413ea8e052c0068e37386f9142b92bdee",
+   "fork": false
+  },
+  {
+   "repo": "snowflakedb/drivers",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "07bd99677e9efaf32c14c001df20310c8179078a",
+   "fork": false
+  },
+  {
+   "repo": "andydowsen/voice-assistant",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "e0dc008684a05aa0de048a9d7b46b9f25e8c1444",
+   "fork": false
+  },
+  {
+   "repo": "denimoll/oss-monitor",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "bf7f13c908aa124484292107357a4283c946642d",
+   "fork": false
+  },
+  {
+   "repo": "ldn-training/Vasilii-js-app",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "b9dcfa79133b94bddab9b8bfb794969923d3d77f",
+   "fork": false
+  },
+  {
+   "repo": "youdotcom-oss/ai-sdk-plugin",
+   "path": ".github/workflows/semgrep-ci.yml",
+   "sha": "e0710ad699d3c9f22428e54c6d6fd1d80f8a14a0",
+   "fork": false
+  },
+  {
+   "repo": "gipo355org/angular-tomcat-gradle-monorepo-org",
+   "path": ".github/workflows/inactive/semgrep.yml",
+   "sha": "c9376ce8a18ef51bada1bbb5995688af8f0db6ab",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-woo-order-test",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "496494e37e187b21dc37adb151217263b21dd731",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-topic",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "496494e37e187b21dc37adb151217263b21dd731",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-ere-recently-viewed",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "746b1ec83d8a71ffb8768deb736615019ca4608a",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-estatik-mortgage-calculator",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "746b1ec83d8a71ffb8768deb736615019ca4608a",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-really-simple-featured-video",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "746b1ec83d8a71ffb8768deb736615019ca4608a",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-download-attachments",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "8e4e893182b2463427c97b1ffd30ff88e9829632",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-product-specifications",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "de977bb543aa50f0db936016cb05ed44416d9769",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-authors-list",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "de977bb543aa50f0db936016cb05ed44416d9769",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-woo-blocker-lite-prevent-fake-orders-and-blacklist-fraud-customers",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "8312bdc0252fb3939b278ffc8c968aa42210ea0b",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-zoho-flow",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "0a78da81b3761360111cabbae53e8965227f05ea",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-themx-maximum-upload-file-size",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "000840c2d8d377597dfb71aa48339151863f7995",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-wowslider",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "4f1ea427c49562624fc373aed747ba6f616e20ee",
+   "fork": false
+  },
+  {
+   "repo": "travelNinja4/travel-ninja-frontend",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "8cea9e35de1f60291f1a420448f1571f00f8e8b6",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/themes-blogsy-news",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "496494e37e187b21dc37adb151217263b21dd731",
+   "fork": false
+  },
+  {
+   "repo": "SprintoDev/Rahul-Sonarcloud",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "0d7df024cdf8c95fd602af62a72ab0fcab581f57",
+   "fork": false
+  },
+  {
+   "repo": "BDO811/amplifier-burnout-site",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "e48667d4a36f9bdf6584fde7c95c94bd96994b51",
+   "fork": false
+  },
+  {
+   "repo": "sonimanish0604/all-solar-amc-ui",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "e6f7188e92efbb831d4f3256516f0ac913b8a1a5",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-flexible-subscriptions",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "8e4e893182b2463427c97b1ffd30ff88e9829632",
+   "fork": false
+  },
+  {
+   "repo": "armchairlinguist/test-create-repo",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "9bc78d908eb6e83b38786a1d78a76794be6693a9",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-revision-control",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "de977bb543aa50f0db936016cb05ed44416d9769",
+   "fork": false
+  },
+  {
+   "repo": "ImanSharaf/VulnerableExamples",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "1e8f5bc92a5bb0b3d6e92a20c6b6530fd6924a7c",
+   "fork": false
+  },
+  {
+   "repo": "jujise96/Codes-2_SAST_UCA",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "24c44a3836200ebc3e6d84690d074b47bde16e00",
+   "fork": false
+  },
+  {
+   "repo": "vidangg/shop_web_Hieu",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "fa5765376ecc31e4576cb7936578fff5092f121f",
+   "fork": false
+  },
+  {
+   "repo": "sudopotito/geo_extension",
+   "path": ".github/workflows/linters.yml",
+   "sha": "09561dce316c9b451928ce2b75e0cb749ca2b658",
+   "fork": false
+  },
+  {
+   "repo": "parvvaresh/User-Management",
+   "path": ".github/workflows/security.yml",
+   "sha": "25ac170aa96e47400a48b4059352f19d0f15f94b",
+   "fork": false
+  },
+  {
+   "repo": "Horizon-Digital-Engineering/ritsu",
+   "path": ".github/workflows/build.yml",
+   "sha": "66c8d5281307054860697c3552f9ee258c0ac413",
+   "fork": false
+  },
+  {
+   "repo": "boringstack-xyz/Phaser-TypeScript-AI-First-Starter",
+   "path": ".github/workflows/security-sast.yml",
+   "sha": "6f4d263853d29ba8b6643345c6d6d07107f1d3be",
+   "fork": false
+  },
+  {
+   "repo": "greenbone/rust-gvm-api",
+   "path": ".github/workflows/security.yml",
+   "sha": "07069fd115d511c85f49e8f30889f5dd55772406",
+   "fork": false
+  },
+  {
+   "repo": "harperaa/agentic-secure-dark-factory",
+   "path": ".github/workflows/security.yml",
+   "sha": "24b2796226b6ae9207c466e1097d8c13b1668ed1",
+   "fork": false
+  },
+  {
+   "repo": "screenleon/qa-testing-rules",
+   "path": ".github/workflows/ci.yml",
+   "sha": "0acff93ed3c96b0dd3679f7de34fa581dd6f4cb8",
+   "fork": false
+  },
+  {
+   "repo": "manikantpandey/shelf-to-shop",
+   "path": ".github/workflows/ci.yml",
+   "sha": "00922673d200d0b7aa86163cc339bb1c21a8639b",
+   "fork": false
+  },
+  {
+   "repo": "spacecode-art/unque-appointment-api",
+   "path": ".github/workflows/ci.yml",
+   "sha": "e22a3ef085458968018478a1198819d253e6fb6e",
+   "fork": false
+  },
+  {
+   "repo": "giovanniclima/legendary-dollop",
+   "path": ".github/workflows/ci.yml",
+   "sha": "c4ee0e3e6cc62ea818d2d98f82d26c09605e1442",
+   "fork": false
+  },
+  {
+   "repo": "adeeconometrics/TreeSet",
+   "path": ".github/workflows/cpp.yml",
+   "sha": "4799d612b77ad92f7ff20e65bf02b8bbe1a391e0",
+   "fork": false
+  },
+  {
+   "repo": "Medical-Informatics-Platform/datacatalog",
+   "path": ".github/workflows/sast.yml",
+   "sha": "2b15da9e290f9664cfc0fdeabcb4e168b055d678",
+   "fork": false
+  },
+  {
+   "repo": "knapsfs/dhanada",
+   "path": ".github/workflows/linter.yml",
+   "sha": "bbb5ad5f97198381effddb63d8818da1585367e9",
+   "fork": false
+  },
+  {
+   "repo": "AFZidan/syspilot",
+   "path": ".github/workflows/security.yml",
+   "sha": "172bd3b2320b8defe0fe37d8dd743437f46924bc",
+   "fork": false
+  },
+  {
+   "repo": "laithalsaadoon/agent-images",
+   "path": ".github/workflows/security.yml",
+   "sha": "1d1e8946cc1d72f0426dafaf42785d68457d3351",
+   "fork": false
+  },
+  {
+   "repo": "dxcufgb/FoundryVTT-Private-Github-proxy",
+   "path": ".github/workflows/security.yml",
+   "sha": "016aeee6eca082f96c17ad912310424d323b233c",
+   "fork": false
+  },
+  {
+   "repo": "axiomasoft/azguard",
+   "path": ".github/workflows/security.yml",
+   "sha": "c7bcd3df7fbb1fbc5f405ca433221b15882c981d",
+   "fork": false
+  },
+  {
+   "repo": "vins13pattar/trackflow-open-source",
+   "path": ".github/workflows/security.yml",
+   "sha": "49b59a51e646f91d8107a3049b7abe7a60b0d398",
+   "fork": false
+  },
+  {
+   "repo": "RickCiviero/one-man-band",
+   "path": ".github/workflows/security.yml",
+   "sha": "eff5d6db83109ee2891c4e34851b11b2149c0c54",
+   "fork": false
+  },
+  {
+   "repo": "scupecenter/My_Repo",
+   "path": ".github/workflows/security.yml",
+   "sha": "7b65c17e94855d83138231e3e9481cbccbc97ea1",
+   "fork": false
+  },
+  {
+   "repo": "Musa-Ntuli012/provenance",
+   "path": ".github/workflows/ci.yml",
+   "sha": "94beeec49ea36446b969a29e81b5b2458ce09b2d",
+   "fork": false
+  },
+  {
+   "repo": "FIAP-Project/Ford-api",
+   "path": ".github/workflows/ci.yml",
+   "sha": "3012400ee9a3441e83e4dfe9f2c5a8dfbcbac217",
+   "fork": false
+  },
+  {
+   "repo": "mohamedutopios/neoflow",
+   "path": ".github/workflows/ci.yml",
+   "sha": "987ae6b0e5a7da36dfa0bc1d82d594498896607f",
+   "fork": false
+  },
+  {
+   "repo": "TundraSoft/alpine",
+   "path": ".github/workflows/security-scan.yml",
+   "sha": "9782513553a9fed129a47bd385effd9d0b85be77",
+   "fork": false
+  },
+  {
+   "repo": "kevindm1989-afk/agent-os",
+   "path": ".github/workflows/security-scan.yml",
+   "sha": "ce4a7bebea74557c19d046fb07e8e58768ec2441",
+   "fork": false
+  },
+  {
+   "repo": "sgmurphy/wordpress-bug-bounty",
+   "path": ".github/workflows/mirror-targets.yml",
+   "sha": "df9efca4ad7c016b205d9e29cafc391eafcb28f4",
+   "fork": false
+  },
+  {
+   "repo": "VeskoCantCode/sudoku-generator-solver",
+   "path": ".github/workflows/sast.yml",
+   "sha": "4a0d7055f130c608bfff4dc15522eef2675686b2",
+   "fork": false
+  },
+  {
+   "repo": "tatari-tv/github-actions-public",
+   "path": ".github/workflows/sast.yml",
+   "sha": "dc543d16a350b34f1f01e93a680854b02900acdc",
+   "fork": false
+  },
+  {
+   "repo": "PratikhyaManas/Data-Agent",
+   "path": ".github/workflows/ci-cd.yml",
+   "sha": "bbc34e8e48fd7975e036cd9ee0fc6f7881d48503",
+   "fork": false
+  },
+  {
+   "repo": "ginishuh/sogecon-app",
+   "path": ".github/workflows/ci.yml",
+   "sha": "7c037ccd96a501109de2cdedeb526786a1484292",
+   "fork": false
+  },
+  {
+   "repo": "ginutgeorge-Aus/aussie-car-logbook",
+   "path": ".github/workflows/dependency-review.yml",
+   "sha": "f18f12d4fd7eb66daa45a74374a9c6ed587fd586",
+   "fork": false
+  },
+  {
+   "repo": "alex2276564/sury-unlocker",
+   "path": ".github/workflows/scheduled-security.yml",
+   "sha": "ccb2ce1953c1ff44e68f0fbef7b464fbf4c8ca2e",
+   "fork": false
+  },
+  {
+   "repo": "laozhudu/edu-management",
+   "path": ".github/workflows/ci.yml",
+   "sha": "bfdcb1cdc40e91f341e4dbdc9d47ecef3402efcd",
+   "fork": false
+  },
+  {
+   "repo": "civictechdc/votecatcher",
+   "path": ".github/workflows/ci.yml",
+   "sha": "d7f44c2a04e398f7868e0e7cf29ec191e538c695",
+   "fork": false
+  },
+  {
+   "repo": "ChiefGyk3D/update-proton-ge",
+   "path": ".github/workflows/security.yml",
+   "sha": "fd4e4ce43fd024b829f361c1c469ff0aec5f60d4",
+   "fork": false
+  },
+  {
+   "repo": "click2tman/ai-led-sdlc-demo",
+   "path": ".github/workflows/security.yml",
+   "sha": "132667ae289a508f622c7c53d94540dcfcd13554",
+   "fork": false
+  },
+  {
+   "repo": "LAVANSURESH/sec-lab",
+   "path": ".github/workflows/security.yml",
+   "sha": "642dd1c55091575a5eacff9a706bd51ca9a31cdc",
+   "fork": false
+  },
+  {
+   "repo": "Thv0n9K1nG/DoAn-NT219.Q22-Cloud-API-Based-Network-Application-Security-for-Small-Company-Services",
+   "path": ".github/workflows/security.yml",
+   "sha": "50c206761e4a65a8101054c6259254d79448ce11",
+   "fork": false
+  },
+  {
+   "repo": "sawanandco/dtest",
+   "path": ".github/workflows/devsecops.yml",
+   "sha": "550ba392158d9765655d480c9bf2217ed33e9248",
+   "fork": false
+  },
+  {
+   "repo": "platform-base-images/app-reference-implementations",
+   "path": ".github/workflows/pr-checks.yml",
+   "sha": "4bdfddb5bb73ad41c5f899388892b06f7450f7fb",
+   "fork": false
+  },
+  {
+   "repo": "SebsSers/proyecto-devsecops-cib204",
+   "path": ".github/workflows/devsecops.yml",
+   "sha": "51e82516e876c7797f89684bea7222d940f26943",
+   "fork": false
+  },
+  {
+   "repo": "Hopperb/devsecops-resilience-pipeline",
+   "path": ".github/workflows/devsecops.yml",
+   "sha": "681952c3243f92eda30887fd0c73b587bf75f41f",
+   "fork": false
+  },
+  {
+   "repo": "ai-engineers-guild/ai-stp",
+   "path": ".github/workflows/deploy.yml",
+   "sha": "69393bfb3040f9df1ccc3cbed2cd7c0530a848e7",
+   "fork": false
+  },
+  {
+   "repo": "Dolamu-TheDataGuy/devops-bootcamp-linker-frontend",
+   "path": ".github/workflows/devsecops.yaml",
+   "sha": "419efcd0d2f682d03739d49edacde91b79184480",
+   "fork": false
+  },
+  {
+   "repo": "Prasanth595/cloud-custodian",
+   "path": ".github/workflows/ci.yml",
+   "sha": "979543db29c813c87b83e47c5ee05fb02b76ce13",
+   "fork": false
+  },
+  {
+   "repo": "Corrierethan/devsecops-cicd-pipeline",
+   "path": ".github/workflows/devsecops.yml",
+   "sha": "46add7dfbe30a55f9b6e6d8f16e2648b693757cb",
+   "fork": false
+  },
+  {
+   "repo": "smk762/argus-ci",
+   "path": ".github/workflows/suite-rules.yml",
+   "sha": "ac51afd35fcae57f072576436df5e3b8dbba85b7",
+   "fork": false
+  },
+  {
+   "repo": "kregosh/MtGLifeTracker",
+   "path": ".github/workflows/security.yml",
+   "sha": "9b43afbc45defb8d54430a8919aedb9621372cbb",
+   "fork": false
+  },
+  {
+   "repo": "Fylinde-Storage/console",
+   "path": ".github/workflows/jobs.yaml",
+   "sha": "02909b89cf5d81d5056d0879dd798fa8398393fa",
+   "fork": false
+  },
+  {
+   "repo": "olayinka789/test-docker",
+   "path": ".github/workflows/reusable-central-vuln-mgmt.yml",
+   "sha": "7598f76318f6face8c8530edd92d4f028157f44b",
+   "fork": false
+  },
+  {
+   "repo": "JayKnowSo/Aegis-API-Gateway",
+   "path": ".github/workflows/security-pipeline.yml",
+   "sha": "dcf21c88bdda9fd3bd5771f984566af4bb591b93",
+   "fork": false
+  },
+  {
+   "repo": "jooservices/crawlerx",
+   "path": ".github/workflows/ci.yml",
+   "sha": "f50fb5b2d140c08a765d4b68dd0e062533818e31",
+   "fork": false
+  },
+  {
+   "repo": "rotarurazvan07/bet-assistant",
+   "path": ".github/workflows/cicd.yml",
+   "sha": "f07c1ef9fc5974726c39b90c988038e6fdebf826",
+   "fork": false
+  },
+  {
+   "repo": "p4gs/ADE-Bootstrapper",
+   "path": ".github/workflows/sast-opengrep.yml",
+   "sha": "655337ec97a9677ae510bf0b1881f28e152638a8",
+   "fork": false
+  },
+  {
+   "repo": "dannoetc/baseliner",
+   "path": ".github/workflows/security.yml",
+   "sha": "6af7feebc2465da6d5d277f496f8f778e0845f9f",
+   "fork": false
+  },
+  {
+   "repo": "MaxenceCrespel/collector-shop",
+   "path": ".github/workflows/main.yml",
+   "sha": "2efcaaf0adca1190275588a6dc019bd0a52ef2c9",
+   "fork": false
+  },
+  {
+   "repo": "PONOdata/pono-kalico",
+   "path": ".github/workflows/gate.yml",
+   "sha": "342fa5880dd66c70b807fa5e6e6f7a26d8051b8d",
+   "fork": false
+  },
+  {
+   "repo": "smart-coder-labs/nexus-mind",
+   "path": ".github/workflows/deploy-u2s.yml",
+   "sha": "059dc26af28d2ba42522187d8ee6352e04231927",
+   "fork": false
+  },
+  {
+   "repo": "NexHiro/.github",
+   "path": ".github/workflows/security.yml",
+   "sha": "654ec231c4fd8fc2afcb38254681f87447456ec6",
+   "fork": false
+  },
+  {
+   "repo": "INNOVA-MINEDUC/PSE",
+   "path": ".github/workflows/backend-docker.yml",
+   "sha": "530be4398004797de372ecdc9d75f3f0267c2a58",
+   "fork": false
+  },
+  {
+   "repo": "ourCommunityRituals/ourCommunityRituals",
+   "path": ".github/workflows/publish-flags.yml",
+   "sha": "ec234a471ebed4807bf636d121352c71dfc7043d",
+   "fork": false
+  },
+  {
+   "repo": "vittop89/pantedu",
+   "path": ".github/workflows/drawio-aggiornato.yml",
+   "sha": "39c3f9a68972dbc258fa7841176589c8819ae447",
+   "fork": false
+  },
+  {
+   "repo": "Luke883i/cora",
+   "path": ".github/workflows/ci-one-run-integrated.yml",
+   "sha": "a0558e69bcdd3ae276124af70524ea7072b6e01c",
+   "fork": false
+  },
+  {
+   "repo": "aleixrm/devsecops-workshop",
+   "path": ".github/workflows/docker-publish.yml",
+   "sha": "05a11c1fcde3feef8ca94f29e0011322441d9ed9",
+   "fork": false
+  },
+  {
+   "repo": "Jackela/ai_enhanced_pdf_scholar",
+   "path": ".github/workflows/main-ci.yml",
+   "sha": "d49a1a6d7cd52471d7b0c09cdd162dd70e41a322",
+   "fork": false
+  },
+  {
+   "repo": "EliorMachlev/CurrenciX",
+   "path": ".github/workflows/update-verification-metadata.yaml",
+   "sha": "28a762b42ceffa250916764ac7dc7aa75c4473a2",
+   "fork": false
+  },
+  {
+   "repo": "bduff9/nfl-pool-be",
+   "path": ".github/workflows/tests.yml",
+   "sha": "967f29ec7562eb6fe94f9851de59aecbfcbe4321",
+   "fork": false
+  },
+  {
+   "repo": "portswigger-cloud/defectdojo-utils",
+   "path": ".github/workflows/static-test.yaml",
+   "sha": "df78fba90b2c13bd3303cee06361a62bf5cd8b94",
+   "fork": false
+  },
+  {
+   "repo": "prebid/prebid-server",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "397c7e825e8c7989d96b476298b980bf456f8bf2",
+   "fork": false
+  },
+  {
+   "repo": "LayerNorm/overlay",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "c102eb07f833aaa49f9f05f500c3d62d876bbb19",
+   "fork": false
+  },
+  {
+   "repo": "walkIT-nl/orthanc-server-extensions",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "5d7a08f7be33f505337d79572bfcca97c1f1a435",
+   "fork": false
+  },
+  {
+   "repo": "HQarroum/is-online-emitter",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "673f2069909dd98ef347228f7130fbc37877173c",
+   "fork": false
+  },
+  {
+   "repo": "zalando/skipper",
+   "path": ".github/workflows/pr.yaml",
+   "sha": "3f28f80dab53313e2a0b126de20cf8b2898b1c99",
+   "fork": false
+  },
+  {
+   "repo": "anantshri/wordpress_tricks",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "36447cee8f62a24dcd170a9b3c31a9b7ef070262",
+   "fork": false
+  },
+  {
+   "repo": "mpast/mpast.github.io",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "569c3857438a088fd9cf2cb0062079c42139ea26",
+   "fork": false
+  },
+  {
+   "repo": "qq776355102/RSSHub_crypto",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "5fb469de005d956be8f7fd0e6b0d427729d84568",
+   "fork": false
+  },
+  {
+   "repo": "apet97/go-clockify",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "445ae270c8aeaa291720e36d8a956388eb8b59fd",
+   "fork": false
+  },
+  {
+   "repo": "ldn-training/Garry-js-app",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "c7e4642786b69ccb7fefd33ef357e52ab34e5bb1",
+   "fork": false
+  },
+  {
+   "repo": "Appservices-perfscale/plrtool",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "e9ea9dda09fa2c9226d6e8ee479c410b5f827c01",
+   "fork": false
+  },
+  {
+   "repo": "TonyJ60/Astro",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "f7171c43be5b16ec1fa3072ac7c4ebf1ed6d71ba",
+   "fork": false
+  },
+  {
+   "repo": "mycodexvantaos/mcv",
+   "path": ".github/workflows/semgrep.yaml",
+   "sha": "48d6fb79c02b216a95137462ba962ad55597e988",
+   "fork": false
+  },
+  {
+   "repo": "gadievron/raptor",
+   "path": ".github/workflows/nightly.yml",
+   "sha": "127c7d13433e0c7860fa816cb6182e7ea8e79979",
+   "fork": false
+  },
+  {
+   "repo": "snapetech-org/slskNet.Runtime",
+   "path": ".github/workflows/semgrep-community.yml",
+   "sha": "491de04fcd6c8d733b90513c8d29ce3fd25a1f50",
+   "fork": false
+  },
+  {
+   "repo": "andersonsevla/andersonsevla",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "b5e9a20d50f7fbaf2174476ebab407e8fc4e65c8",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-add-to-calendar-button",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "8312bdc0252fb3939b278ffc8c968aa42210ea0b",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-cdekdelivery",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "8312bdc0252fb3939b278ffc8c968aa42210ea0b",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-skt-builder",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "8312bdc0252fb3939b278ffc8c968aa42210ea0b",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-tier-pricing-table",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "8312bdc0252fb3939b278ffc8c968aa42210ea0b",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-modal-block",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "0a78da81b3761360111cabbae53e8965227f05ea",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-wp-document-revisions",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "0a78da81b3761360111cabbae53e8965227f05ea",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-customize-login-image",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "0a78da81b3761360111cabbae53e8965227f05ea",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-lh-archived-post-status",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "0a78da81b3761360111cabbae53e8965227f05ea",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-reorder-by-term",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "000840c2d8d377597dfb71aa48339151863f7995",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-simple-keyword-to-link",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "4f1ea427c49562624fc373aed747ba6f616e20ee",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-real-estate-listing-realtyna-wpl",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "3b94de565bbb500e92eb68c8bfe010f1469aaed0",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-no-page-comment",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "f65f253e44585104a9efa7cb9e42130feda84452",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-fish-and-ships",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "8ed7a90311fc14cddb33b5ee05d254a476442d61",
+   "fork": false
+  },
+  {
+   "repo": "vijay-art/Python-Vulnerable",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "ef2bc2ccc42c8179c2c45f4ed51491c16ddb7776",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-sticky-social-link",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "4f1ea427c49562624fc373aed747ba6f616e20ee",
+   "fork": false
+  },
+  {
+   "repo": "MWBMPartners/CueRCode",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "a047561604f30d0297c91d00fc95ab796573de55",
+   "fork": false
+  },
+  {
+   "repo": "mr3nz1-amalitech-training/productManagementSystem",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "0b8c523b211a7a8ca0de831f1c36b3c8b9c1cb10",
+   "fork": false
+  },
+  {
+   "repo": "ldn-training/Kamal-javaspringvulny",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "4841a0e4e9371c72d42cc506f9e323bf786eddd9",
+   "fork": false
+  },
+  {
+   "repo": "Tabhi109/investwise",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "eab51de46494744004dd30081cadb508d84d5fff",
+   "fork": false
+  },
+  {
+   "repo": "HocineDoukali/API-DIGIMON",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "2fcd2b8fadc45de0c2bb88d603efca9fbc56b20f",
+   "fork": false
+  },
+  {
+   "repo": "UPT-FAING-EPIS/si784-2026-ii-si784-2026-ii-examen-u1-dejameingresar",
+   "path": ".github/workflows/snyk-semgrep.yml",
+   "sha": "2b9da89ad041c6b5a0ce52b51977e716b228428e",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-the-events-calendar",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "4f1ea427c49562624fc373aed747ba6f616e20ee",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-redirection",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "4f1ea427c49562624fc373aed747ba6f616e20ee",
+   "fork": false
+  },
+  {
+   "repo": "TmRibble/picenter",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "5aed8ffde785807814d55033bb3cfc7ff7479f5d",
+   "fork": false
+  },
+  {
+   "repo": "Aliha122/django_project",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "c2e7bae7fb12ea8ddc14ef4a3d09bd52bc83e5ca",
+   "fork": false
+  },
+  {
+   "repo": "Kong/konnect-portal",
+   "path": ".github/workflows/sast.yaml",
+   "sha": "bca573ec2beda022e115d11da9e9ef5113f7da80",
+   "fork": false
+  },
+  {
+   "repo": "eneo-ai/eneo",
+   "path": ".github/workflows/security.yml",
+   "sha": "ac8c5d959ccebd88209db5b0d92281d1ec9659dd",
+   "fork": false
+  },
+  {
+   "repo": "razorpay/blade",
+   "path": ".github/workflows/blade-tokens-upload.yml",
+   "sha": "f96ab80a6dd90fd7f809a4db1d4ff1b624d79698",
+   "fork": false
+  },
+  {
+   "repo": "earthians/marley_frontend",
+   "path": ".github/workflows/linter.yml",
+   "sha": "e9930c3972f6db27372d819fcdff42ef2ef83926",
+   "fork": false
+  },
+  {
+   "repo": "open-nudge/opentemplate",
+   "path": ".github/workflows/_security-sarifs.yml",
+   "sha": "fc7321ed0f193ce42d7a3ea88a4cba7b1039ca04",
+   "fork": false
+  },
+  {
+   "repo": "cloudposse/atmos",
+   "path": ".github/workflows/scorecard.yml",
+   "sha": "558efe5c794b370d0f43adfe8ce1e7f10ec4b77a",
+   "fork": false
+  },
+  {
+   "repo": "PhilippHeuer/credential-manager",
+   "path": ".github/workflows/cid-release.yml",
+   "sha": "e3fc5bcf6b0e9d2419a4797eb4f2210779eeddce",
+   "fork": false
+  },
+  {
+   "repo": "qualcomm-linux/meta-qcom-3rdparty",
+   "path": ".github/workflows/qcom-preflight-checks.yml",
+   "sha": "43f3c18b00e0e4ee4247a54f82d699377807e268",
+   "fork": false
+  },
+  {
+   "repo": "aws/aws-parallelcluster",
+   "path": ".github/workflows/security_exclusions_checker.yml",
+   "sha": "2bade2326b44187ea6eaf39aaf1dda68d18b1595",
+   "fork": false
+  },
+  {
+   "repo": "0xmariowu/Autosearch",
+   "path": ".github/workflows/codex-autofix-dispatch.yml",
+   "sha": "8cac58b44dacd9ab724fd560ac66e94c983d8259",
+   "fork": false
+  },
+  {
+   "repo": "vidiko/vmafx",
+   "path": ".github/workflows/security-scans.yml",
+   "sha": "a7f3ddd73c93338c91d65454954f5a178fd8ef27",
+   "fork": false
+  },
+  {
+   "repo": "fderuiter/QRCraftly-web",
+   "path": ".github/workflows/audit-moderate.yml",
+   "sha": "8e6f54d68e80493d7ed76a08285bb53b859eb843",
+   "fork": false
+  },
+  {
+   "repo": "anulum/rigor-foundry",
+   "path": ".github/workflows/security.yml",
+   "sha": "4b4e2eaad1699da636db1d78c53f978a47c81144",
+   "fork": false
+  },
+  {
+   "repo": "Calsoft-Pvt-Ltd/calvigil",
+   "path": ".github/workflows/security-scan.yml",
+   "sha": "3ef75367b93e363a8ae570892ae0288cb3455cbd",
+   "fork": false
+  },
+  {
+   "repo": "JiRaska/open-bank-oss",
+   "path": ".github/workflows/main-red-watch.yml",
+   "sha": "0d00a13f1abb33063b06a610fc6cd8131aa9ae8d",
+   "fork": false
+  },
+  {
+   "repo": "airtai/captn-backend",
+   "path": ".github/workflows/pipeline.yml",
+   "sha": "6fcfa8dec05f9b60ce8b6be130ce1835f2bd840f",
+   "fork": false
+  },
+  {
+   "repo": "ChiefGyk3D/git-your-ship-together",
+   "path": ".github/workflows/python-ci.yml",
+   "sha": "00ff8cb5461f5a2342e92643ff75eb061bfee09c",
+   "fork": false
+  },
+  {
+   "repo": "zrk222/code-factory",
+   "path": ".github/workflows/worker-verification.yml",
+   "sha": "08be0ad3887133a34eca5e4c28e2dd9e3f01ee3a",
+   "fork": false
+  },
+  {
+   "repo": "mbart75/appsec-skills",
+   "path": ".github/workflows/checks.yml",
+   "sha": "1002c5e5d8d7e5666d52ebd819ebf5eedcd891d4",
+   "fork": false
+  },
+  {
+   "repo": "KaiErikNiermann/textual-wasm",
+   "path": ".github/workflows/ci.yml",
+   "sha": "4e2573cec7ceaa98bfb2f8100ecba5388b366db5",
+   "fork": false
+  },
+  {
+   "repo": "LehroSolutions/gidevo-api-tool",
+   "path": ".github/workflows/ci.yml",
+   "sha": "9b982473232c1b8a22fb2a1aeb626690c9165375",
+   "fork": false
+  },
+  {
+   "repo": "pjaol/safeflow",
+   "path": ".github/workflows/ci.yml",
+   "sha": "951e7641ab73608fa14662910b46f6bdf6a9f815",
+   "fork": false
+  },
+  {
+   "repo": "TomaszWu14/rcp-log-public",
+   "path": ".github/workflows/ci.yml",
+   "sha": "beb357795a97aa5e070807a4f0d30af4350d5745",
+   "fork": false
+  },
+  {
+   "repo": "h4x0r/DomFuzz",
+   "path": ".github/workflows/ci.yml",
+   "sha": "ccc9dca6ef6e97cc871f182869c220320e16b4de",
+   "fork": false
+  },
+  {
+   "repo": "coefficient-engineering/cache",
+   "path": ".github/workflows/ci.yml",
+   "sha": "ff3ccce8238d8b10254def792751cd525effe27f",
+   "fork": false
+  },
+  {
+   "repo": "reidlai/portfolio-virtmod",
+   "path": ".github/workflows/ci.yml",
+   "sha": "ac74ba4b1ae1d144968a8abe3d6bc4eb52d31100",
+   "fork": false
+  },
+  {
+   "repo": "dallay/cortex",
+   "path": ".github/workflows/security-deep.yml",
+   "sha": "a7b30cadce86ce918cc2f0984e846aab9e0cea14",
+   "fork": false
+  },
+  {
+   "repo": "TCC-2026-ZELLO/zello-tcc-back",
+   "path": ".github/workflows/sast.yml",
+   "sha": "ae619869d74e06f494b28e79864b68ad70f756e9",
+   "fork": false
+  },
+  {
+   "repo": "416rehman/Guardrails",
+   "path": ".github/workflows/scan.yml",
+   "sha": "72cd69b7487df43889e13935bebab5066460256a",
+   "fork": false
+  },
+  {
+   "repo": "LethaboMH14/V.U.KA--Geekulcha",
+   "path": ".github/workflows/checks.yml",
+   "sha": "5895bf8314f6b97772187cd91cbd0ac1cebc3bc4",
+   "fork": false
+  },
+  {
+   "repo": "sismosmart-dev/sismosmart-web",
+   "path": ".github/workflows/security.yml",
+   "sha": "e1090e3868ca87a231edca7d666bc6ca5185f72f",
+   "fork": false
+  },
+  {
+   "repo": "Relayna/relayna-gateway",
+   "path": ".github/workflows/ci.yml",
+   "sha": "5f3417204c6888edc49923c1d3f43bb4c620b261",
+   "fork": false
+  },
+  {
+   "repo": "JohnTom123/Gladiator",
+   "path": ".github/workflows/ci-pipeline.yml",
+   "sha": "bf92868eda7bdc317e46ee783c23812e1f7ee923",
+   "fork": false
+  },
+  {
+   "repo": "Mdsoare/comparador-lista-web",
+   "path": ".github/workflows/ci-pipeline.yml",
+   "sha": "690e0b97d10217ab61d26ad5712ccb7689f85d1e",
+   "fork": false
+  },
+  {
+   "repo": "dori-minante/pipeline-desafio1",
+   "path": ".github/workflows/ci.yml",
+   "sha": "1924c0bbd113c5e31f6ed2d8348e13b129af27c6",
+   "fork": false
+  },
+  {
+   "repo": "josongmin/quanta-ai-ide-v2",
+   "path": ".github/workflows/ci.yml",
+   "sha": "a08f7581d1f9c655e4159413f8ccc88b67278a3c",
+   "fork": false
+  },
+  {
+   "repo": "benjaminDELPECH/exam-drill-frontend",
+   "path": ".github/workflows/ci.yml",
+   "sha": "0e49c905001154e61bb7bc7f44bcebe0511b07b0",
+   "fork": false
+  },
+  {
+   "repo": "justinmoon/rmp-counter",
+   "path": ".github/workflows/ci.yml",
+   "sha": "2ae4a34e96ac0665f04ab93669900167762d2a48",
+   "fork": false
+  },
+  {
+   "repo": "milos85vasic/My-Patreon-Manager",
+   "path": ".github/workflows/ci.yml",
+   "sha": "4d36ca7a73e3fec10190b5553725c21a75ae5792",
+   "fork": false
+  },
+  {
+   "repo": "NiiKez/Portfolio",
+   "path": ".github/workflows/ci.yml",
+   "sha": "462bd526ee2cfdbb3f02aef9751def4dd56c9b9d",
+   "fork": false
+  },
+  {
+   "repo": "NguyenQuan121321/VovinamApiNode",
+   "path": ".github/workflows/ci.yml",
+   "sha": "0333a711cd8abc0fc7943272e9ae41bd660c9cbd",
+   "fork": false
+  },
+  {
+   "repo": "navinnm/VigileGuard",
+   "path": ".github/workflows/security-scan.yml",
+   "sha": "76a9367675ea1c8f56e94b44581679927263e9e6",
+   "fork": false
+  },
+  {
+   "repo": "yash9657/tally-updated",
+   "path": ".github/workflows/ci.yml",
+   "sha": "6b86d7e3e8e3cfdb94b5a643e77704ec036abcd4",
+   "fork": false
+  },
+  {
+   "repo": "cloudopsworks/docker-app-template",
+   "path": ".github/workflows/scan.yml",
+   "sha": "7fc791035a21c2079e5ac77699f7604d60298dcc",
+   "fork": false
+  },
+  {
+   "repo": "SnHr1707/campuspass",
+   "path": ".github/workflows/ci-cd.yml",
+   "sha": "d27c6fc36374890b093f7f337ef5e4349ac9166f",
+   "fork": false
+  },
+  {
+   "repo": "flamingquaks/vibing-towards-accessibility",
+   "path": ".github/workflows/pr-quality-check.yml",
+   "sha": "9416311a65510ce624e2c9a3be89ce531c0ca4f1",
+   "fork": false
+  },
+  {
+   "repo": "geminislabs/siscom-api",
+   "path": ".github/workflows/quality.yml",
+   "sha": "3467e01f0584977753209f1fe7f9b2ffdc9a929f",
+   "fork": false
+  },
+  {
+   "repo": "devrafaelbrauner/fincontrol",
+   "path": ".github/workflows/security.yml",
+   "sha": "dc14a3d44d9520f19daee8ee4fa9a9f37ef9aeb3",
+   "fork": false
+  },
+  {
+   "repo": "equipo-essia/equipo-ESSIA-meditriage",
+   "path": ".github/workflows/security.yml",
+   "sha": "c18df4105a2e7b6559f415b07c8a13ddad2ad6dd",
+   "fork": false
+  },
+  {
+   "repo": "ItachiSusie/bookbridge",
+   "path": ".github/workflows/security.yml",
+   "sha": "1fa025c62201e91c5a5397411eef91647b5c18a5",
+   "fork": false
+  },
+  {
+   "repo": "BNIX-VN/bpanel",
+   "path": ".github/workflows/ci.yml",
+   "sha": "7d1ee93d01e04052400afb903a5dcaf224f659f3",
+   "fork": false
+  },
+  {
+   "repo": "arunstiwari/compliance-pic-dss-app",
+   "path": ".github/workflows/devsecops.yml",
+   "sha": "af35405cd29fa23fdfe92623d96caf7d917503b0",
+   "fork": false
+  },
+  {
+   "repo": "emanbruiz/cms-seguridad",
+   "path": ".github/workflows/seguridad.yml",
+   "sha": "278e277a4dc1b5cd0bf1ab5ff174cbe9b53a65f2",
+   "fork": false
+  },
+  {
+   "repo": "kyaulabs/prism",
+   "path": ".github/workflows/ci.yml",
+   "sha": "8e62721c3d7fee0b6143b60991faf87777ae5b6b",
+   "fork": false
+  },
+  {
+   "repo": "uday169/test-advanced-security",
+   "path": ".github/workflows/sarif-upload.yml",
+   "sha": "7446c22bb0f2ecfda69d1f0a8389a0d05f4f201b",
+   "fork": false
+  },
+  {
+   "repo": "onkarghugare08/devboard-starter",
+   "path": ".github/workflows/code-quality.yml",
+   "sha": "ba925ac648979e5774ef26464050cce5f789f05a",
+   "fork": false
+  },
+  {
+   "repo": "Cmerrill1713/neuroforge-ai-platform",
+   "path": ".github/workflows/security-scan.yml",
+   "sha": "be0e205d72d134dd01063be40317c48c086943a1",
+   "fork": false
+  },
+  {
+   "repo": "bigcasinobrands-crypto/crypto-casino",
+   "path": ".github/workflows/security-scan.yml",
+   "sha": "53ddea108c0c1d9b3ae04e37851cf70b6fc66f08",
+   "fork": false
+  },
+  {
+   "repo": "T-Dourgarian/owasp-sast-eval",
+   "path": ".github/workflows/serial-hybrids.yml",
+   "sha": "75774664e10f6015177306170e6eeed99ffc8e7d",
+   "fork": false
+  },
+  {
+   "repo": "faucetsdn/NetworkML",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "254a6ce3aed8bd160f5da1ac52b41d698369e526",
+   "fork": false
+  },
+  {
+   "repo": "LayerNorm/overlay",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "c102eb07f833aaa49f9f05f500c3d62d876bbb19",
+   "fork": false
+  },
+  {
+   "repo": "walkIT-nl/orthanc-server-extensions",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "5d7a08f7be33f505337d79572bfcca97c1f1a435",
+   "fork": false
+  },
+  {
+   "repo": "entire-vc/evc-team-relay",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "1caa0d5a0548af8820eb89b49dbd0b7a46cd08f0",
+   "fork": false
+  },
+  {
+   "repo": "HQarroum/is-online-emitter",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "673f2069909dd98ef347228f7130fbc37877173c",
+   "fork": false
+  },
+  {
+   "repo": "zalando/skipper",
+   "path": ".github/workflows/pr.yaml",
+   "sha": "3f28f80dab53313e2a0b126de20cf8b2898b1c99",
+   "fork": false
+  },
+  {
+   "repo": "stefano-meschiari/sklearn-classifiers-playground",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "24cf05c872d6124d84c7685aa772f99ffb0d3316",
+   "fork": false
+  },
+  {
+   "repo": "SamuelDonovan/minimost",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "60bda1dd37f918d5902275399ded3fefa5ab979a",
+   "fork": false
+  },
+  {
+   "repo": "anantshri/wordpress_tricks",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "36447cee8f62a24dcd170a9b3c31a9b7ef070262",
+   "fork": false
+  },
+  {
+   "repo": "mpast/mpast.github.io",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "569c3857438a088fd9cf2cb0062079c42139ea26",
+   "fork": false
+  },
+  {
+   "repo": "qq776355102/RSSHub_crypto",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "5fb469de005d956be8f7fd0e6b0d427729d84568",
+   "fork": false
+  },
+  {
+   "repo": "Appservices-perfscale/plrtool",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "e9ea9dda09fa2c9226d6e8ee479c410b5f827c01",
+   "fork": false
+  },
+  {
+   "repo": "TonyJ60/Astro",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "f7171c43be5b16ec1fa3072ac7c4ebf1ed6d71ba",
+   "fork": false
+  },
+  {
+   "repo": "r2cexamples/govwa",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "617682df9a16134c90411e0ee354dd1ab6bf8109",
+   "fork": false
+  },
+  {
+   "repo": "snipkit/snipkit-js",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "3a0dde38f537ead02955aaa11be3ce355beae65a",
+   "fork": false
+  },
+  {
+   "repo": "Prevailaz/drink",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "b0ce1f2c44cb72dc18848d563a480e38eaafcd8c",
+   "fork": false
+  },
+  {
+   "repo": "jonweng1/SGTEST",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "957072860a090c4bbcafde06e3e27a7d73324d50",
+   "fork": false
+  },
+  {
+   "repo": "Kopimi-Ohmlab/opensaw",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "da2713f3a6bb1dadf7c0a0641d8d840de893f092",
+   "fork": false
+  },
+  {
+   "repo": "Asherlc/dofek",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "ce5279e30648a4d4c6b968ee38b883ffc7c85ce5",
+   "fork": false
+  },
+  {
+   "repo": "mycodexvantaos/mcv",
+   "path": ".github/workflows/semgrep.yaml",
+   "sha": "48d6fb79c02b216a95137462ba962ad55597e988",
+   "fork": false
+  },
+  {
+   "repo": "gadievron/raptor",
+   "path": ".github/workflows/nightly.yml",
+   "sha": "127c7d13433e0c7860fa816cb6182e7ea8e79979",
+   "fork": false
+  },
+  {
+   "repo": "snapetech-org/slskNet.Runtime",
+   "path": ".github/workflows/semgrep-community.yml",
+   "sha": "491de04fcd6c8d733b90513c8d29ce3fd25a1f50",
+   "fork": false
+  },
+  {
+   "repo": "dandannu/PTConnector",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "00aa57596a6e6b8d5895a2ad4ac53407cdf309a9",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-enhanced-tooltipglossary",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "3b94de565bbb500e92eb68c8bfe010f1469aaed0",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-sql-buddy",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "3b94de565bbb500e92eb68c8bfe010f1469aaed0",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-parallax-image",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "f65f253e44585104a9efa7cb9e42130feda84452",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-checkout-fees-for-woocommerce",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "f65f253e44585104a9efa7cb9e42130feda84452",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-qode-essential-addons",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "f65f253e44585104a9efa7cb9e42130feda84452",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-no-page-comment",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "f65f253e44585104a9efa7cb9e42130feda84452",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-contact-form-7-confirm-email-feild",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "8ed7a90311fc14cddb33b5ee05d254a476442d61",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-reviews-plus",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "8ed7a90311fc14cddb33b5ee05d254a476442d61",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-fish-and-ships",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "8ed7a90311fc14cddb33b5ee05d254a476442d61",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-website-monetization-by-magenet",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "a293733c86dcec8a29e7e1a223f60e2fb6263613",
+   "fork": false
+  },
+  {
+   "repo": "amal-viswa/go-lang",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "3b668ec9a83d8cdd09967b373c3d04ebe2923046",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-mailjet-for-wordpress",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "00e7665ad4b3f9709ff198ad6a5f341ab79bc786",
+   "fork": false
+  },
+  {
+   "repo": "akashpallath/spad2",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "b5e9a20d50f7fbaf2174476ebab407e8fc4e65c8",
+   "fork": false
+  },
+  {
+   "repo": "ldn-training/Shubham-javaspringvulny-app",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "c7e4642786b69ccb7fefd33ef357e52ab34e5bb1",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-double-opt-in",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "3b94de565bbb500e92eb68c8bfe010f1469aaed0",
+   "fork": false
+  },
+  {
+   "repo": "ldn-training/Ibrat-javaspringvulny-app",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "4841a0e4e9371c72d42cc506f9e323bf786eddd9",
+   "fork": false
+  },
+  {
+   "repo": "ldn-training/Kamal-javaspringvulny",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "4841a0e4e9371c72d42cc506f9e323bf786eddd9",
+   "fork": false
+  },
+  {
+   "repo": "Tabhi109/investwise",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "eab51de46494744004dd30081cadb508d84d5fff",
+   "fork": false
+  },
+  {
+   "repo": "HocineDoukali/API-DIGIMON",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "2fcd2b8fadc45de0c2bb88d603efca9fbc56b20f",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-turbo-addons-elementor",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "8ed7a90311fc14cddb33b5ee05d254a476442d61",
+   "fork": false
+  },
+  {
+   "repo": "es0j/codeql-gh",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "88f7d1ef9254c0d85a300c9d9e835c2b3128eceb",
+   "fork": false
+  },
+  {
+   "repo": "UPT-FAING-EPIS/si784-2026-ii-si784-2026-ii-examen-u1-dejameingresar",
+   "path": ".github/workflows/snyk-semgrep.yml",
+   "sha": "2b9da89ad041c6b5a0ce52b51977e716b228428e",
+   "fork": false
+  },
+  {
+   "repo": "xaviercho/get",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "36447cee8f62a24dcd170a9b3c31a9b7ef070262",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-gdpr-cookie-compliance",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "f65f253e44585104a9efa7cb9e42130feda84452",
+   "fork": false
+  },
+  {
+   "repo": "TmRibble/picenter",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "5aed8ffde785807814d55033bb3cfc7ff7479f5d",
+   "fork": false
+  },
+  {
+   "repo": "KatherinChuco/startup",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "0b8c523b211a7a8ca0de831f1c36b3c8b9c1cb10",
+   "fork": false
+  },
+  {
+   "repo": "ErikVergani/EventManager",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "4c839111d4c5d5b368ccca7390271fc714dfdc17",
+   "fork": false
+  },
+  {
+   "repo": "jonweng1/PHPTEST",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "eb4ed99e113e37d35d883552636a7d23699ebd54",
+   "fork": false
+  },
+  {
+   "repo": "ustaxcourt/ef-cms",
+   "path": ".github/workflows/security-sast.yml",
+   "sha": "5bb61af25dac31867c13bbcfa2839e655197eaa8",
+   "fork": false
+  },
+  {
+   "repo": "Kong/konnect-portal",
+   "path": ".github/workflows/sast.yaml",
+   "sha": "bca573ec2beda022e115d11da9e9ef5113f7da80",
+   "fork": false
+  },
+  {
+   "repo": "eneo-ai/eneo",
+   "path": ".github/workflows/security.yml",
+   "sha": "ac8c5d959ccebd88209db5b0d92281d1ec9659dd",
+   "fork": false
+  },
+  {
+   "repo": "open-nudge/opentemplate",
+   "path": ".github/workflows/_security-sarifs.yml",
+   "sha": "fc7321ed0f193ce42d7a3ea88a4cba7b1039ca04",
+   "fork": false
+  },
+  {
+   "repo": "cloudposse/atmos",
+   "path": ".github/workflows/scorecard.yml",
+   "sha": "558efe5c794b370d0f43adfe8ce1e7f10ec4b77a",
+   "fork": false
+  },
+  {
+   "repo": "PhilippHeuer/credential-manager",
+   "path": ".github/workflows/cid-release.yml",
+   "sha": "e3fc5bcf6b0e9d2419a4797eb4f2210779eeddce",
+   "fork": false
+  },
+  {
+   "repo": "qualcomm-linux/meta-qcom-3rdparty",
+   "path": ".github/workflows/qcom-preflight-checks.yml",
+   "sha": "43f3c18b00e0e4ee4247a54f82d699377807e268",
+   "fork": false
+  },
+  {
+   "repo": "qualcomm-linux/meta-qcom-arduino",
+   "path": ".github/workflows/qcom-preflight-checks.yml",
+   "sha": "43f3c18b00e0e4ee4247a54f82d699377807e268",
+   "fork": false
+  },
+  {
+   "repo": "awslabs/stickler",
+   "path": ".github/workflows/security.yaml",
+   "sha": "8d7e892a4d8080a35134af8dd3e367237ff1d111",
+   "fork": false
+  },
+  {
+   "repo": "neomatrix369/rag-params-finder",
+   "path": ".github/workflows/ci.yml",
+   "sha": "354933c18665bd2970a06caee35b36c1899ef5d2",
+   "fork": false
+  },
+  {
+   "repo": "anulum/rigor-foundry",
+   "path": ".github/workflows/security.yml",
+   "sha": "4b4e2eaad1699da636db1d78c53f978a47c81144",
+   "fork": false
+  },
+  {
+   "repo": "0xmariowu/AgentLint",
+   "path": ".github/workflows/codex-autofix-dispatch.yml",
+   "sha": "8cac58b44dacd9ab724fd560ac66e94c983d8259",
+   "fork": false
+  },
+  {
+   "repo": "MrArun005/reportwright",
+   "path": ".github/workflows/qa-security.yml",
+   "sha": "b6394338489f156dd5add32bb581ad2bb309b91f",
+   "fork": false
+  },
+  {
+   "repo": "JiRaska/open-bank-oss",
+   "path": ".github/workflows/main-red-watch.yml",
+   "sha": "0d00a13f1abb33063b06a610fc6cd8131aa9ae8d",
+   "fork": false
+  },
+  {
+   "repo": "airtai/captn-backend",
+   "path": ".github/workflows/pipeline.yml",
+   "sha": "6fcfa8dec05f9b60ce8b6be130ce1835f2bd840f",
+   "fork": false
+  },
+  {
+   "repo": "ChiefGyk3D/git-your-ship-together",
+   "path": ".github/workflows/python-ci.yml",
+   "sha": "00ff8cb5461f5a2342e92643ff75eb061bfee09c",
+   "fork": false
+  },
+  {
+   "repo": "Pitchlyapp/pitchly-oauth",
+   "path": ".github/workflows/sast.yml",
+   "sha": "ab46c06fa9e41ffcdc71f562592bc848cc9bd724",
+   "fork": false
+  },
+  {
+   "repo": "KaiErikNiermann/textual-wasm",
+   "path": ".github/workflows/ci.yml",
+   "sha": "4e2573cec7ceaa98bfb2f8100ecba5388b366db5",
+   "fork": false
+  },
+  {
+   "repo": "pjaol/safeflow",
+   "path": ".github/workflows/ci.yml",
+   "sha": "951e7641ab73608fa14662910b46f6bdf6a9f815",
+   "fork": false
+  },
+  {
+   "repo": "bartsanchez/lengcol",
+   "path": ".github/workflows/tox.yml",
+   "sha": "594df13e51a1d5aba46410668f54b75ccf372e1e",
+   "fork": false
+  },
+  {
+   "repo": "reidlai/portfolio-virtmod",
+   "path": ".github/workflows/ci.yml",
+   "sha": "ac74ba4b1ae1d144968a8abe3d6bc4eb52d31100",
+   "fork": false
+  },
+  {
+   "repo": "secure-workflows/konnect-portal",
+   "path": ".github/workflows/sast.yaml",
+   "sha": "bca573ec2beda022e115d11da9e9ef5113f7da80",
+   "fork": false
+  },
+  {
+   "repo": "PunterDev/tradepilot",
+   "path": ".github/workflows/security-scans.yml",
+   "sha": "8fdfd722ba387066d353512848e683befbcca5a8",
+   "fork": false
+  },
+  {
+   "repo": "epireve/academic-agent",
+   "path": ".github/workflows/ci-cd.yml",
+   "sha": "7539c1a2fb150f7982b7129a97cd533326b9c3bb",
+   "fork": false
+  },
+  {
+   "repo": "Aditya-Chandra-1436/secure-app",
+   "path": ".github/workflows/secure-pipeline.yml",
+   "sha": "cc99a1e1830ca3ae26ca40fd10bb04917d6d65b8",
+   "fork": false
+  },
+  {
+   "repo": "mickey-kras/hindsight-memory-router",
+   "path": ".github/workflows/ci.yml",
+   "sha": "edc7ca8e1d4f4769f9ff97471ae08141f154a92a",
+   "fork": false
+  },
+  {
+   "repo": "MindyNetworks/.github",
+   "path": ".github/workflows/security.yml",
+   "sha": "dc2f1d8eba58d3c1847d4be0a495df6c3f80878d",
+   "fork": false
+  },
+  {
+   "repo": "rafagr1984-debug/candid",
+   "path": ".github/workflows/scanner-security.yml",
+   "sha": "ce941e9eff9400034e2f2731f81558d1e84d9bff",
+   "fork": false
+  },
+  {
+   "repo": "jgutierrezdtt/UCAV-DevSecOps",
+   "path": ".github/workflows/step1-detect-sast.yml",
+   "sha": "ca932aa15cd8204dcfea4b4f1fc7710c9616e278",
+   "fork": false
+  },
+  {
+   "repo": "danijm99/Desarrollo-Seguro",
+   "path": ".github/workflows/step1-detect-sast.yml",
+   "sha": "ca932aa15cd8204dcfea4b4f1fc7710c9616e278",
+   "fork": false
+  },
+  {
+   "repo": "Elenadelatorre/DesarrolloSeguro",
+   "path": ".github/workflows/step1-detect-sast.yml",
+   "sha": "ca932aa15cd8204dcfea4b4f1fc7710c9616e278",
+   "fork": false
+  },
+  {
+   "repo": "DorpNay/skills-github-pages",
+   "path": ".github/workflows/quality-sentinels.yml",
+   "sha": "f9330fb6037c80965fd9d6c365a603d666c18e04",
+   "fork": false
+  },
+  {
+   "repo": "PenguinzTech/penguin-rust-plugins",
+   "path": ".github/workflows/plugin-stack-size-controller.yml",
+   "sha": "568ae8aee97b0da050541f8bfdc9a499dce4206f",
+   "fork": false
+  },
+  {
+   "repo": "MrC0001/devops-pipeline",
+   "path": ".github/workflows/ci.yml",
+   "sha": "5611f658a33d94a6282f71f4031ada4c68bdf78a",
+   "fork": false
+  },
+  {
+   "repo": "strangebasisdevs/strange_security",
+   "path": ".github/workflows/security_gate.yml",
+   "sha": "51c5bafc1c82c6f35840c79d557acbc3d8bfd984",
+   "fork": false
+  },
+  {
+   "repo": "patolock/devsecops-lab1",
+   "path": ".github/workflows/ci.yml",
+   "sha": "8bc045c3f7632bc5045b4d22731830e6fcc3a02e",
+   "fork": false
+  },
+  {
+   "repo": "eno-orogun/Refonte-Tasks",
+   "path": ".github/workflows/CyberSec-DevSecOps-Project.yml",
+   "sha": "7aed3319dfc8840fb46ca3c2f7139b87512dc2fc",
+   "fork": false
+  },
+  {
+   "repo": "a-novel/service-json-keys",
+   "path": ".github/workflows/main.yaml",
+   "sha": "21106eaac3aa6ef7ec84e6646ac09f2aff170e1a",
+   "fork": false
+  },
+  {
+   "repo": "Ben-001-sys/IPMP",
+   "path": ".github/workflows/production-ci.yml",
+   "sha": "e83b0ab814d1554704bed08f984d80b153e25dce",
+   "fork": false
+  },
+  {
+   "repo": "paulkarayan/golang-learning",
+   "path": ".github/workflows/dj-broadcast-ci.yml",
+   "sha": "9909a1cbdde00448b3eb1f55fb389501026bec94",
+   "fork": false
+  },
+  {
+   "repo": "marshallguillory86/maintainability-agent",
+   "path": ".github/workflows/quality-gates.yml",
+   "sha": "cac5aedea5f7923ad40aced78931440780d65fe4",
+   "fork": false
+  },
+  {
+   "repo": "mdespain35/game-hub-prime",
+   "path": ".github/workflows/siegepal-security.yml",
+   "sha": "35ce6d48bd9956065a87ff0f576791f87add8c4d",
+   "fork": false
+  },
+  {
+   "repo": "ygmpxwn/shared",
+   "path": ".github/workflows/vuln-watch.yml",
+   "sha": "e151fe629285bd91119f8a61710163e3b7c795a9",
+   "fork": false
+  },
+  {
+   "repo": "Jeffrey-Automations/PyBreeze",
+   "path": ".github/workflows/dev.yml",
+   "sha": "30198d661a07d87b784cc06cc5a93244a7e2f979",
+   "fork": false
+  },
+  {
+   "repo": "venturecrane/crane-console",
+   "path": ".github/workflows/pr-eos-gate.yml",
+   "sha": "05a35e1b8e14198ce3235164f13150b8fcfbdef1",
+   "fork": false
+  },
+  {
+   "repo": "secure-workflows/gaia",
+   "path": ".github/workflows/claude-weekly-audit.yml",
+   "sha": "66448e9eec0b70e64fdb1097defd0e6bd8c7eb22",
+   "fork": false
+  },
+  {
+   "repo": "sameera-insighture/demo-test-cronjob-app",
+   "path": ".github/workflows/sameerademoapp_pr-default-prod_app_bb411bc.yaml",
+   "sha": "af5abb9776834582d4be271f97274a9c6c8c8872",
+   "fork": false
+  },
+  {
+   "repo": "open-nudge/lintkit",
+   "path": ".github/workflows/run-reusable.yml",
+   "sha": "f0a30744f9226323e1f2cd2bde7654871502322f",
+   "fork": false
+  },
+  {
+   "repo": "Ghassen-Hizem/Cart-microservice",
+   "path": ".github/workflows/CI_tests.yml",
+   "sha": "153434d3e1311dd99c5c07badfa7b81106a8175f",
+   "fork": false
+  },
+  {
+   "repo": "AcademySoftwareFoundation/rez",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "4606c64673f932c979e429371bea61118e2da7b7",
+   "fork": false
+  },
+  {
+   "repo": "HariSekhon/SQL-scripts",
+   "path": ".github/workflows/semgrep.yaml",
+   "sha": "3005ed1264ba276ef1d84fb85a22ecf466ac0112",
+   "fork": false
+  },
+  {
+   "repo": "faucetsdn/NetworkML",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "254a6ce3aed8bd160f5da1ac52b41d698369e526",
+   "fork": false
+  },
+  {
+   "repo": "prisma/orm",
+   "path": ".github/workflows/pr-code-security.yml",
+   "sha": "a4e027024ca92cfd6228e430cbbc51eaf48c3382",
+   "fork": false
+  },
+  {
+   "repo": "iosifache/semgrep-rules-manager",
+   "path": ".github/workflows/semgrep.yaml",
+   "sha": "d2933f8520cddf18abe5664dda0b61a9c94d3c71",
+   "fork": false
+  },
+  {
+   "repo": "openvinotoolkit/openvino",
+   "path": ".github/workflows/workflows_scans.yml",
+   "sha": "ec30066a9ec53705a0b99c0a7ca415c21ae114f6",
+   "fork": false
+  },
+  {
+   "repo": "entire-vc/evc-team-relay",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "1caa0d5a0548af8820eb89b49dbd0b7a46cd08f0",
+   "fork": false
+  },
+  {
+   "repo": "stefano-meschiari/sklearn-classifiers-playground",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "24cf05c872d6124d84c7685aa772f99ffb0d3316",
+   "fork": false
+  },
+  {
+   "repo": "SamuelDonovan/minimost",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "60bda1dd37f918d5902275399ded3fefa5ab979a",
+   "fork": false
+  },
+  {
+   "repo": "dominikmi/ansible-homelab",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "24cf05c872d6124d84c7685aa772f99ffb0d3316",
+   "fork": false
+  },
+  {
+   "repo": "anantshri/wordpress_tricks",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "36447cee8f62a24dcd170a9b3c31a9b7ef070262",
+   "fork": false
+  },
+  {
+   "repo": "r2cexamples/govwa",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "617682df9a16134c90411e0ee354dd1ab6bf8109",
+   "fork": false
+  },
+  {
+   "repo": "snipkit/snipkit-js",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "3a0dde38f537ead02955aaa11be3ce355beae65a",
+   "fork": false
+  },
+  {
+   "repo": "Prevailaz/drink",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "b0ce1f2c44cb72dc18848d563a480e38eaafcd8c",
+   "fork": false
+  },
+  {
+   "repo": "jonweng1/SGTEST",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "957072860a090c4bbcafde06e3e27a7d73324d50",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-parallax-image",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "f65f253e44585104a9efa7cb9e42130feda84452",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-checkout-fees-for-woocommerce",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "f65f253e44585104a9efa7cb9e42130feda84452",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-qode-essential-addons",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "f65f253e44585104a9efa7cb9e42130feda84452",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-contact-form-7-confirm-email-feild",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "8ed7a90311fc14cddb33b5ee05d254a476442d61",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-reviews-plus",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "8ed7a90311fc14cddb33b5ee05d254a476442d61",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/themes-appointment-blue",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "a293733c86dcec8a29e7e1a223f60e2fb6263613",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-tagembed-widget",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "00e7665ad4b3f9709ff198ad6a5f341ab79bc786",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-user-login-history",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "00e7665ad4b3f9709ff198ad6a5f341ab79bc786",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-booking-system",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "00e7665ad4b3f9709ff198ad6a5f341ab79bc786",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-disable-user-gravatar",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "00e7665ad4b3f9709ff198ad6a5f341ab79bc786",
+   "fork": false
+  },
+  {
+   "repo": "ldn-training/Ibrat-javaspringvulny-app",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "4841a0e4e9371c72d42cc506f9e323bf786eddd9",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-turbo-addons-elementor",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "8ed7a90311fc14cddb33b5ee05d254a476442d61",
+   "fork": false
+  },
+  {
+   "repo": "ThatDevShparki/semgrep-tutorial",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "24cf05c872d6124d84c7685aa772f99ffb0d3316",
+   "fork": false
+  },
+  {
+   "repo": "ericblanco/macula",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "24cf05c872d6124d84c7685aa772f99ffb0d3316",
+   "fork": false
+  },
+  {
+   "repo": "xaviercho/get",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "36447cee8f62a24dcd170a9b3c31a9b7ef070262",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-gdpr-cookie-compliance",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "f65f253e44585104a9efa7cb9e42130feda84452",
+   "fork": false
+  },
+  {
+   "repo": "abelochi/burp1",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "24cf05c872d6124d84c7685aa772f99ffb0d3316",
+   "fork": false
+  },
+  {
+   "repo": "qualcomm-linux/meta-qcom-arduino",
+   "path": ".github/workflows/qcom-preflight-checks.yml",
+   "sha": "43f3c18b00e0e4ee4247a54f82d699377807e268",
+   "fork": false
+  },
+  {
+   "repo": "kayzen-lyon/sentinel-kayzen",
+   "path": ".github/workflows/ci.yml",
+   "sha": "d51c26467390fc5284396b161b2825329faff9d1",
+   "fork": false
+  },
+  {
+   "repo": "416rehman/Guardrails",
+   "path": ".github/workflows/scan.yml",
+   "sha": "72cd69b7487df43889e13935bebab5066460256a",
+   "fork": false
+  },
+  {
+   "repo": "it23158818/WEBGOAT",
+   "path": ".github/workflows/sast.yml",
+   "sha": "aa8e83bf428f4b510e43ac8527627a26e8ca50b8",
+   "fork": false
+  },
+  {
+   "repo": "secure-workflows/konnect-portal",
+   "path": ".github/workflows/sast.yaml",
+   "sha": "bca573ec2beda022e115d11da9e9ef5113f7da80",
+   "fork": false
+  },
+  {
+   "repo": "LethaboMH14/V.U.KA--Geekulcha",
+   "path": ".github/workflows/checks.yml",
+   "sha": "5895bf8314f6b97772187cd91cbd0ac1cebc3bc4",
+   "fork": false
+  },
+  {
+   "repo": "sismosmart-dev/sismosmart-web",
+   "path": ".github/workflows/security.yml",
+   "sha": "e1090e3868ca87a231edca7d666bc6ca5185f72f",
+   "fork": false
+  },
+  {
+   "repo": "shashikiran6sk/DealersDrive",
+   "path": ".github/workflows/security.yml",
+   "sha": "d4373a76a33a527a1bb4f0b33ac2196f6fba5b24",
+   "fork": false
+  },
+  {
+   "repo": "gastonbarbaccia/poc_shield_dev",
+   "path": ".github/workflows/security.yml",
+   "sha": "2ba885b15aa6d6779abe2cd99dab1d5ccc20c1c4",
+   "fork": false
+  },
+  {
+   "repo": "Kumbuka-ai/kumbuka-dispatch",
+   "path": ".github/workflows/security.yml",
+   "sha": "c375be84cbaf0d57985860bc38025a5df0f5a40d",
+   "fork": false
+  },
+  {
+   "repo": "batuhanmeral/movie-tv-review",
+   "path": ".github/workflows/security.yml",
+   "sha": "a51ef23d43df888f0604d16819621bd311b6310b",
+   "fork": false
+  },
+  {
+   "repo": "christianseiwaldat-collab/Grabenplaner",
+   "path": ".github/workflows/security.yml",
+   "sha": "2084f8c8b22c92520ae50469014dbd2037666d78",
+   "fork": false
+  },
+  {
+   "repo": "ayushsingh257/SentraDesk",
+   "path": ".github/workflows/ci.yml",
+   "sha": "35f56d55230e6cc46d79a53b45352f61370f3405",
+   "fork": false
+  },
+  {
+   "repo": "Mdsoare/comparador-lista-web",
+   "path": ".github/workflows/ci-pipeline.yml",
+   "sha": "690e0b97d10217ab61d26ad5712ccb7689f85d1e",
+   "fork": false
+  },
+  {
+   "repo": "josongmin/quanta-ai-ide-v2",
+   "path": ".github/workflows/ci.yml",
+   "sha": "a08f7581d1f9c655e4159413f8ccc88b67278a3c",
+   "fork": false
+  },
+  {
+   "repo": "benjaminDELPECH/exam-drill-frontend",
+   "path": ".github/workflows/ci.yml",
+   "sha": "0e49c905001154e61bb7bc7f44bcebe0511b07b0",
+   "fork": false
+  },
+  {
+   "repo": "justinmoon/rmp-counter",
+   "path": ".github/workflows/ci.yml",
+   "sha": "2ae4a34e96ac0665f04ab93669900167762d2a48",
+   "fork": false
+  },
+  {
+   "repo": "milos85vasic/My-Patreon-Manager",
+   "path": ".github/workflows/ci.yml",
+   "sha": "4d36ca7a73e3fec10190b5553725c21a75ae5792",
+   "fork": false
+  },
+  {
+   "repo": "NiiKez/Portfolio",
+   "path": ".github/workflows/ci.yml",
+   "sha": "462bd526ee2cfdbb3f02aef9751def4dd56c9b9d",
+   "fork": false
+  },
+  {
+   "repo": "NguyenQuan121321/VovinamApiNode",
+   "path": ".github/workflows/ci.yml",
+   "sha": "0333a711cd8abc0fc7943272e9ae41bd660c9cbd",
+   "fork": false
+  },
+  {
+   "repo": "Luucaaas/cube-s3-petite-maison-epouvante",
+   "path": ".github/workflows/ci.yml",
+   "sha": "f3df218734d7a83cbda504c1064965376a334ca7",
+   "fork": false
+  },
+  {
+   "repo": "LFSCamargo/go.boilerplate",
+   "path": ".github/workflows/ci.yml",
+   "sha": "cbb9b58ed2e7d1dfc77d0a2ce9e655a9f6e4ae67",
+   "fork": false
+  },
+  {
+   "repo": "ngochai2909/kuberag-platform",
+   "path": ".github/workflows/ci.yml",
+   "sha": "385c7cb005fadcb4193c41a0f83e77cf8ca5c3f7",
+   "fork": false
+  },
+  {
+   "repo": "devrafaelbrauner/fincontrol",
+   "path": ".github/workflows/security.yml",
+   "sha": "dc14a3d44d9520f19daee8ee4fa9a9f37ef9aeb3",
+   "fork": false
+  },
+  {
+   "repo": "equipo-essia/equipo-ESSIA-meditriage",
+   "path": ".github/workflows/security.yml",
+   "sha": "c18df4105a2e7b6559f415b07c8a13ddad2ad6dd",
+   "fork": false
+  },
+  {
+   "repo": "ItachiSusie/bookbridge",
+   "path": ".github/workflows/security.yml",
+   "sha": "1fa025c62201e91c5a5397411eef91647b5c18a5",
+   "fork": false
+  },
+  {
+   "repo": "ersinkoc/reverse-proxy-manager",
+   "path": ".github/workflows/security.yml",
+   "sha": "4a26a5e9442e46ba75d42f15b0d950244d8080a3",
+   "fork": false
+  },
+  {
+   "repo": "nowfox/fastapi-sample-on-aws",
+   "path": ".github/workflows/pull-request-check.yaml",
+   "sha": "67d1d0bb65c9f82421f403f7ffaa06f9dfd4129c",
+   "fork": false
+  },
+  {
+   "repo": "arunstiwari/compliance-pic-dss-app",
+   "path": ".github/workflows/devsecops.yml",
+   "sha": "af35405cd29fa23fdfe92623d96caf7d917503b0",
+   "fork": false
+  },
+  {
+   "repo": "emanbruiz/cms-seguridad",
+   "path": ".github/workflows/seguridad.yml",
+   "sha": "278e277a4dc1b5cd0bf1ab5ff174cbe9b53a65f2",
+   "fork": false
+  },
+  {
+   "repo": "sparajuli05/E2E-DevSecOps-pipeline",
+   "path": ".github/workflows/devsecops.yml",
+   "sha": "0f365ede272a268b5bedbd9d19f76559f2edaead",
+   "fork": false
+  },
+  {
+   "repo": "kyaulabs/prism",
+   "path": ".github/workflows/ci.yml",
+   "sha": "8e62721c3d7fee0b6143b60991faf87777ae5b6b",
+   "fork": false
+  },
+  {
+   "repo": "uday169/test-advanced-security",
+   "path": ".github/workflows/sarif-upload.yml",
+   "sha": "7446c22bb0f2ecfda69d1f0a8389a0d05f4f201b",
+   "fork": false
+  },
+  {
+   "repo": "onkarghugare08/devboard-starter",
+   "path": ".github/workflows/code-quality.yml",
+   "sha": "ba925ac648979e5774ef26464050cce5f789f05a",
+   "fork": false
+  },
+  {
+   "repo": "Cmerrill1713/neuroforge-ai-platform",
+   "path": ".github/workflows/security-scan.yml",
+   "sha": "be0e205d72d134dd01063be40317c48c086943a1",
+   "fork": false
+  },
+  {
+   "repo": "bigcasinobrands-crypto/crypto-casino",
+   "path": ".github/workflows/security-scan.yml",
+   "sha": "53ddea108c0c1d9b3ae04e37851cf70b6fc66f08",
+   "fork": false
+  },
+  {
+   "repo": "ChiragxMalik/Security-Testing-Pipeline",
+   "path": ".github/workflows/security-scan.yml",
+   "sha": "8639dfa41c165581ef7f589bfd815d5b5dd52f9b",
+   "fork": false
+  },
+  {
+   "repo": "daily-forge-systems/.github",
+   "path": ".github/workflows/security-scan.yml",
+   "sha": "3c4611ba4d4489cedf5d39d861b23d270fb0d425",
+   "fork": false
+  },
+  {
+   "repo": "T-Dourgarian/owasp-sast-eval",
+   "path": ".github/workflows/serial-hybrids.yml",
+   "sha": "75774664e10f6015177306170e6eeed99ffc8e7d",
+   "fork": false
+  },
+  {
+   "repo": "PunterDev/tradepilot",
+   "path": ".github/workflows/security-scans.yml",
+   "sha": "8fdfd722ba387066d353512848e683befbcca5a8",
+   "fork": false
+  },
+  {
+   "repo": "epireve/academic-agent",
+   "path": ".github/workflows/ci-cd.yml",
+   "sha": "7539c1a2fb150f7982b7129a97cd533326b9c3bb",
+   "fork": false
+  },
+  {
+   "repo": "mickey-kras/hindsight-memory-router",
+   "path": ".github/workflows/ci.yml",
+   "sha": "edc7ca8e1d4f4769f9ff97471ae08141f154a92a",
+   "fork": false
+  },
+  {
+   "repo": "rafagr1984-debug/candid",
+   "path": ".github/workflows/scanner-security.yml",
+   "sha": "ce941e9eff9400034e2f2731f81558d1e84d9bff",
+   "fork": false
+  },
+  {
+   "repo": "jgutierrezdtt/UCAV-DevSecOps",
+   "path": ".github/workflows/step1-detect-sast.yml",
+   "sha": "ca932aa15cd8204dcfea4b4f1fc7710c9616e278",
+   "fork": false
+  },
+  {
+   "repo": "danijm99/Desarrollo-Seguro",
+   "path": ".github/workflows/step1-detect-sast.yml",
+   "sha": "ca932aa15cd8204dcfea4b4f1fc7710c9616e278",
+   "fork": false
+  },
+  {
+   "repo": "Elenadelatorre/DesarrolloSeguro",
+   "path": ".github/workflows/step1-detect-sast.yml",
+   "sha": "ca932aa15cd8204dcfea4b4f1fc7710c9616e278",
+   "fork": false
+  },
+  {
+   "repo": "DorpNay/skills-github-pages",
+   "path": ".github/workflows/quality-sentinels.yml",
+   "sha": "f9330fb6037c80965fd9d6c365a603d666c18e04",
+   "fork": false
+  },
+  {
+   "repo": "PenguinzTech/penguin-rust-plugins",
+   "path": ".github/workflows/plugin-stack-size-controller.yml",
+   "sha": "568ae8aee97b0da050541f8bfdc9a499dce4206f",
+   "fork": false
+  },
+  {
+   "repo": "MrC0001/devops-pipeline",
+   "path": ".github/workflows/ci.yml",
+   "sha": "5611f658a33d94a6282f71f4031ada4c68bdf78a",
+   "fork": false
+  },
+  {
+   "repo": "barad1tos/MimicEngine",
+   "path": ".github/workflows/dependabot-auto-merge.yml",
+   "sha": "5e5613ca5d42b8d34909a121a1c06d6cf115b15e",
+   "fork": false
+  },
+  {
+   "repo": "strangebasisdevs/strange_security",
+   "path": ".github/workflows/security_gate.yml",
+   "sha": "51c5bafc1c82c6f35840c79d557acbc3d8bfd984",
+   "fork": false
+  },
+  {
+   "repo": "patolock/devsecops-lab1",
+   "path": ".github/workflows/ci.yml",
+   "sha": "8bc045c3f7632bc5045b4d22731830e6fcc3a02e",
+   "fork": false
+  },
+  {
+   "repo": "MatVerse-Hub/Captals",
+   "path": ".github/workflows/ci-cd.yml",
+   "sha": "4f5888e5d154e50beab10f205afcdcc32f102658",
+   "fork": false
+  },
+  {
+   "repo": "Gh0s777tt/E-OS",
+   "path": ".github/workflows/security.yml",
+   "sha": "b1f88af04fef4f9c1e1ca6468d3274940bbb0de8",
+   "fork": false
+  },
+  {
+   "repo": "E-OS-S/E-OS",
+   "path": ".github/workflows/security.yml",
+   "sha": "b1f88af04fef4f9c1e1ca6468d3274940bbb0de8",
+   "fork": false
+  },
+  {
+   "repo": "karenruni/karen",
+   "path": ".github/workflows/jit-security.yml",
+   "sha": "af7160223cea48f11d6f194a8c28a7caf4c7d886",
+   "fork": false
+  },
+  {
+   "repo": "vittop89/pantedu",
+   "path": ".github/workflows/ci.yml",
+   "sha": "566ac7d3c7289a1557b9a2bca51caebec4a196fc",
+   "fork": false
+  },
+  {
+   "repo": "Ben-001-sys/IPMP",
+   "path": ".github/workflows/production-ci.yml",
+   "sha": "e83b0ab814d1554704bed08f984d80b153e25dce",
+   "fork": false
+  },
+  {
+   "repo": "paulkarayan/golang-learning",
+   "path": ".github/workflows/dj-broadcast-ci.yml",
+   "sha": "9909a1cbdde00448b3eb1f55fb389501026bec94",
+   "fork": false
+  },
+  {
+   "repo": "marshallguillory86/maintainability-agent",
+   "path": ".github/workflows/quality-gates.yml",
+   "sha": "cac5aedea5f7923ad40aced78931440780d65fe4",
+   "fork": false
+  },
+  {
+   "repo": "mdespain35/game-hub-prime",
+   "path": ".github/workflows/siegepal-security.yml",
+   "sha": "35ce6d48bd9956065a87ff0f576791f87add8c4d",
+   "fork": false
+  },
+  {
+   "repo": "sato-pharma/phoenix-people-workforce",
+   "path": ".github/workflows/security-scan.yml",
+   "sha": "f672e61890b3fed5a91caf7fb32281142366e758",
+   "fork": false
+  },
+  {
+   "repo": "ygmpxwn/shared",
+   "path": ".github/workflows/vuln-watch.yml",
+   "sha": "e151fe629285bd91119f8a61710163e3b7c795a9",
+   "fork": false
+  },
+  {
+   "repo": "hemmhjn87/ppe-guard",
+   "path": ".github/workflows/ppe_guard_pipeline.yml",
+   "sha": "6a27f7977bf2753b0252aeeb4c326d70f3814b50",
+   "fork": false
+  },
+  {
+   "repo": "PawaraGunathilaka/a-skyu-gitops-2f49ccba",
+   "path": ".github/workflows/container-dev_app_be5e22e_env_05b727d.yaml",
+   "sha": "49c4de234a8ed1ca9a965d91482dbe9ea1942fbc",
+   "fork": false
+  },
+  {
+   "repo": "secure-workflows/gaia",
+   "path": ".github/workflows/claude-weekly-audit.yml",
+   "sha": "66448e9eec0b70e64fdb1097defd0e6bd8c7eb22",
+   "fork": false
+  },
+  {
+   "repo": "Delnegend/axum-auth-gate",
+   "path": ".github/workflows/ci.yml",
+   "sha": "93f69350ee2caa6fcfcd97bf3c8602bcc6e8bfea",
+   "fork": false
+  },
+  {
+   "repo": "open-nudge/lintkit",
+   "path": ".github/workflows/run-reusable.yml",
+   "sha": "f0a30744f9226323e1f2cd2bde7654871502322f",
+   "fork": false
+  },
+  {
+   "repo": "dominikmi/ansible-homelab",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "24cf05c872d6124d84c7685aa772f99ffb0d3316",
+   "fork": false
+  },
+  {
+   "repo": "Kopimi-Ohmlab/opensaw",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "da2713f3a6bb1dadf7c0a0641d8d840de893f092",
+   "fork": false
+  },
+  {
+   "repo": "Asherlc/dofek",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "ce5279e30648a4d4c6b968ee38b883ffc7c85ce5",
+   "fork": false
+  },
+  {
+   "repo": "antonio-amore-akiki/amore",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "00a8a2feb21ec3f8ab5a798470b14df7d2002308",
+   "fork": false
+  },
+  {
+   "repo": "meliketepeli/VulnMyWebsite",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "d7bcbab8a12ab80a81135b013283ac2c5d865616",
+   "fork": false
+  },
+  {
+   "repo": "r0g18/WAF",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "c9bc3ea550b5c04f69382e67d398fee1f87f565e",
+   "fork": false
+  },
+  {
+   "repo": "dandannu/PTConnector",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "00aa57596a6e6b8d5895a2ad4ac53407cdf309a9",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-website-monetization-by-magenet",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "a293733c86dcec8a29e7e1a223f60e2fb6263613",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/themes-appointment-blue",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "a293733c86dcec8a29e7e1a223f60e2fb6263613",
+   "fork": false
+  },
+  {
+   "repo": "amal-viswa/go-lang",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "3b668ec9a83d8cdd09967b373c3d04ebe2923046",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-mailjet-for-wordpress",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "00e7665ad4b3f9709ff198ad6a5f341ab79bc786",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-tagembed-widget",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "00e7665ad4b3f9709ff198ad6a5f341ab79bc786",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-user-login-history",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "00e7665ad4b3f9709ff198ad6a5f341ab79bc786",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-booking-system",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "00e7665ad4b3f9709ff198ad6a5f341ab79bc786",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-disable-user-gravatar",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "00e7665ad4b3f9709ff198ad6a5f341ab79bc786",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-waitlist-woocommerce",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "f8951cc862a3cde9369e756fb160787ce807eee5",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-select-all-categories-and-taxonomies-change-checkbox-to-radio-buttons",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "32ebb2d113023b47e5cf51aa02791a3297add877",
+   "fork": false
+  },
+  {
+   "repo": "manucano8/POO",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "89e649a4ce39b085060fa397388ea23c5791d96d",
+   "fork": false
+  },
+  {
+   "repo": "raviteja4880/quizappbackend",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "d7bcbab8a12ab80a81135b013283ac2c5d865616",
+   "fork": false
+  },
+  {
+   "repo": "ThatDevShparki/semgrep-tutorial",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "24cf05c872d6124d84c7685aa772f99ffb0d3316",
+   "fork": false
+  },
+  {
+   "repo": "ericblanco/macula",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "24cf05c872d6124d84c7685aa772f99ffb0d3316",
+   "fork": false
+  },
+  {
+   "repo": "es0j/codeql-gh",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "88f7d1ef9254c0d85a300c9d9e835c2b3128eceb",
+   "fork": false
+  },
+  {
+   "repo": "Andika1710/nextjs-sample-code",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "d7bcbab8a12ab80a81135b013283ac2c5d865616",
+   "fork": false
+  },
+  {
+   "repo": "kjaewon4/sast-vulnerability-testbed",
+   "path": ".github/workflows/semgrep-oss.yml",
+   "sha": "7ee1eb45915e67ce4db75f315e30474c8570550b",
+   "fork": false
+  },
+  {
+   "repo": "xaviercho/get",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "36447cee8f62a24dcd170a9b3c31a9b7ef070262",
+   "fork": false
+  },
+  {
+   "repo": "abelochi/burp1",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "24cf05c872d6124d84c7685aa772f99ffb0d3316",
+   "fork": false
+  },
+  {
+   "repo": "ErikVergani/EventManager",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "4c839111d4c5d5b368ccca7390271fc714dfdc17",
+   "fork": false
+  },
+  {
+   "repo": "jonweng1/PHPTEST",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "eb4ed99e113e37d35d883552636a7d23699ebd54",
+   "fork": false
+  },
+  {
+   "repo": "akashpallath/spad",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "c9bc3ea550b5c04f69382e67d398fee1f87f565e",
+   "fork": false
+  },
+  {
+   "repo": "NirajDesale/Dotnet",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "090095b52c1506b37ca665985403ffcd601e50b2",
+   "fork": false
+  },
+  {
+   "repo": "ustaxcourt/ef-cms",
+   "path": ".github/workflows/security-sast.yml",
+   "sha": "5bb61af25dac31867c13bbcfa2839e655197eaa8",
+   "fork": false
+  },
+  {
+   "repo": "PostHog/posthog",
+   "path": ".github/workflows/shellcheck.yml",
+   "sha": "4ff8c76b916ac822118d513ce18b566ba8813be1",
+   "fork": false
+  },
+  {
+   "repo": "Cerebras/vscode-cerebras-chat",
+   "path": ".github/workflows/security-check.yml",
+   "sha": "6a3e2d9d773876e1ef84fe20912e7e6e10e5a9ad",
+   "fork": false
+  },
+  {
+   "repo": "awslabs/stickler",
+   "path": ".github/workflows/security.yaml",
+   "sha": "8d7e892a4d8080a35134af8dd3e367237ff1d111",
+   "fork": false
+  },
+  {
+   "repo": "tatari-tv/github-required-workflows",
+   "path": ".github/workflows/sast.yaml",
+   "sha": "1658ffebd5d1dd04495bb59209f9c4397db92689",
+   "fork": false
+  },
+  {
+   "repo": "neomatrix369/rag-params-finder",
+   "path": ".github/workflows/ci.yml",
+   "sha": "354933c18665bd2970a06caee35b36c1899ef5d2",
+   "fork": false
+  },
+  {
+   "repo": "whiskybeer/toolrecall",
+   "path": ".github/workflows/linux-ci.yml",
+   "sha": "cd2283f6d3132695887fe64d450fff0f10946477",
+   "fork": false
+  },
+  {
+   "repo": "MrArun005/reportwright",
+   "path": ".github/workflows/qa-security.yml",
+   "sha": "b6394338489f156dd5add32bb581ad2bb309b91f",
+   "fork": false
+  },
+  {
+   "repo": "Satya8848/whatsapp_connect",
+   "path": ".github/workflows/linters.yml",
+   "sha": "c83f00365c42fc7520792398f6a4b73903c6d366",
+   "fork": false
+  },
+  {
+   "repo": "Pitchlyapp/pitchly-oauth",
+   "path": ".github/workflows/sast.yml",
+   "sha": "ab46c06fa9e41ffcdc71f562592bc848cc9bd724",
+   "fork": false
+  },
+  {
+   "repo": "bartsanchez/lengcol",
+   "path": ".github/workflows/tox.yml",
+   "sha": "594df13e51a1d5aba46410668f54b75ccf372e1e",
+   "fork": false
+  },
+  {
+   "repo": "kayzen-lyon/sentinel-kayzen",
+   "path": ".github/workflows/ci.yml",
+   "sha": "d51c26467390fc5284396b161b2825329faff9d1",
+   "fork": false
+  },
+  {
+   "repo": "DiegoHahn/Solar-hub",
+   "path": ".github/workflows/ci.yml",
+   "sha": "578550d7cc23a37731ac5f92b85c47d8d25c0dc5",
+   "fork": false
+  },
+  {
+   "repo": "NicoENDYs/SecurityModule",
+   "path": ".github/workflows/ci.yml",
+   "sha": "5ad4d5631dcfb5002924177f43af5297343fdf75",
+   "fork": false
+  },
+  {
+   "repo": "proxylat/tictack",
+   "path": ".github/workflows/ci.yml",
+   "sha": "3aefe5a5cdcace7de246f680cf773e0951e2af59",
+   "fork": false
+  },
+  {
+   "repo": "erkos-hq/pluvian",
+   "path": ".github/workflows/ci.yml",
+   "sha": "adfc097c391eaad908fe0e2a741d5919fa4de64b",
+   "fork": false
+  },
+  {
+   "repo": "seanmdalton/pulsestage",
+   "path": ".github/workflows/ci.yaml",
+   "sha": "d9bc9c091929e270eaddd2fd22d45548f338ba68",
+   "fork": false
+  },
+  {
+   "repo": "it23158818/WEBGOAT",
+   "path": ".github/workflows/sast.yml",
+   "sha": "aa8e83bf428f4b510e43ac8527627a26e8ca50b8",
+   "fork": false
+  },
+  {
+   "repo": "cyrilnoel/projetdevops",
+   "path": ".github/workflows/lint.yml",
+   "sha": "73e8d139e685c714faa5cab794ee51af8da416eb",
+   "fork": false
+  },
+  {
+   "repo": "ministryofjustice/laa-inquests-api",
+   "path": ".github/workflows/sast.yml",
+   "sha": "cc7b7553a26d5777d8af35c5f6c05e184cdb3157",
+   "fork": false
+  },
+  {
+   "repo": "Tech4Good-Community/erpnext",
+   "path": ".github/workflows/linters.yml",
+   "sha": "94b76b12ce7628cc72c4a0604dbcbbd8c48b2cef",
+   "fork": false
+  },
+  {
+   "repo": "shashikiran6sk/DealersDrive",
+   "path": ".github/workflows/security.yml",
+   "sha": "d4373a76a33a527a1bb4f0b33ac2196f6fba5b24",
+   "fork": false
+  },
+  {
+   "repo": "gastonbarbaccia/poc_shield_dev",
+   "path": ".github/workflows/security.yml",
+   "sha": "2ba885b15aa6d6779abe2cd99dab1d5ccc20c1c4",
+   "fork": false
+  },
+  {
+   "repo": "Kumbuka-ai/kumbuka-dispatch",
+   "path": ".github/workflows/security.yml",
+   "sha": "c375be84cbaf0d57985860bc38025a5df0f5a40d",
+   "fork": false
+  },
+  {
+   "repo": "batuhanmeral/movie-tv-review",
+   "path": ".github/workflows/security.yml",
+   "sha": "a51ef23d43df888f0604d16819621bd311b6310b",
+   "fork": false
+  },
+  {
+   "repo": "christianseiwaldat-collab/Grabenplaner",
+   "path": ".github/workflows/security.yml",
+   "sha": "2084f8c8b22c92520ae50469014dbd2037666d78",
+   "fork": false
+  },
+  {
+   "repo": "ayushsingh257/SentraDesk",
+   "path": ".github/workflows/ci.yml",
+   "sha": "35f56d55230e6cc46d79a53b45352f61370f3405",
+   "fork": false
+  },
+  {
+   "repo": "Luucaaas/cube-s3-petite-maison-epouvante",
+   "path": ".github/workflows/ci.yml",
+   "sha": "f3df218734d7a83cbda504c1064965376a334ca7",
+   "fork": false
+  },
+  {
+   "repo": "hxllzindev/secure-saas-lab",
+   "path": ".github/workflows/ci.yml",
+   "sha": "c6660cf1d4167a61bb9990c2ffe50b8d86bb44dc",
+   "fork": false
+  },
+  {
+   "repo": "ddroege6/TangledWed_Lab",
+   "path": ".github/workflows/ci.yml",
+   "sha": "7a2f1639f3964af2dd716c5d0a66d6d366ff44d8",
+   "fork": false
+  },
+  {
+   "repo": "lisu188/fall-of-nouraajd",
+   "path": ".github/workflows/static-analysis.yml",
+   "sha": "ad15b7d387fca77fd91f370c34e255559c727412",
+   "fork": false
+  },
+  {
+   "repo": "LFSCamargo/go.boilerplate",
+   "path": ".github/workflows/ci.yml",
+   "sha": "cbb9b58ed2e7d1dfc77d0a2ce9e655a9f6e4ae67",
+   "fork": false
+  },
+  {
+   "repo": "ngochai2909/kuberag-platform",
+   "path": ".github/workflows/ci.yml",
+   "sha": "385c7cb005fadcb4193c41a0f83e77cf8ca5c3f7",
+   "fork": false
+  },
+  {
+   "repo": "slipalison/jdi-cli",
+   "path": ".github/workflows/ci.yml",
+   "sha": "1c2556902c816dca509d55e7efb9317a03e09e47",
+   "fork": false
+  },
+  {
+   "repo": "ersinkoc/reverse-proxy-manager",
+   "path": ".github/workflows/security.yml",
+   "sha": "4a26a5e9442e46ba75d42f15b0d950244d8080a3",
+   "fork": false
+  },
+  {
+   "repo": "ayodejijesse9-ui/artisanconnect",
+   "path": ".github/workflows/security.yml",
+   "sha": "715e217a29719c11bc9c3b53d1e8ff5e6304316d",
+   "fork": false
+  },
+  {
+   "repo": "3ndym10n/ai-agent-onboarding-lite",
+   "path": ".github/workflows/security.yml",
+   "sha": "23ff2abeca7ef5d1111f55ba24cb8d4a8d3ad57b",
+   "fork": false
+  },
+  {
+   "repo": "nowfox/fastapi-sample-on-aws",
+   "path": ".github/workflows/pull-request-check.yaml",
+   "sha": "67d1d0bb65c9f82421f403f7ffaa06f9dfd4129c",
+   "fork": false
+  },
+  {
+   "repo": "emanbruiz/cms-seguridad",
+   "path": ".github/workflows/seguridad.yml",
+   "sha": "278e277a4dc1b5cd0bf1ab5ff174cbe9b53a65f2",
+   "fork": false
+  },
+  {
+   "repo": "sparajuli05/E2E-DevSecOps-pipeline",
+   "path": ".github/workflows/devsecops.yml",
+   "sha": "0f365ede272a268b5bedbd9d19f76559f2edaead",
+   "fork": false
+  },
+  {
+   "repo": "kazunguyen/philobiblus",
+   "path": ".github/workflows/security.yaml",
+   "sha": "af6b3cfc4e267d78eb8cb87b3b26bfff5198c48b",
+   "fork": false
+  },
+  {
+   "repo": "EliorMachlev/CurrenciX",
+   "path": ".github/workflows/code-scanning-report.yaml",
+   "sha": "3f983f7322964e6010a1deae5181725ecb3a55c9",
+   "fork": false
+  },
+  {
+   "repo": "TakumiOkayasu/Velocity-DB",
+   "path": ".github/workflows/security-scan.yml",
+   "sha": "1e32ad04d40c8b9beae36bb88eaf46e1511b7c7d",
+   "fork": false
+  },
+  {
+   "repo": "ChiragxMalik/Security-Testing-Pipeline",
+   "path": ".github/workflows/security-scan.yml",
+   "sha": "8639dfa41c165581ef7f589bfd815d5b5dd52f9b",
+   "fork": false
+  },
+  {
+   "repo": "daily-forge-systems/.github",
+   "path": ".github/workflows/security-scan.yml",
+   "sha": "3c4611ba4d4489cedf5d39d861b23d270fb0d425",
+   "fork": false
+  },
+  {
+   "repo": "PunterDev/tradepilot",
+   "path": ".github/workflows/security-scans.yml",
+   "sha": "8fdfd722ba387066d353512848e683befbcca5a8",
+   "fork": false
+  },
+  {
+   "repo": "AadityaRJ01/PolicyForge",
+   "path": ".github/workflows/docker-publish.yml",
+   "sha": "ea8ae550df81e9f5379f97fdbc989fbefa3c349e",
+   "fork": false
+  },
+  {
+   "repo": "UdeeshaRukshan/ssd_backup_maintain",
+   "path": ".github/workflows/dependency-scan.yml",
+   "sha": "9c7dc6a7fb84cfb9c0875718d297ae75b9d560cb",
+   "fork": false
+  },
+  {
+   "repo": "mor80/hse-secdev-course-project-mor80",
+   "path": ".github/workflows/ci-sast-secrets.yml",
+   "sha": "9e86a84eb6c7c3db44b7d3420c388c283b981d8c",
+   "fork": false
+  },
+  {
+   "repo": "niyu07/BulletFeed",
+   "path": ".github/workflows/backend-security.yml",
+   "sha": "803951158130c193427b0dd60a869263c3e808b1",
+   "fork": false
+  },
+  {
+   "repo": "jgutierrezdtt/UCAV-DevSecOps",
+   "path": ".github/workflows/step1-detect-sast.yml",
+   "sha": "ca932aa15cd8204dcfea4b4f1fc7710c9616e278",
+   "fork": false
+  },
+  {
+   "repo": "aloktiwarigit/sunil_trading_comp",
+   "path": ".github/workflows/cloud-functions-ci.yml",
+   "sha": "0420ba72498bb66eeb0109d49198c39cdf65bbae",
+   "fork": false
+  },
+  {
+   "repo": "barad1tos/MimicEngine",
+   "path": ".github/workflows/dependabot-auto-merge.yml",
+   "sha": "5e5613ca5d42b8d34909a121a1c06d6cf115b15e",
+   "fork": false
+  },
+  {
+   "repo": "MatVerse-Hub/Captals",
+   "path": ".github/workflows/ci-cd.yml",
+   "sha": "4f5888e5d154e50beab10f205afcdcc32f102658",
+   "fork": false
+  },
+  {
+   "repo": "Gh0s777tt/E-OS",
+   "path": ".github/workflows/security.yml",
+   "sha": "b1f88af04fef4f9c1e1ca6468d3274940bbb0de8",
+   "fork": false
+  },
+  {
+   "repo": "SamoraDC/FinancialAuditAgenticSystem",
+   "path": ".github/workflows/ci-cd.yml",
+   "sha": "b929a351483cf81325a33d4ac565ffae95ff968b",
+   "fork": false
+  },
+  {
+   "repo": "BOHICA-LABS/vsdd-factory",
+   "path": ".github/workflows/ci.yml",
+   "sha": "81998601d6d03fc1c4c57f485fcb6f8cc4afb718",
+   "fork": false
+  },
+  {
+   "repo": "karenruni/karen",
+   "path": ".github/workflows/jit-security.yml",
+   "sha": "af7160223cea48f11d6f194a8c28a7caf4c7d886",
+   "fork": false
+  },
+  {
+   "repo": "vittop89/pantedu",
+   "path": ".github/workflows/ci.yml",
+   "sha": "566ac7d3c7289a1557b9a2bca51caebec4a196fc",
+   "fork": false
+  },
+  {
+   "repo": "B4rz99/fidy-ai",
+   "path": ".github/workflows/ci.yml",
+   "sha": "29eb448b931e8adf743c2042972c05e49c910976",
+   "fork": false
+  },
+  {
+   "repo": "paulkarayan/golang-learning",
+   "path": ".github/workflows/dj-broadcast-ci.yml",
+   "sha": "9909a1cbdde00448b3eb1f55fb389501026bec94",
+   "fork": false
+  },
+  {
+   "repo": "Softsensor-org/ai-agent-setup",
+   "path": ".github/workflows/dprs-report.yml",
+   "sha": "35d423814d9bd9f8371b791036272d42a06547b7",
+   "fork": false
+  },
+  {
+   "repo": "sato-pharma/phoenix-people-workforce",
+   "path": ".github/workflows/security-scan.yml",
+   "sha": "f672e61890b3fed5a91caf7fb32281142366e758",
+   "fork": false
+  },
+  {
+   "repo": "wilson323/llmchat",
+   "path": ".github/workflows/enterprise-ci-cd.yml",
+   "sha": "c35cc13e5b14a9db969cd20b1f69064fda69367f",
+   "fork": false
+  },
+  {
+   "repo": "ThameeraSithnuwan/docker-cron-example",
+   "path": ".github/workflows/container-prod_app_cf5561d_env_26168a6.yaml",
+   "sha": "ea4cd1eab9ccdcdbd70016b67a7f71db1a44843a",
+   "fork": false
+  },
+  {
+   "repo": "hemmhjn87/ppe-guard",
+   "path": ".github/workflows/ppe_guard_pipeline.yml",
+   "sha": "6a27f7977bf2753b0252aeeb4c326d70f3814b50",
+   "fork": false
+  },
+  {
+   "repo": "ThameeraSithnuwan/my-new-app",
+   "path": ".github/workflows/web-app-dev_app_40a9585_env_9558cc7.yaml",
+   "sha": "a8bb56ddc89265b51582cf1f0b58752d7d3f38c3",
+   "fork": false
+  },
+  {
+   "repo": "PawaraGunathilaka/a-skyu-gitops-2f49ccba",
+   "path": ".github/workflows/container-dev_app_be5e22e_env_05b727d.yaml",
+   "sha": "49c4de234a8ed1ca9a965d91482dbe9ea1942fbc",
+   "fork": false
+  },
+  {
+   "repo": "Delnegend/axum-auth-gate",
+   "path": ".github/workflows/ci.yml",
+   "sha": "93f69350ee2caa6fcfcd97bf3c8602bcc6e8bfea",
+   "fork": false
+  },
+  {
+   "repo": "TheHalfMoon/Flind",
+   "path": ".github/workflows/ci-alerts-devex.yml",
+   "sha": "bb22ce93fcf4c6b123ff8b47d4cd14695ff3f4c7",
+   "fork": false
+  },
+  {
+   "repo": "AcademySoftwareFoundation/rez",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "4606c64673f932c979e429371bea61118e2da7b7",
+   "fork": false
+  },
+  {
+   "repo": "HariSekhon/SQL-scripts",
+   "path": ".github/workflows/semgrep.yaml",
+   "sha": "3005ed1264ba276ef1d84fb85a22ecf466ac0112",
+   "fork": false
+  },
+  {
+   "repo": "prisma/orm",
+   "path": ".github/workflows/pr-code-security.yml",
+   "sha": "a4e027024ca92cfd6228e430cbbc51eaf48c3382",
+   "fork": false
+  },
+  {
+   "repo": "iosifache/semgrep-rules-manager",
+   "path": ".github/workflows/semgrep.yaml",
+   "sha": "d2933f8520cddf18abe5664dda0b61a9c94d3c71",
+   "fork": false
+  },
+  {
+   "repo": "openvinotoolkit/openvino",
+   "path": ".github/workflows/workflows_scans.yml",
+   "sha": "ec30066a9ec53705a0b99c0a7ca415c21ae114f6",
+   "fork": false
+  },
+  {
+   "repo": "serenacofano/serenacofano.github.io",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "e5303548b339ad473af1b2d3dff93aeb949efe88",
+   "fork": false
+  },
+  {
+   "repo": "antonio-amore-akiki/amore",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "00a8a2feb21ec3f8ab5a798470b14df7d2002308",
+   "fork": false
+  },
+  {
+   "repo": "meliketepeli/VulnMyWebsite",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "d7bcbab8a12ab80a81135b013283ac2c5d865616",
+   "fork": false
+  },
+  {
+   "repo": "r0g18/WAF",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "c9bc3ea550b5c04f69382e67d398fee1f87f565e",
+   "fork": false
+  },
+  {
+   "repo": "arthurhoch/kiss-json",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "371bb53c119aa79894ee6a717082809ea39cb89b",
+   "fork": false
+  },
+  {
+   "repo": "backmarket-oss/staff-plus-genai-interviews",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "3c631befd4f0d83a6fd8335dc8ce7ed5e0704888",
+   "fork": false
+  },
+  {
+   "repo": "firasmosbehi/pfa",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "981515526e574c6d49caec53bf712619929f79d2",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-appscenic",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "f8951cc862a3cde9369e756fb160787ce807eee5",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-simple-membership-wp-user-import",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "f8951cc862a3cde9369e756fb160787ce807eee5",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-waitlist-woocommerce",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "f8951cc862a3cde9369e756fb160787ce807eee5",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-no-comments-on-pages",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "32ebb2d113023b47e5cf51aa02791a3297add877",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-tagpages",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "32ebb2d113023b47e5cf51aa02791a3297add877",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-pre-publish-checklist",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "32ebb2d113023b47e5cf51aa02791a3297add877",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-select-all-categories-and-taxonomies-change-checkbox-to-radio-buttons",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "32ebb2d113023b47e5cf51aa02791a3297add877",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-algori-image-video-slider",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "0fc494a7df730bd23836e6bd700a5062ed8bae2b",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-bop-search-box-item-type-for-nav-menus",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "0f212c4a6bb247eca572b571fc9f0fd121c878a7",
+   "fork": false
+  },
+  {
+   "repo": "mattwmorris/sn-create-tags-for-related-cis",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "422e9590a3262e2ddf488704f3a5bafce3d2467c",
+   "fork": false
+  },
+  {
+   "repo": "kjaewon4/sast-vulnerability-testbed",
+   "path": ".github/workflows/semgrep-oss.yml",
+   "sha": "7ee1eb45915e67ce4db75f315e30474c8570550b",
+   "fork": false
+  },
+  {
+   "repo": "vitali87/code-graph-rag",
+   "path": ".github/workflows/build-binaries.yml",
+   "sha": "6c0f482eacd599b2ee1e79984cb0d13e2df86910",
+   "fork": false
+  },
+  {
+   "repo": "AndrewCucuzza/EstuaryGame-Crabaganza",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "ce79c496f36ace9910067004413378f27e07c948",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-pojo-accessibility",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "f8951cc862a3cde9369e756fb160787ce807eee5",
+   "fork": false
+  },
+  {
+   "repo": "NirajDesale/Dotnet",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "090095b52c1506b37ca665985403ffcd601e50b2",
+   "fork": false
+  },
+  {
+   "repo": "PostHog/posthog",
+   "path": ".github/workflows/shellcheck.yml",
+   "sha": "4ff8c76b916ac822118d513ce18b566ba8813be1",
+   "fork": false
+  },
+  {
+   "repo": "alanbem/dclaude",
+   "path": ".github/workflows/ci-cd.yml",
+   "sha": "9a889c4637248203d05fc18899bb87a3057007ff",
+   "fork": false
+  },
+  {
+   "repo": "midego1/kite",
+   "path": ".github/workflows/pr-report.yml",
+   "sha": "8d28f4f8949e4580b84bb01fa5b5e40de8b580c2",
+   "fork": false
+  },
+  {
+   "repo": "Cerebras/vscode-cerebras-chat",
+   "path": ".github/workflows/security-check.yml",
+   "sha": "6a3e2d9d773876e1ef84fe20912e7e6e10e5a9ad",
+   "fork": false
+  },
+  {
+   "repo": "setup-your-mac/SYM-Lite",
+   "path": ".github/workflows/security-scan.yml",
+   "sha": "115b5e927e8efb28170e532ad781baefc76fa7a0",
+   "fork": false
+  },
+  {
+   "repo": "tatari-tv/github-required-workflows",
+   "path": ".github/workflows/sast.yaml",
+   "sha": "1658ffebd5d1dd04495bb59209f9c4397db92689",
+   "fork": false
+  },
+  {
+   "repo": "beep-effect/beep-effect",
+   "path": ".github/workflows/check.yml",
+   "sha": "0c7618861999ae604ae032ce4fd9124391d334e1",
+   "fork": false
+  },
+  {
+   "repo": "txsoft-engineering/mosaic-web-divulgacao",
+   "path": ".github/workflows/ci.yml",
+   "sha": "8fb04ae737cbb9972e8b1e69f3f7f6820ef5c63b",
+   "fork": false
+  },
+  {
+   "repo": "whiskybeer/toolrecall",
+   "path": ".github/workflows/linux-ci.yml",
+   "sha": "cd2283f6d3132695887fe64d450fff0f10946477",
+   "fork": false
+  },
+  {
+   "repo": "Satya8848/whatsapp_connect",
+   "path": ".github/workflows/linters.yml",
+   "sha": "c83f00365c42fc7520792398f6a4b73903c6d366",
+   "fork": false
+  },
+  {
+   "repo": "bobmatnyc/ai-trackdown-pytools",
+   "path": ".github/workflows/ci.yml",
+   "sha": "a32e1c17dd83d8844f86163b5d73840c4cc03e2e",
+   "fork": false
+  },
+  {
+   "repo": "baramundisoftware/bConnect-MCP",
+   "path": ".github/workflows/ci.yml",
+   "sha": "7777c193f194d5137c00a2af2ac42e1242f439fa",
+   "fork": false
+  },
+  {
+   "repo": "JimmyMaina-Cybersec/Pesa-chain",
+   "path": ".github/workflows/ci.yml",
+   "sha": "7f7a4385159b595a90a8e5cb5ce8798383f83c83",
+   "fork": false
+  },
+  {
+   "repo": "NicoENDYs/SecurityModule",
+   "path": ".github/workflows/ci.yml",
+   "sha": "5ad4d5631dcfb5002924177f43af5297343fdf75",
+   "fork": false
+  },
+  {
+   "repo": "proxylat/tictack",
+   "path": ".github/workflows/ci.yml",
+   "sha": "3aefe5a5cdcace7de246f680cf773e0951e2af59",
+   "fork": false
+  },
+  {
+   "repo": "erkos-hq/pluvian",
+   "path": ".github/workflows/ci.yml",
+   "sha": "adfc097c391eaad908fe0e2a741d5919fa4de64b",
+   "fork": false
+  },
+  {
+   "repo": "MehdiDolati/agentic-sdlc",
+   "path": ".github/workflows/ci.yml",
+   "sha": "ae3b3812a1a388a7480f6cee4ba1a1e1979577b7",
+   "fork": false
+  },
+  {
+   "repo": "rxdt/rxdt.github.io",
+   "path": ".github/workflows/ci.yml",
+   "sha": "581ccd73bfc35b71b4e4e2d7a9631f78a4c5fdba",
+   "fork": false
+  },
+  {
+   "repo": "seanmdalton/pulsestage",
+   "path": ".github/workflows/ci.yaml",
+   "sha": "d9bc9c091929e270eaddd2fd22d45548f338ba68",
+   "fork": false
+  },
+  {
+   "repo": "kadirbelkuyu/GithubDevSecOps",
+   "path": ".github/workflows/sast.yml",
+   "sha": "a336ad7ae588d0ce2ab0a0846b2a3b33a917bece",
+   "fork": false
+  },
+  {
+   "repo": "cyrilnoel/projetdevops",
+   "path": ".github/workflows/lint.yml",
+   "sha": "73e8d139e685c714faa5cab794ee51af8da416eb",
+   "fork": false
+  },
+  {
+   "repo": "ministryofjustice/laa-inquests-api",
+   "path": ".github/workflows/sast.yml",
+   "sha": "cc7b7553a26d5777d8af35c5f6c05e184cdb3157",
+   "fork": false
+  },
+  {
+   "repo": "Tech4Good-Community/erpnext",
+   "path": ".github/workflows/linters.yml",
+   "sha": "94b76b12ce7628cc72c4a0604dbcbbd8c48b2cef",
+   "fork": false
+  },
+  {
+   "repo": "airen3339/frappe_erpnext",
+   "path": ".github/workflows/linters.yml",
+   "sha": "94b76b12ce7628cc72c4a0604dbcbbd8c48b2cef",
+   "fork": false
+  },
+  {
+   "repo": "Chhinna/erpnext",
+   "path": ".github/workflows/linters.yml",
+   "sha": "94b76b12ce7628cc72c4a0604dbcbbd8c48b2cef",
+   "fork": false
+  },
+  {
+   "repo": "ERPcompi/ERP",
+   "path": ".github/workflows/linters.yml",
+   "sha": "94b76b12ce7628cc72c4a0604dbcbbd8c48b2cef",
+   "fork": false
+  },
+  {
+   "repo": "devsbranch/erpnext",
+   "path": ".github/workflows/linters.yml",
+   "sha": "94b76b12ce7628cc72c4a0604dbcbbd8c48b2cef",
+   "fork": false
+  },
+  {
+   "repo": "8848digital/Custom-Attendance",
+   "path": ".github/workflows/linters.yml",
+   "sha": "c83f00365c42fc7520792398f6a4b73903c6d366",
+   "fork": false
+  },
+  {
+   "repo": "8848digital/fixed_asset",
+   "path": ".github/workflows/linters.yml",
+   "sha": "c83f00365c42fc7520792398f6a4b73903c6d366",
+   "fork": false
+  },
+  {
+   "repo": "spacecode-art/atlas-security",
+   "path": ".github/workflows/reusable-sast-scan.yml",
+   "sha": "f3ebf143dfca750ef98021c360f0cfed911c13eb",
+   "fork": false
+  },
+  {
+   "repo": "cidverse/test-library-rust-cargo",
+   "path": ".github/workflows/cid-main.yml",
+   "sha": "0342ed7460a94e4b16a4fb3a9cd5c729773a4723",
+   "fork": false
+  },
+  {
+   "repo": "imposeCosts/graphql-waf",
+   "path": ".github/workflows/security.yml",
+   "sha": "08e0403e002f43452caf01de1c2b19cdb893dc2a",
+   "fork": false
+  },
+  {
+   "repo": "schmug/buddies",
+   "path": ".github/workflows/code-review.yml",
+   "sha": "ec873469df1ef0a61089b4990b99362a0f936b37",
+   "fork": false
+  },
+  {
+   "repo": "lippytm/AI-Time-Machines",
+   "path": ".github/workflows/integrations.yml",
+   "sha": "3733c1f35c891feed18ad77c5f26dd4bb62b92e3",
+   "fork": false
+  },
+  {
+   "repo": "murilogiacometti/polosanca",
+   "path": ".github/workflows/ci.yml",
+   "sha": "f3d5a395be49e675c0b7cc71131b6402d58f6851",
+   "fork": false
+  },
+  {
+   "repo": "hxllzindev/secure-saas-lab",
+   "path": ".github/workflows/ci.yml",
+   "sha": "c6660cf1d4167a61bb9990c2ffe50b8d86bb44dc",
+   "fork": false
+  },
+  {
+   "repo": "ddroege6/TangledWed_Lab",
+   "path": ".github/workflows/ci.yml",
+   "sha": "7a2f1639f3964af2dd716c5d0a66d6d366ff44d8",
+   "fork": false
+  },
+  {
+   "repo": "myst-al/nusa-lingua",
+   "path": ".github/workflows/qa.yml",
+   "sha": "0bc36f208cae48cdd19c011f3bded47b38225c94",
+   "fork": false
+  },
+  {
+   "repo": "siren8289/pivotSeoul_v2",
+   "path": ".github/workflows/ci.yml",
+   "sha": "1a9c7f9bcb21d3575610013a818d3ea4b43d2acb",
+   "fork": false
+  },
+  {
+   "repo": "SanthoshMly/Enterprise-DevSecOps-Pipeline",
+   "path": ".github/workflows/ci.yaml",
+   "sha": "3a72d56a818dbfb0a7e79fd70e3755904ba95a8c",
+   "fork": false
+  },
+  {
+   "repo": "shikagayo/action",
+   "path": ".github/workflows/read.yml",
+   "sha": "d756531e09b15af34f4612e1b583dfab3b6a4d42",
+   "fork": false
+  },
+  {
+   "repo": "lisu188/fall-of-nouraajd",
+   "path": ".github/workflows/static-analysis.yml",
+   "sha": "ad15b7d387fca77fd91f370c34e255559c727412",
+   "fork": false
+  },
+  {
+   "repo": "KrisFernando/GRC",
+   "path": ".github/workflows/security.yml",
+   "sha": "ca6347f876f433b2eaeff1d1c78db3abfda0470c",
+   "fork": false
+  },
+  {
+   "repo": "hihiquan2010/Nhung_dia_danh_Viet_Nam_trong_van_ban_doc_chuong_trinh_Ngu_van_THPT",
+   "path": ".github/workflows/security-checks.yml",
+   "sha": "249b66334a9c522ac69177efbf6c25fdaeee5140",
+   "fork": false
+  },
+  {
+   "repo": "bloksphere/obsidian-vault-graph-3d",
+   "path": ".github/workflows/security-review.yml",
+   "sha": "6dfce4e77083b1d65a3d99db7a535dc82b6adfce",
+   "fork": false
+  },
+  {
+   "repo": "dav-Ste/Davids.Services.Customers",
+   "path": ".github/workflows/pull-request-ci.yml",
+   "sha": "8f515e6514db3bf7e5bf9575b1a59bee89f1d7f0",
+   "fork": false
+  },
+  {
+   "repo": "cidverse/test-library-rust-cargo",
+   "path": ".github/workflows/cid-pull-request.yml",
+   "sha": "e44809be384fa2af92c64481a327da526e785610",
+   "fork": false
+  },
+  {
+   "repo": "S7AGE/user-service",
+   "path": ".github/workflows/deploy.yml",
+   "sha": "6fe32e7c50c8b08df068b154b3bd3a00ebff6e72",
+   "fork": false
+  },
+  {
+   "repo": "Anderzon-cmd/spring-boot-web-api-secure",
+   "path": ".github/workflows/ci-sec.yml",
+   "sha": "7a046b12fb3bfc3fbe8c24ed67fc37a5fe3a2d86",
+   "fork": false
+  },
+  {
+   "repo": "slipalison/jdi-cli",
+   "path": ".github/workflows/ci.yml",
+   "sha": "1c2556902c816dca509d55e7efb9317a03e09e47",
+   "fork": false
+  },
+  {
+   "repo": "Talchain/Inference-Service-Layer",
+   "path": ".github/workflows/security.yml",
+   "sha": "c064660efa7bb3e7d24229dfc20871303f4c4535",
+   "fork": false
+  },
+  {
+   "repo": "ayodejijesse9-ui/artisanconnect",
+   "path": ".github/workflows/security.yml",
+   "sha": "715e217a29719c11bc9c3b53d1e8ff5e6304316d",
+   "fork": false
+  },
+  {
+   "repo": "3ndym10n/ai-agent-onboarding-lite",
+   "path": ".github/workflows/security.yml",
+   "sha": "23ff2abeca7ef5d1111f55ba24cb8d4a8d3ad57b",
+   "fork": false
+  },
+  {
+   "repo": "Heinvv10/CredaFlow",
+   "path": ".github/workflows/security.yml",
+   "sha": "146c8bdd1d0d6d793f3d67b16f06ee97bbf78bd7",
+   "fork": false
+  },
+  {
+   "repo": "Monkey0-9/Delta-",
+   "path": ".github/workflows/security.yml",
+   "sha": "3bdad70689ba2b1c5d689cf37d4fe41d17ccaccd",
+   "fork": false
+  },
+  {
+   "repo": "novo34/cleanops-360",
+   "path": ".github/workflows/b1-no-db.yml",
+   "sha": "46e6dc7c7257c5c9a478d404a1530a78d49f2ccb",
+   "fork": false
+  },
+  {
+   "repo": "kazunguyen/philobiblus",
+   "path": ".github/workflows/security.yaml",
+   "sha": "af6b3cfc4e267d78eb8cb87b3b26bfff5198c48b",
+   "fork": false
+  },
+  {
+   "repo": "VictorKVS/META-FOUNDRY",
+   "path": ".github/workflows/security.yaml",
+   "sha": "0181dd3500c510b23fcaeff4df13893b392b3754",
+   "fork": false
+  },
+  {
+   "repo": "EliorMachlev/CurrenciX",
+   "path": ".github/workflows/code-scanning-report.yaml",
+   "sha": "3f983f7322964e6010a1deae5181725ecb3a55c9",
+   "fork": false
+  },
+  {
+   "repo": "APB-Abner/Hoodi",
+   "path": ".github/workflows/security-pii.yml",
+   "sha": "9837ac7ca321286977fb8f0d54d95b48e5c17d68",
+   "fork": false
+  },
+  {
+   "repo": "DanSan122/marea-fresca-pfc3",
+   "path": ".github/workflows/quality-gate.yml",
+   "sha": "581071a9e2e4ef02d0384e4dbca5d804b931bd2e",
+   "fork": false
+  },
+  {
+   "repo": "TakumiOkayasu/Velocity-DB",
+   "path": ".github/workflows/security-scan.yml",
+   "sha": "1e32ad04d40c8b9beae36bb88eaf46e1511b7c7d",
+   "fork": false
+  },
+  {
+   "repo": "WGRavinduDilhan/ecommerce-platform",
+   "path": ".github/workflows/security-scan.yml",
+   "sha": "38eee5d8a6a3787f435989bd13dc449c4e70c552",
+   "fork": false
+  },
+  {
+   "repo": "AadityaRJ01/PolicyForge",
+   "path": ".github/workflows/docker-publish.yml",
+   "sha": "ea8ae550df81e9f5379f97fdbc989fbefa3c349e",
+   "fork": false
+  },
+  {
+   "repo": "UdeeshaRukshan/ssd_backup_maintain",
+   "path": ".github/workflows/dependency-scan.yml",
+   "sha": "9c7dc6a7fb84cfb9c0875718d297ae75b9d560cb",
+   "fork": false
+  },
+  {
+   "repo": "mor80/hse-secdev-course-project-mor80",
+   "path": ".github/workflows/ci-sast-secrets.yml",
+   "sha": "9e86a84eb6c7c3db44b7d3420c388c283b981d8c",
+   "fork": false
+  },
+  {
+   "repo": "financeflo-ai/capliquify-ai-dashboard-app",
+   "path": ".github/workflows/security-review.yml",
+   "sha": "16ca65779e6bec8e0b3af88fdbce59679fcfeb7f",
+   "fork": false
+  },
+  {
+   "repo": "niyu07/BulletFeed",
+   "path": ".github/workflows/backend-security.yml",
+   "sha": "803951158130c193427b0dd60a869263c3e808b1",
+   "fork": false
+  },
+  {
+   "repo": "danijm99/Desarrollo-Seguro",
+   "path": ".github/workflows/step1-detect-sast.yml",
+   "sha": "ca932aa15cd8204dcfea4b4f1fc7710c9616e278",
+   "fork": false
+  },
+  {
+   "repo": "Elenadelatorre/DesarrolloSeguro",
+   "path": ".github/workflows/step1-detect-sast.yml",
+   "sha": "ca932aa15cd8204dcfea4b4f1fc7710c9616e278",
+   "fork": false
+  },
+  {
+   "repo": "aloktiwarigit/sunil_trading_comp",
+   "path": ".github/workflows/cloud-functions-ci.yml",
+   "sha": "0420ba72498bb66eeb0109d49198c39cdf65bbae",
+   "fork": false
+  },
+  {
+   "repo": "E-OS-S/E-OS",
+   "path": ".github/workflows/security.yml",
+   "sha": "b1f88af04fef4f9c1e1ca6468d3274940bbb0de8",
+   "fork": false
+  },
+  {
+   "repo": "kawakaze430/open-notion",
+   "path": ".github/workflows/shellcheck.yml",
+   "sha": "4ff8c76b916ac822118d513ce18b566ba8813be1",
+   "fork": false
+  },
+  {
+   "repo": "gradio-app/gradio",
+   "path": ".github/workflows/trigger-semgrep.yml",
+   "sha": "41fdff97f91a47ac0b389175b9176c55282dd003",
+   "fork": false
+  },
+  {
+   "repo": "lf-edge/ekuiper",
+   "path": ".github/workflows/semgrep.yaml",
+   "sha": "50aee434941c9ce42cc7a82e8bb124e4b440d572",
+   "fork": false
+  },
+  {
+   "repo": "cloudflare/serverless-registry",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "a562e552138ce2d4b72d0bbe4f53add0f42f30d8",
+   "fork": false
+  },
+  {
+   "repo": "paperless-ngx/paperless-ngx",
+   "path": ".github/workflows/ci-static-analysis.yml",
+   "sha": "1370ae494fbfc761ac3f7f127b7a69b3306dcf88",
+   "fork": false
+  },
+  {
+   "repo": "percy/example-percy-nightwatch",
+   "path": ".github/workflows/Semgrep.yml",
+   "sha": "95c5710d41818ae36365042f3403ad958d592331",
+   "fork": false
+  },
+  {
+   "repo": "hzEnv71/feedlink",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "81681c8bcbe50668f3e45cddb644ed811a389614",
+   "fork": false
+  },
+  {
+   "repo": "r-spacex/submanager",
+   "path": ".github/workflows/semgrep-analysis.yaml",
+   "sha": "b41104a041a37c76efe037af4a03cce3bc700bd0",
+   "fork": false
+  },
+  {
+   "repo": "vilkinsons/vilkinsons",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "7e20ec7363637291bbdc86210deaef86b83d3ee2",
+   "fork": false
+  },
+  {
+   "repo": "TralahM/tekmpesa",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "88636d8b9ab395b9f153b915dc0847f7cc0e7869",
+   "fork": false
+  },
+  {
+   "repo": "serenacofano/serenacofano.github.io",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "e5303548b339ad473af1b2d3dff93aeb949efe88",
+   "fork": false
+  },
+  {
+   "repo": "auth0-blog/react-native-auth0-demo",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "84ef974b8ca823913f9e52f984e97ac7d517ab26",
+   "fork": false
+  },
+  {
+   "repo": "arthurhoch/kiss-json",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "371bb53c119aa79894ee6a717082809ea39cb89b",
+   "fork": false
+  },
+  {
+   "repo": "backmarket-oss/staff-plus-genai-interviews",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "3c631befd4f0d83a6fd8335dc8ce7ed5e0704888",
+   "fork": false
+  },
+  {
+   "repo": "firasmosbehi/pfa",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "981515526e574c6d49caec53bf712619929f79d2",
+   "fork": false
+  },
+  {
+   "repo": "nholuongut/packer",
+   "path": ".github/workflows/semgrep-cloud.yaml",
+   "sha": "4ec2457422a8f246e858b6dcd204997850cb7392",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-appscenic",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "f8951cc862a3cde9369e756fb160787ce807eee5",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-simple-membership-wp-user-import",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "f8951cc862a3cde9369e756fb160787ce807eee5",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-no-comments-on-pages",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "32ebb2d113023b47e5cf51aa02791a3297add877",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-tagpages",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "32ebb2d113023b47e5cf51aa02791a3297add877",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-pre-publish-checklist",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "32ebb2d113023b47e5cf51aa02791a3297add877",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-wp-subscribe",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "0fc494a7df730bd23836e6bd700a5062ed8bae2b",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-cleverreach-wp",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "0fc494a7df730bd23836e6bd700a5062ed8bae2b",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-algori-image-video-slider",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "0fc494a7df730bd23836e6bd700a5062ed8bae2b",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/themes-himalayas",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "0f212c4a6bb247eca572b571fc9f0fd121c878a7",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-log-cleaner-for-ithemes-security",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "0f212c4a6bb247eca572b571fc9f0fd121c878a7",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-bop-search-box-item-type-for-nav-menus",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "0f212c4a6bb247eca572b571fc9f0fd121c878a7",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-mask-form-elementor",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "eebf7c8ae41b8f75b7be05c17ae23e24d111feff",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-autocomplete-address-for-woocommerce",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "adc3fe1fa4a2ea4b5c590a2309bac5e41e54c0ca",
+   "fork": false
+  },
+  {
+   "repo": "raviteja4880/quizappbackend",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "d7bcbab8a12ab80a81135b013283ac2c5d865616",
+   "fork": false
+  },
+  {
+   "repo": "mattwmorris/sn-create-tags-for-related-cis",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "422e9590a3262e2ddf488704f3a5bafce3d2467c",
+   "fork": false
+  },
+  {
+   "repo": "Andika1710/nextjs-sample-code",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "d7bcbab8a12ab80a81135b013283ac2c5d865616",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-easy-optimizer",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "0f212c4a6bb247eca572b571fc9f0fd121c878a7",
+   "fork": false
+  },
+  {
+   "repo": "rodrigoabreu22/softwate-baseline-ses25_110",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "507553f6c5b762865b5796f88f79e7458caa8bc7",
+   "fork": false
+  },
+  {
+   "repo": "Xeyn19/Ipay",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "736ddf45cf21ffdb1760bf78bd9e158697ebf1b2",
+   "fork": false
+  },
+  {
+   "repo": "alangonzalez/poc",
+   "path": ".github/workflows/semgrep.main.yml",
+   "sha": "e7a73d8359bba99691f672190176a5f2d22c29cf",
+   "fork": false
+  },
+  {
+   "repo": "vitali87/code-graph-rag",
+   "path": ".github/workflows/build-binaries.yml",
+   "sha": "6c0f482eacd599b2ee1e79984cb0d13e2df86910",
+   "fork": false
+  },
+  {
+   "repo": "AndrewCucuzza/EstuaryGame-Crabaganza",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "ce79c496f36ace9910067004413378f27e07c948",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-pojo-accessibility",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "f8951cc862a3cde9369e756fb160787ce807eee5",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-auto-terms-of-service-and-privacy-policy",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "0f212c4a6bb247eca572b571fc9f0fd121c878a7",
+   "fork": false
+  },
+  {
+   "repo": "akashpallath/spad",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "c9bc3ea550b5c04f69382e67d398fee1f87f565e",
+   "fork": false
+  },
+  {
+   "repo": "Victor725/test_sast",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "5b9a291b77cedd5c0f6658d4cd01b715f294f685",
+   "fork": false
+  },
+  {
+   "repo": "hghasdf/repoa",
+   "path": ".github/workflows/semgrep.yaml",
+   "sha": "1a82b79109be32477a55e4d73b64a6f47217c89e",
+   "fork": false
+  },
+  {
+   "repo": "PostHog/posthog",
+   "path": ".github/workflows/publish-replay-anonymizer-crate.yml",
+   "sha": "38061f972777c4bcda1ed3015ab78d990f69ab60",
+   "fork": false
+  },
+  {
+   "repo": "alanbem/dclaude",
+   "path": ".github/workflows/ci-cd.yml",
+   "sha": "9a889c4637248203d05fc18899bb87a3057007ff",
+   "fork": false
+  },
+  {
+   "repo": "midego1/kite",
+   "path": ".github/workflows/pr-report.yml",
+   "sha": "8d28f4f8949e4580b84bb01fa5b5e40de8b580c2",
+   "fork": false
+  },
+  {
+   "repo": "setup-your-mac/SYM-Lite",
+   "path": ".github/workflows/security-scan.yml",
+   "sha": "115b5e927e8efb28170e532ad781baefc76fa7a0",
+   "fork": false
+  },
+  {
+   "repo": "yeongseon/azure-functions-db-python",
+   "path": ".github/workflows/security.yml",
+   "sha": "e358b74a469da830bb4d8367c276c5c981fcc051",
+   "fork": false
+  },
+  {
+   "repo": "beep-effect/beep-effect",
+   "path": ".github/workflows/check.yml",
+   "sha": "0c7618861999ae604ae032ce4fd9124391d334e1",
+   "fork": false
+  },
+  {
+   "repo": "txsoft-engineering/mosaic-web-divulgacao",
+   "path": ".github/workflows/ci.yml",
+   "sha": "8fb04ae737cbb9972e8b1e69f3f7f6820ef5c63b",
+   "fork": false
+  },
+  {
+   "repo": "bobmatnyc/ai-trackdown-pytools",
+   "path": ".github/workflows/ci.yml",
+   "sha": "a32e1c17dd83d8844f86163b5d73840c4cc03e2e",
+   "fork": false
+  },
+  {
+   "repo": "baramundisoftware/bConnect-MCP",
+   "path": ".github/workflows/ci.yml",
+   "sha": "7777c193f194d5137c00a2af2ac42e1242f439fa",
+   "fork": false
+  },
+  {
+   "repo": "JimmyMaina-Cybersec/Pesa-chain",
+   "path": ".github/workflows/ci.yml",
+   "sha": "7f7a4385159b595a90a8e5cb5ce8798383f83c83",
+   "fork": false
+  },
+  {
+   "repo": "MehdiDolati/agentic-sdlc",
+   "path": ".github/workflows/ci.yml",
+   "sha": "ae3b3812a1a388a7480f6cee4ba1a1e1979577b7",
+   "fork": false
+  },
+  {
+   "repo": "rxdt/rxdt.github.io",
+   "path": ".github/workflows/ci.yml",
+   "sha": "581ccd73bfc35b71b4e4e2d7a9631f78a4c5fdba",
+   "fork": false
+  },
+  {
+   "repo": "Tamircohen28/repo-bug-learner",
+   "path": ".github/workflows/ci.yml",
+   "sha": "778d96c20db9db9db9d414c8c0b22d6190bef12d",
+   "fork": false
+  },
+  {
+   "repo": "kadirbelkuyu/GithubDevSecOps",
+   "path": ".github/workflows/sast.yml",
+   "sha": "a336ad7ae588d0ce2ab0a0846b2a3b33a917bece",
+   "fork": false
+  },
+  {
+   "repo": "airen3339/frappe_erpnext",
+   "path": ".github/workflows/linters.yml",
+   "sha": "94b76b12ce7628cc72c4a0604dbcbbd8c48b2cef",
+   "fork": false
+  },
+  {
+   "repo": "Chhinna/erpnext",
+   "path": ".github/workflows/linters.yml",
+   "sha": "94b76b12ce7628cc72c4a0604dbcbbd8c48b2cef",
+   "fork": false
+  },
+  {
+   "repo": "ERPcompi/ERP",
+   "path": ".github/workflows/linters.yml",
+   "sha": "94b76b12ce7628cc72c4a0604dbcbbd8c48b2cef",
+   "fork": false
+  },
+  {
+   "repo": "devsbranch/erpnext",
+   "path": ".github/workflows/linters.yml",
+   "sha": "94b76b12ce7628cc72c4a0604dbcbbd8c48b2cef",
+   "fork": false
+  },
+  {
+   "repo": "8848digital/Custom-Attendance",
+   "path": ".github/workflows/linters.yml",
+   "sha": "c83f00365c42fc7520792398f6a4b73903c6d366",
+   "fork": false
+  },
+  {
+   "repo": "8848digital/fixed_asset",
+   "path": ".github/workflows/linters.yml",
+   "sha": "c83f00365c42fc7520792398f6a4b73903c6d366",
+   "fork": false
+  },
+  {
+   "repo": "spacecode-art/atlas-security",
+   "path": ".github/workflows/reusable-sast-scan.yml",
+   "sha": "f3ebf143dfca750ef98021c360f0cfed911c13eb",
+   "fork": false
+  },
+  {
+   "repo": "cidverse/test-library-rust-cargo",
+   "path": ".github/workflows/cid-main.yml",
+   "sha": "0342ed7460a94e4b16a4fb3a9cd5c729773a4723",
+   "fork": false
+  },
+  {
+   "repo": "imposeCosts/graphql-waf",
+   "path": ".github/workflows/security.yml",
+   "sha": "08e0403e002f43452caf01de1c2b19cdb893dc2a",
+   "fork": false
+  },
+  {
+   "repo": "lkolo-prez/template-frontend-nextjs",
+   "path": ".github/workflows/security.yml",
+   "sha": "ce4bfabb2828a3eb61b75474e3d6df25840b2712",
+   "fork": false
+  },
+  {
+   "repo": "Fabianooliveirasilva/SENTINELX",
+   "path": ".github/workflows/ci.yml",
+   "sha": "edf338eac58b3398d689a0b6a1a5cb4892533009",
+   "fork": false
+  },
+  {
+   "repo": "schmug/buddies",
+   "path": ".github/workflows/code-review.yml",
+   "sha": "ec873469df1ef0a61089b4990b99362a0f936b37",
+   "fork": false
+  },
+  {
+   "repo": "lippytm/AI-Time-Machines",
+   "path": ".github/workflows/integrations.yml",
+   "sha": "3733c1f35c891feed18ad77c5f26dd4bb62b92e3",
+   "fork": false
+  },
+  {
+   "repo": "murilogiacometti/polosanca",
+   "path": ".github/workflows/ci.yml",
+   "sha": "f3d5a395be49e675c0b7cc71131b6402d58f6851",
+   "fork": false
+  },
+  {
+   "repo": "myst-al/nusa-lingua",
+   "path": ".github/workflows/qa.yml",
+   "sha": "0bc36f208cae48cdd19c011f3bded47b38225c94",
+   "fork": false
+  },
+  {
+   "repo": "siren8289/pivotSeoul_v2",
+   "path": ".github/workflows/ci.yml",
+   "sha": "1a9c7f9bcb21d3575610013a818d3ea4b43d2acb",
+   "fork": false
+  },
+  {
+   "repo": "Anish-Guntreddi/a11y-portfolio",
+   "path": ".github/workflows/ci.yml",
+   "sha": "35e872a94322c331583e6cb2a2ef02ef28ad2b3d",
+   "fork": false
+  },
+  {
+   "repo": "tienhai2808/instay-ai",
+   "path": ".github/workflows/ci.yml",
+   "sha": "c69c4e6788700b7708617d622933b1d8314e1fcb",
+   "fork": false
+  },
+  {
+   "repo": "Kerneural/S-cool",
+   "path": ".github/workflows/ci.yml",
+   "sha": "f074893808b5903d1ea373ec1184725419e9f2c0",
+   "fork": false
+  },
+  {
+   "repo": "BryanPacker/jewelry-Proway-Exercise",
+   "path": ".github/workflows/ci.yml",
+   "sha": "c82f14c72208ddf8fdc4b019d63b8e044b3668df",
+   "fork": false
+  },
+  {
+   "repo": "pnook301-code/Ai-ck",
+   "path": ".github/workflows/ci.yml",
+   "sha": "1e24c6c2b1d87febbb4b490eded7204a39a6de45",
+   "fork": false
+  },
+  {
+   "repo": "xaneeeey/VoltPath",
+   "path": ".github/workflows/ci.yml",
+   "sha": "7db43bf77c81959a381d43a86d5d96398b694169",
+   "fork": false
+  },
+  {
+   "repo": "SanthoshMly/Enterprise-DevSecOps-Pipeline",
+   "path": ".github/workflows/ci.yaml",
+   "sha": "3a72d56a818dbfb0a7e79fd70e3755904ba95a8c",
+   "fork": false
+  },
+  {
+   "repo": "abdurahim50/medibook",
+   "path": ".github/workflows/ci.yml",
+   "sha": "6b54ac9696c9140246bb189063cf2f93e0fe2e57",
+   "fork": false
+  },
+  {
+   "repo": "Rev4nchist/Continuous-Claude-v3",
+   "path": ".github/workflows/ccv3-checks.yml",
+   "sha": "e271bda79cd6d899b126fde5dd3f676bfdf57cf6",
+   "fork": false
+  },
+  {
+   "repo": "beait/ba3tration-trial",
+   "path": ".github/workflows/ba3tration.yml",
+   "sha": "1787e7cbdafeef657cd41fda87bec4bb27d9a03c",
+   "fork": false
+  },
+  {
+   "repo": "peiman/vaultmind",
+   "path": ".github/workflows/ci.yml",
+   "sha": "f21f750f504637fd0196adead06842ed38b4c9f3",
+   "fork": false
+  },
+  {
+   "repo": "SamoraDC/FinancialAuditAgenticSystem",
+   "path": ".github/workflows/ci-cd.yml",
+   "sha": "b929a351483cf81325a33d4ac565ffae95ff968b",
+   "fork": false
+  },
+  {
+   "repo": "joao-Devr/devsecops-trilha-joao-Pedro",
+   "path": ".github/workflows/workflow.yaml",
+   "sha": "0d634bb7f2bca4d327c659b8387aa2599a0d6eee",
+   "fork": false
+  },
+  {
+   "repo": "BOHICA-LABS/vsdd-factory",
+   "path": ".github/workflows/ci.yml",
+   "sha": "81998601d6d03fc1c4c57f485fcb6f8cc4afb718",
+   "fork": false
+  },
+  {
+   "repo": "B4rz99/fidy-ai",
+   "path": ".github/workflows/ci.yml",
+   "sha": "29eb448b931e8adf743c2042972c05e49c910976",
+   "fork": false
+  },
+  {
+   "repo": "Coalescent-Emergence/.github",
+   "path": ".github/workflows/reusable-security.yml",
+   "sha": "0d2fcde5ff853a774608289aca92df93ac034c38",
+   "fork": false
+  },
+  {
+   "repo": "kushigaur3103-svg/TimeCodeSecurity--action-test",
+   "path": ".github/workflows/boss_arenas_showdown.yml",
+   "sha": "a9bf4eba4c144bbee3810dc2358cb5c9a7cfd063",
+   "fork": false
+  },
+  {
+   "repo": "Softsensor-org/ai-agent-setup",
+   "path": ".github/workflows/dprs-report.yml",
+   "sha": "35d423814d9bd9f8371b791036272d42a06547b7",
+   "fork": false
+  },
+  {
+   "repo": "harvard-ea/inno-platform-ci",
+   "path": ".github/workflows/platform-ci.yml",
+   "sha": "cbc3d854a19201b804ddeed4147adbcfbf525229",
+   "fork": false
+  },
+  {
+   "repo": "wilson323/llmchat",
+   "path": ".github/workflows/enterprise-ci-cd.yml",
+   "sha": "c35cc13e5b14a9db969cd20b1f69064fda69367f",
+   "fork": false
+  },
+  {
+   "repo": "ThameeraSithnuwan/docker-cron-example",
+   "path": ".github/workflows/container-prod_app_cf5561d_env_26168a6.yaml",
+   "sha": "ea4cd1eab9ccdcdbd70016b67a7f71db1a44843a",
+   "fork": false
+  },
+  {
+   "repo": "itzcole03/A1Betting7-13.2",
+   "path": ".github/workflows/production-ci-cd.yml",
+   "sha": "3880dc6d2cb38d85a9ff9d06ec493adf0fc41c91",
+   "fork": false
+  },
+  {
+   "repo": "opensetlist-db/opensetlist",
+   "path": ".github/workflows/event-detail-perf.yml",
+   "sha": "1cfa64afd516212965b1e810a0feb59487f7cb30",
+   "fork": false
+  },
+  {
+   "repo": "ThameeraSithnuwan/my-new-app",
+   "path": ".github/workflows/web-app-dev_app_40a9585_env_9558cc7.yaml",
+   "sha": "a8bb56ddc89265b51582cf1f0b58752d7d3f38c3",
+   "fork": false
+  },
+  {
+   "repo": "check-org-new/checkk-testing",
+   "path": ".github/workflows/ri-custom_custom-staging-staging_app_ce60349_env_9bc77a3.yaml",
+   "sha": "3bede5bb4976d9ce4dd76b58f25dbef134638cb2",
+   "fork": false
+  },
+  {
+   "repo": "kawakaze430/open-notion",
+   "path": ".github/workflows/shellcheck.yml",
+   "sha": "4ff8c76b916ac822118d513ce18b566ba8813be1",
+   "fork": false
+  },
+  {
+   "repo": "digicatapult/dtdl-parser",
+   "path": ".github/workflows/test.yml",
+   "sha": "765c8d38a4094fec968c76c1277f27cc97cfc66b",
+   "fork": false
+  },
+  {
+   "repo": "Ridmi-INS/test-lambda",
+   "path": ".github/workflows/test-lambda_pr-basic_app_0faf02a.yaml",
+   "sha": "eda1149b1adf4c0cae248f221afd9c5391ffa435",
+   "fork": false
+  },
+  {
+   "repo": "gradio-app/gradio",
+   "path": ".github/workflows/trigger-semgrep.yml",
+   "sha": "41fdff97f91a47ac0b389175b9176c55282dd003",
+   "fork": false
+  },
+  {
+   "repo": "lf-edge/ekuiper",
+   "path": ".github/workflows/semgrep.yaml",
+   "sha": "50aee434941c9ce42cc7a82e8bb124e4b440d572",
+   "fork": false
+  },
+  {
+   "repo": "webpwnized/mutillidae",
+   "path": ".github/workflows/scan-with-semgrep.yml",
+   "sha": "12325ede4e0e80281cae8fd5565be73fa697b255",
+   "fork": false
+  },
+  {
+   "repo": "cloudflare/serverless-registry",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "a562e552138ce2d4b72d0bbe4f53add0f42f30d8",
+   "fork": false
+  },
+  {
+   "repo": "razorpay/devstack",
+   "path": ".github/workflows/semgrep.yaml",
+   "sha": "bccd1495306de01a18146a24179071385db4fba7",
+   "fork": false
+  },
+  {
+   "repo": "paperless-ngx/paperless-ngx",
+   "path": ".github/workflows/ci-static-analysis.yml",
+   "sha": "1370ae494fbfc761ac3f7f127b7a69b3306dcf88",
+   "fork": false
+  },
+  {
+   "repo": "percy/example-percy-nightwatch",
+   "path": ".github/workflows/Semgrep.yml",
+   "sha": "95c5710d41818ae36365042f3403ad958d592331",
+   "fork": false
+  },
+  {
+   "repo": "browserstack/chitragupta-node",
+   "path": ".github/workflows/Semgrep.yml",
+   "sha": "95c5710d41818ae36365042f3403ad958d592331",
+   "fork": false
+  },
+  {
+   "repo": "browserstack/espresso-browserstack",
+   "path": ".github/workflows/Semgrep.yml",
+   "sha": "95c5710d41818ae36365042f3403ad958d592331",
+   "fork": false
+  },
+  {
+   "repo": "felmoltor/goLAPS",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "cb9104cae1c2bfd74e5808a88227e2b542670521",
+   "fork": false
+  },
+  {
+   "repo": "browserstack/xunit-browserstack",
+   "path": ".github/workflows/Semgrep.yml",
+   "sha": "95c5710d41818ae36365042f3403ad958d592331",
+   "fork": false
+  },
+  {
+   "repo": "percy/example-percy-espresso-java",
+   "path": ".github/workflows/Semgrep.yml",
+   "sha": "95c5710d41818ae36365042f3403ad958d592331",
+   "fork": false
+  },
+  {
+   "repo": "hzEnv71/feedlink",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "81681c8bcbe50668f3e45cddb644ed811a389614",
+   "fork": false
+  },
+  {
+   "repo": "r-spacex/submanager",
+   "path": ".github/workflows/semgrep-analysis.yaml",
+   "sha": "b41104a041a37c76efe037af4a03cce3bc700bd0",
+   "fork": false
+  },
+  {
+   "repo": "vilkinsons/vilkinsons",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "7e20ec7363637291bbdc86210deaef86b83d3ee2",
+   "fork": false
+  },
+  {
+   "repo": "MulleFoundation/.github",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "69cdd86344d5a0161f964f204b3e94974bcae901",
+   "fork": false
+  },
+  {
+   "repo": "TralahM/tekmpesa",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "88636d8b9ab395b9f153b915dc0847f7cc0e7869",
+   "fork": false
+  },
+  {
+   "repo": "auth0-blog/react-native-auth0-demo",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "84ef974b8ca823913f9e52f984e97ac7d517ab26",
+   "fork": false
+  },
+  {
+   "repo": "web3dopamine/extension",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "16f309ff0ef3087dbd75027d6fe84428110fe927",
+   "fork": false
+  },
+  {
+   "repo": "mjtechguy/cinema-lab-vite",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "29e80f452b176f64e4ef727951458181611e2189",
+   "fork": false
+  },
+  {
+   "repo": "nholuongut/packer",
+   "path": ".github/workflows/semgrep-cloud.yaml",
+   "sha": "4ec2457422a8f246e858b6dcd204997850cb7392",
+   "fork": false
+  },
+  {
+   "repo": "cy-suite/gradio",
+   "path": ".github/workflows/trigger-semgrep.yml",
+   "sha": "41fdff97f91a47ac0b389175b9176c55282dd003",
+   "fork": false
+  },
+  {
+   "repo": "tabrezahmed51/gradio_0118",
+   "path": ".github/workflows/trigger-semgrep.yml",
+   "sha": "41fdff97f91a47ac0b389175b9176c55282dd003",
+   "fork": false
+  },
+  {
+   "repo": "Prasanth595/gradio",
+   "path": ".github/workflows/trigger-semgrep.yml",
+   "sha": "41fdff97f91a47ac0b389175b9176c55282dd003",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-wp-subscribe",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "0fc494a7df730bd23836e6bd700a5062ed8bae2b",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-cleverreach-wp",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "0fc494a7df730bd23836e6bd700a5062ed8bae2b",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/themes-himalayas",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "0f212c4a6bb247eca572b571fc9f0fd121c878a7",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-log-cleaner-for-ithemes-security",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "0f212c4a6bb247eca572b571fc9f0fd121c878a7",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-wp-analytify",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "eebf7c8ae41b8f75b7be05c17ae23e24d111feff",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-cf7-to-api-basic-auth",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "eebf7c8ae41b8f75b7be05c17ae23e24d111feff",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-anchor-episodes-index",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "eebf7c8ae41b8f75b7be05c17ae23e24d111feff",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-mask-form-elementor",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "eebf7c8ae41b8f75b7be05c17ae23e24d111feff",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-autocomplete-address-for-woocommerce",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "adc3fe1fa4a2ea4b5c590a2309bac5e41e54c0ca",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-custom-css-pro",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "93518efc179f6829445ed42ee0fd469f05a4e2b3",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-poptics",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "eebf7c8ae41b8f75b7be05c17ae23e24d111feff",
+   "fork": false
+  },
+  {
+   "repo": "kayalvizhikayal768-maker/Simple-to-do-app",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "ee7f4b721a44ce93b0b32b8c89f3c0af09ae2dba",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-easy-optimizer",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "0f212c4a6bb247eca572b571fc9f0fd121c878a7",
+   "fork": false
+  },
+  {
+   "repo": "rodrigoabreu22/softwate-baseline-ses25_110",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "507553f6c5b762865b5796f88f79e7458caa8bc7",
+   "fork": false
+  },
+  {
+   "repo": "Xeyn19/Ipay",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "736ddf45cf21ffdb1760bf78bd9e158697ebf1b2",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-registration-form-for-woocommerce",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "adc3fe1fa4a2ea4b5c590a2309bac5e41e54c0ca",
+   "fork": false
+  },
+  {
+   "repo": "muratariku0903/summary-training",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "af5d7fbf7552f142562403fb960fbfabe2bf3fc7",
+   "fork": false
+  },
+  {
+   "repo": "alangonzalez/poc",
+   "path": ".github/workflows/semgrep.main.yml",
+   "sha": "e7a73d8359bba99691f672190176a5f2d22c29cf",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-auto-terms-of-service-and-privacy-policy",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "0f212c4a6bb247eca572b571fc9f0fd121c878a7",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-foogallery",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "adc3fe1fa4a2ea4b5c590a2309bac5e41e54c0ca",
+   "fork": false
+  },
+  {
+   "repo": "Victor725/test_sast",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "5b9a291b77cedd5c0f6658d4cd01b715f294f685",
+   "fork": false
+  },
+  {
+   "repo": "hghasdf/repoa",
+   "path": ".github/workflows/semgrep.yaml",
+   "sha": "1a82b79109be32477a55e4d73b64a6f47217c89e",
+   "fork": false
+  },
+  {
+   "repo": "PostHog/posthog",
+   "path": ".github/workflows/publish-replay-anonymizer-crate.yml",
+   "sha": "38061f972777c4bcda1ed3015ab78d990f69ab60",
+   "fork": false
+  },
+  {
+   "repo": "yeongseon/azure-functions-db-python",
+   "path": ".github/workflows/security.yml",
+   "sha": "e358b74a469da830bb4d8367c276c5c981fcc051",
+   "fork": false
+  },
+  {
+   "repo": "LisBerndt/zap-mcp-server",
+   "path": ".github/workflows/security.yml",
+   "sha": "5aa250a97537f10fc521763b3d70dee9fdbff429",
+   "fork": false
+  },
+  {
+   "repo": "SavelevMatthew/mono-pub",
+   "path": ".github/workflows/nodejs.packages.ci.yml",
+   "sha": "3faa3bc012a2cae7e46e9efff1a7754311e6bc60",
+   "fork": false
+  },
+  {
+   "repo": "rxdt/rxdt.github.io",
+   "path": ".github/workflows/ci.yml",
+   "sha": "581ccd73bfc35b71b4e4e2d7a9631f78a4c5fdba",
+   "fork": false
+  },
+  {
+   "repo": "shikagayo/action",
+   "path": ".github/workflows/read.yml",
+   "sha": "d756531e09b15af34f4612e1b583dfab3b6a4d42",
+   "fork": false
+  },
+  {
+   "repo": "KrisFernando/GRC",
+   "path": ".github/workflows/security.yml",
+   "sha": "ca6347f876f433b2eaeff1d1c78db3abfda0470c",
+   "fork": false
+  },
+  {
+   "repo": "cccteam/github-workflows",
+   "path": ".github/workflows/golang-ci.yml",
+   "sha": "51d48aba4f7574675a3265785084a7010294172a",
+   "fork": false
+  },
+  {
+   "repo": "bloksphere/obsidian-vault-graph-3d",
+   "path": ".github/workflows/security-review.yml",
+   "sha": "6dfce4e77083b1d65a3d99db7a535dc82b6adfce",
+   "fork": false
+  },
+  {
+   "repo": "dav-Ste/Davids.Services.Customers",
+   "path": ".github/workflows/pull-request-ci.yml",
+   "sha": "8f515e6514db3bf7e5bf9575b1a59bee89f1d7f0",
+   "fork": false
+  },
+  {
+   "repo": "cidverse/test-library-rust-cargo",
+   "path": ".github/workflows/cid-pull-request.yml",
+   "sha": "e44809be384fa2af92c64481a327da526e785610",
+   "fork": false
+  },
+  {
+   "repo": "cidverse/test-helm-chart",
+   "path": ".github/workflows/cid-pull-request.yml",
+   "sha": "9516f6160a9b980225e343eb4c07ba5bc904a754",
+   "fork": false
+  },
+  {
+   "repo": "S7AGE/user-service",
+   "path": ".github/workflows/deploy.yml",
+   "sha": "6fe32e7c50c8b08df068b154b3bd3a00ebff6e72",
+   "fork": false
+  },
+  {
+   "repo": "Anderzon-cmd/spring-boot-web-api-secure",
+   "path": ".github/workflows/ci-sec.yml",
+   "sha": "7a046b12fb3bfc3fbe8c24ed67fc37a5fe3a2d86",
+   "fork": false
+  },
+  {
+   "repo": "Yoppy03work/seccampminiYamanashi",
+   "path": ".github/workflows/checks.yml",
+   "sha": "ef6c4a633d5ca3398a63f704f253279bcc790485",
+   "fork": false
+  },
+  {
+   "repo": "Talchain/Inference-Service-Layer",
+   "path": ".github/workflows/security.yml",
+   "sha": "c064660efa7bb3e7d24229dfc20871303f4c4535",
+   "fork": false
+  },
+  {
+   "repo": "Monkey0-9/Delta-",
+   "path": ".github/workflows/security.yml",
+   "sha": "3bdad70689ba2b1c5d689cf37d4fe41d17ccaccd",
+   "fork": false
+  },
+  {
+   "repo": "novo34/cleanops-360",
+   "path": ".github/workflows/b1-no-db.yml",
+   "sha": "46e6dc7c7257c5c9a478d404a1530a78d49f2ccb",
+   "fork": false
+  },
+  {
+   "repo": "BSK-Media/derclinic",
+   "path": ".github/workflows/security.yml",
+   "sha": "ef7df09f10e094309808b3e94268e49c72be3e73",
+   "fork": false
+  },
+  {
+   "repo": "kigutig/workcontrol",
+   "path": ".github/workflows/security.yml",
+   "sha": "f0bf5f45455e5d483f4d4d7cc03aa56c266477b0",
+   "fork": false
+  },
+  {
+   "repo": "VictorKVS/META-FOUNDRY",
+   "path": ".github/workflows/security.yaml",
+   "sha": "0181dd3500c510b23fcaeff4df13893b392b3754",
+   "fork": false
+  },
+  {
+   "repo": "AminaGhannem/github-repo-search",
+   "path": ".github/workflows/security-ci.yml",
+   "sha": "a15f673101856982c329088d182baa495371bd84",
+   "fork": false
+  },
+  {
+   "repo": "INNOVA-MINEDUC/DIGIKAL",
+   "path": ".github/workflows/frontend-ci.yml",
+   "sha": "483b8bdaae55c008e22ee7855babf5672c2fb57d",
+   "fork": false
+  },
+  {
+   "repo": "WilliamSmithEdward/pyVBAanalysis",
+   "path": ".github/workflows/publish.yml",
+   "sha": "d500af2e50e136a523a94ee132130fe052852ec8",
+   "fork": false
+  },
+  {
+   "repo": "APB-Abner/Hoodi",
+   "path": ".github/workflows/security-pii.yml",
+   "sha": "9837ac7ca321286977fb8f0d54d95b48e5c17d68",
+   "fork": false
+  },
+  {
+   "repo": "DanSan122/marea-fresca-pfc3",
+   "path": ".github/workflows/quality-gate.yml",
+   "sha": "581071a9e2e4ef02d0384e4dbca5d804b931bd2e",
+   "fork": false
+  },
+  {
+   "repo": "CrisisCore-Systems/Autotrader",
+   "path": ".github/workflows/security-scan.yml",
+   "sha": "74fa500c04bb00e20caefc9f91e126e3627c14d7",
+   "fork": false
+  },
+  {
+   "repo": "WGRavinduDilhan/ecommerce-platform",
+   "path": ".github/workflows/security-scan.yml",
+   "sha": "38eee5d8a6a3787f435989bd13dc449c4e70c552",
+   "fork": false
+  },
+  {
+   "repo": "Vharse/Custom-built-SIEM",
+   "path": ".github/workflows/security-check.yml",
+   "sha": "90a3e92aa0721b7e8fd71ea1e0367d22b0ce690b",
+   "fork": false
+  },
+  {
+   "repo": "financeflo-ai/capliquify-ai-dashboard-app",
+   "path": ".github/workflows/security-review.yml",
+   "sha": "16ca65779e6bec8e0b3af88fdbce59679fcfeb7f",
+   "fork": false
+  },
+  {
+   "repo": "sloweyyy/GreenLedger",
+   "path": ".github/workflows/security.yml",
+   "sha": "5cf8dc381a4995958db264b80227cf367d1a93bf",
+   "fork": false
+  },
+  {
+   "repo": "abdurahim50/medibook",
+   "path": ".github/workflows/ci.yml",
+   "sha": "6b54ac9696c9140246bb189063cf2f93e0fe2e57",
+   "fork": false
+  },
+  {
+   "repo": "Rev4nchist/Continuous-Claude-v3",
+   "path": ".github/workflows/ccv3-checks.yml",
+   "sha": "e271bda79cd6d899b126fde5dd3f676bfdf57cf6",
+   "fork": false
+  },
+  {
+   "repo": "beait/ba3tration-trial",
+   "path": ".github/workflows/ba3tration.yml",
+   "sha": "1787e7cbdafeef657cd41fda87bec4bb27d9a03c",
+   "fork": false
+  },
+  {
+   "repo": "ck9431751506-star/neerops-test-2",
+   "path": ".github/workflows/neerops-deployment.yaml",
+   "sha": "4466a73549a80337ec424557ed839faced214b0d",
+   "fork": false
+  },
+  {
+   "repo": "peiman/vaultmind",
+   "path": ".github/workflows/ci.yml",
+   "sha": "f21f750f504637fd0196adead06842ed38b4c9f3",
+   "fork": false
+  },
+  {
+   "repo": "lkolo-prez/template-backend-typescript",
+   "path": ".github/workflows/ci.yml",
+   "sha": "2e2e00860bdebedf95f6aff4752129357be9ce6f",
+   "fork": false
+  },
+  {
+   "repo": "joao-Devr/devsecops-trilha-joao-Pedro",
+   "path": ".github/workflows/workflow.yaml",
+   "sha": "0d634bb7f2bca4d327c659b8387aa2599a0d6eee",
+   "fork": false
+  },
+  {
+   "repo": "Quantum-L9/Enrichment.Inference.Engine",
+   "path": ".github/workflows/ci.yml",
+   "sha": "50b0138ff4870ab499afd844d221a57cf1183538",
+   "fork": false
+  },
+  {
+   "repo": "datumlabsio/lead-magnet",
+   "path": ".github/workflows/ci.yml",
+   "sha": "0bb252381b1c1678d2b7dfb79229ba86646688ce",
+   "fork": false
+  },
+  {
+   "repo": "5x5x5x5/marketplace",
+   "path": ".github/workflows/maintenance.yml",
+   "sha": "23a2602cbe8d753c57ca67ca24ebd4e411ac45b8",
+   "fork": false
+  },
+  {
+   "repo": "RitunjayBhattTech/VulnScanner",
+   "path": ".github/workflows/vuln-scan.yml",
+   "sha": "3dd16983dfc887c64928c7805a1dd393e8d705e3",
+   "fork": false
+  },
+  {
+   "repo": "Coalescent-Emergence/.github",
+   "path": ".github/workflows/reusable-security.yml",
+   "sha": "0d2fcde5ff853a774608289aca92df93ac034c38",
+   "fork": false
+  },
+  {
+   "repo": "MohamedaliBz/devsecops-demo",
+   "path": ".github/workflows/devsecops-pipeline.yml",
+   "sha": "3f5eb2e54779b3757dfbaf180080169724941030",
+   "fork": false
+  },
+  {
+   "repo": "kushigaur3103-svg/TimeCodeSecurity--action-test",
+   "path": ".github/workflows/boss_arenas_showdown.yml",
+   "sha": "a9bf4eba4c144bbee3810dc2358cb5c9a7cfd063",
+   "fork": false
+  },
+  {
+   "repo": "harvard-ea/inno-platform-ci",
+   "path": ".github/workflows/platform-ci.yml",
+   "sha": "cbc3d854a19201b804ddeed4147adbcfbf525229",
+   "fork": false
+  },
+  {
+   "repo": "SageCarter98/premium-basic-school-management-system",
+   "path": ".github/workflows/ci.yml",
+   "sha": "c1cafce2cbb4e9f2afb15d4650fff3c779714154",
+   "fork": false
+  },
+  {
+   "repo": "itzcole03/A1Betting7-13.2",
+   "path": ".github/workflows/production-ci-cd.yml",
+   "sha": "3880dc6d2cb38d85a9ff9d06ec493adf0fc41c91",
+   "fork": false
+  },
+  {
+   "repo": "Cmerrill1713/neuroforge-ai-platform",
+   "path": ".github/workflows/docs-deploy.yml",
+   "sha": "48a277f3c11b2a008a6fea0773a7774ac84d2dc7",
+   "fork": false
+  },
+  {
+   "repo": "poggit-alternative-test/plugin-registry",
+   "path": ".github/workflows/validate-pr.yml",
+   "sha": "e9cade5691bfc7c9c3356f0adfb2873ca003582a",
+   "fork": false
+  },
+  {
+   "repo": "check-org-new/checkk-testing",
+   "path": ".github/workflows/ri-custom_custom-staging-staging_app_ce60349_env_9bc77a3.yaml",
+   "sha": "3bede5bb4976d9ce4dd76b58f25dbef134638cb2",
+   "fork": false
+  },
+  {
+   "repo": "ThameeraSithnuwan/demo",
+   "path": ".github/workflows/pipeline-9a97979_custom_infra_56d06dc.yaml",
+   "sha": "1dc0385eebecc5876b2ec484c37717d9600d9b1b",
+   "fork": false
+  },
+  {
+   "repo": "kawakaze430/open-notion",
+   "path": ".github/workflows/publish-replay-anonymizer-crate.yml",
+   "sha": "38061f972777c4bcda1ed3015ab78d990f69ab60",
+   "fork": false
+  },
+  {
+   "repo": "digicatapult/dtdl-parser",
+   "path": ".github/workflows/test.yml",
+   "sha": "765c8d38a4094fec968c76c1277f27cc97cfc66b",
+   "fork": false
+  },
+  {
+   "repo": "RMSone/slick-cats",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "4110ec724d69e29a94ec1f24f27241de221e0ccc",
+   "fork": false
+  },
+  {
+   "repo": "asimmon/ephemeral-mongo",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "5f97a17b75988d0c93049b3629325e72d6f80894",
+   "fork": false
+  },
+  {
+   "repo": "JuliaImageRecon/RegularizedLeastSquares.jl",
+   "path": ".github/workflows/Semgrep.yml",
+   "sha": "9464d575a1addf3c51b24423193559e6e9145a4b",
+   "fork": false
+  },
+  {
+   "repo": "browserstack/chitragupta-node",
+   "path": ".github/workflows/Semgrep.yml",
+   "sha": "95c5710d41818ae36365042f3403ad958d592331",
+   "fork": false
+  },
+  {
+   "repo": "browserstack/espresso-browserstack",
+   "path": ".github/workflows/Semgrep.yml",
+   "sha": "95c5710d41818ae36365042f3403ad958d592331",
+   "fork": false
+  },
+  {
+   "repo": "LEGION-Sec/SAST-Benchmark-Suite",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "d82a6e8908175898444516e3216554a91c929091",
+   "fork": false
+  },
+  {
+   "repo": "browserstack/xunit-browserstack",
+   "path": ".github/workflows/Semgrep.yml",
+   "sha": "95c5710d41818ae36365042f3403ad958d592331",
+   "fork": false
+  },
+  {
+   "repo": "percy/example-percy-espresso-java",
+   "path": ".github/workflows/Semgrep.yml",
+   "sha": "95c5710d41818ae36365042f3403ad958d592331",
+   "fork": false
+  },
+  {
+   "repo": "Wally869/MusiStrata",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "f8080f6f37c9c6b8fb27b09222ece967fa67a565",
+   "fork": false
+  },
+  {
+   "repo": "eniac-x-labs/dapplink",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "eb464ce6cd60f93549b39cb24ef6f578666f1b2e",
+   "fork": false
+  },
+  {
+   "repo": "LuynoxRD/lakehouse-agent-skills",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "66f98e67b9b4b5a1eb80d2aed84ebb6044afa58b",
+   "fork": false
+  },
+  {
+   "repo": "XiaoFeiHe1993/vscode-qr-code",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "211d0ae096df042ea814fa0bcdff6af4d75faa20",
+   "fork": false
+  },
+  {
+   "repo": "yashpokharna2555/restaurent-management-system",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "a05b66035999739f78b0bcc74940c20fa7379471",
+   "fork": false
+  },
+  {
+   "repo": "mulle-sde/mulle-domain",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "d9c7990182ee4e483c9a83e9aa8b6a9a59e4f34a",
+   "fork": false
+  },
+  {
+   "repo": "Rashdamada/framework-usages-tester",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "55d8809acfb5602c35eeef2378cb5cfc4c2d2f43",
+   "fork": false
+  },
+  {
+   "repo": "GeeksikhSecurity/craftflow-pro",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "cb9104cae1c2bfd74e5808a88227e2b542670521",
+   "fork": false
+  },
+  {
+   "repo": "khulnasoft/khulnasoft-go",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "0f054bf225c78e62934372fb98564f7d87f0748b",
+   "fork": false
+  },
+  {
+   "repo": "veithly/Vibe3-Wallet",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "16f309ff0ef3087dbd75027d6fe84428110fe927",
+   "fork": false
+  },
+  {
+   "repo": "ItsJT5216/Zenith-AI",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "612451c0abf597ca8982bff919bfe1137966edb0",
+   "fork": false
+  },
+  {
+   "repo": "razorpay/razorpay-flutter",
+   "path": ".github/workflows/security.yml",
+   "sha": "3b1a2fa8cb7a061b7f9703adf7d49e81b91ead5e",
+   "fork": false
+  },
+  {
+   "repo": "cy-suite/gradio",
+   "path": ".github/workflows/trigger-semgrep.yml",
+   "sha": "41fdff97f91a47ac0b389175b9176c55282dd003",
+   "fork": false
+  },
+  {
+   "repo": "tabrezahmed51/gradio_0118",
+   "path": ".github/workflows/trigger-semgrep.yml",
+   "sha": "41fdff97f91a47ac0b389175b9176c55282dd003",
+   "fork": false
+  },
+  {
+   "repo": "Prasanth595/gradio",
+   "path": ".github/workflows/trigger-semgrep.yml",
+   "sha": "41fdff97f91a47ac0b389175b9176c55282dd003",
+   "fork": false
+  },
+  {
+   "repo": "php-benchmark/mutillidae",
+   "path": ".github/workflows/scan-with-semgrep.yml",
+   "sha": "12325ede4e0e80281cae8fd5565be73fa697b255",
+   "fork": false
+  },
+  {
+   "repo": "develproper/mutilli",
+   "path": ".github/workflows/scan-with-semgrep.yml",
+   "sha": "12325ede4e0e80281cae8fd5565be73fa697b255",
+   "fork": false
+  },
+  {
+   "repo": "bughuntermaddy/mutillidae",
+   "path": ".github/workflows/scan-with-semgrep.yml",
+   "sha": "12325ede4e0e80281cae8fd5565be73fa697b255",
+   "fork": false
+  },
+  {
+   "repo": "Ali-Adel-Nour/Theme",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "9c88cafd9a517d28cec054b83c11d2fff96c7113",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-wp-analytify",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "eebf7c8ae41b8f75b7be05c17ae23e24d111feff",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-cf7-to-api-basic-auth",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "eebf7c8ae41b8f75b7be05c17ae23e24d111feff",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-anchor-episodes-index",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "eebf7c8ae41b8f75b7be05c17ae23e24d111feff",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-parallax-section",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "93518efc179f6829445ed42ee0fd469f05a4e2b3",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-lead-form-builder",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "93518efc179f6829445ed42ee0fd469f05a4e2b3",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-wc-frontend-manager-elementor",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "cd1c6dd96bf1b89328468c443885fd91189d2291",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-poptics",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "eebf7c8ae41b8f75b7be05c17ae23e24d111feff",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-registration-form-for-woocommerce",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "adc3fe1fa4a2ea4b5c590a2309bac5e41e54c0ca",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-bb-delete-cache",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "93518efc179f6829445ed42ee0fd469f05a4e2b3",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-foogallery",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "adc3fe1fa4a2ea4b5c590a2309bac5e41e54c0ca",
+   "fork": false
+  },
+  {
+   "repo": "WordPressBugBounty/plugins-internal-links",
+   "path": ".github/workflows/semgrep.yml",
+   "sha": "93518efc179f6829445ed42ee0fd469f05a4e2b3",
+   "fork": false
+  },
+  {
+   "repo": "Tamircohen28/repo-bug-learner",
+   "path": ".github/workflows/ci.yml",
+   "sha": "778d96c20db9db9db9d414c8c0b22d6190bef12d",
+   "fork": false
+  },
+  {
+   "repo": "ZrobDev/data-engineering-skills",
+   "path": ".github/workflows/ci.yml",
+   "sha": "6fe2e57cd861ed6ad979d71f55d8067e7ae0a8f0",
+   "fork": false
+  },
+  {
+   "repo": "Arjunrayhod/novapay-ai-devop",
+   "path": ".github/workflows/ci.yml",
+   "sha": "180f1b7430577586f478551b1da2e44cdd4a843e",
+   "fork": false
+  },
+  {
+   "repo": "lkolo-prez/template-frontend-nextjs",
+   "path": ".github/workflows/security.yml",
+   "sha": "ce4bfabb2828a3eb61b75474e3d6df25840b2712",
+   "fork": false
+  },
+  {
+   "repo": "Fabianooliveirasilva/SENTINELX",
+   "path": ".github/workflows/ci.yml",
+   "sha": "edf338eac58b3398d689a0b6a1a5cb4892533009",
+   "fork": false
+  },
+  {
+   "repo": "zrosenbauer/lauf",
+   "path": ".github/workflows/ci-security.yaml",
+   "sha": "cfa5d72ac249e505cdf7dd17e0294fe154969fa2",
+   "fork": false
+  },
+  {
+   "repo": "Anish-Guntreddi/a11y-portfolio",
+   "path": ".github/workflows/ci.yml",
+   "sha": "35e872a94322c331583e6cb2a2ef02ef28ad2b3d",
+   "fork": false
+  },
+  {
+   "repo": "tienhai2808/instay-ai",
+   "path": ".github/workflows/ci.yml",
+   "sha": "c69c4e6788700b7708617d622933b1d8314e1fcb",
+   "fork": false
+  },
+  {
+   "repo": "Kerneural/S-cool",
+   "path": ".github/workflows/ci.yml",
+   "sha": "f074893808b5903d1ea373ec1184725419e9f2c0",
+   "fork": false
+  },
+  {
+   "repo": "BryanPacker/jewelry-Proway-Exercise",
+   "path": ".github/workflows/ci.yml",
+   "sha": "c82f14c72208ddf8fdc4b019d63b8e044b3668df",
+   "fork": false
+  },
+  {
+   "repo": "pnook301-code/Ai-ck",
+   "path": ".github/workflows/ci.yml",
+   "sha": "1e24c6c2b1d87febbb4b490eded7204a39a6de45",
+   "fork": false
+  },
+  {
+   "repo": "xaneeeey/VoltPath",
+   "path": ".github/workflows/ci.yml",
+   "sha": "7db43bf77c81959a381d43a86d5d96398b694169",
+   "fork": false
+  },
+  {
+   "repo": "geekygirlsarah/momentum_team_app",
+   "path": ".github/workflows/ci.yml",
+   "sha": "8ef7bcbbcb78d22d848296ad5dc15b8f7e21cb84",
+   "fork": false
+  },
+  {
+   "repo": "IvanchoDev89/devguardian-ai",
+   "path": ".github/workflows/security-scan.yml",
+   "sha": "a6da525122c3444306f37df0c06e772866c4992e",
+   "fork": false
+  },
+  {
+   "repo": "changsongyang/openmaxio-object-browser",
+   "path": ".github/workflows/cross-compile.yaml",
+   "sha": "93e1f488517af2565629afc7be105a93f266b5a7",
+   "fork": false
+  },
+  {
+   "repo": "absam-io/absam-storage-web",
+   "path": ".github/workflows/cross-compile.yaml",
+   "sha": "93e1f488517af2565629afc7be105a93f266b5a7",
+   "fork": false
+  },
+  {
+   "repo": "xixiwang12138/quickio-web",
+   "path": ".github/workflows/cross-compile.yaml",
+   "sha": "93e1f488517af2565629afc7be105a93f266b5a7",
+   "fork": false
+  },
+  {
+   "repo": "cccteam/github-workflows",
+   "path": ".github/workflows/golang-ci.yml",
+   "sha": "51d48aba4f7574675a3265785084a7010294172a",
+   "fork": false
+  },
+  {
+   "repo": "ram0ng1/post-signature",
+   "path": ".github/workflows/security-report.yml",
+   "sha": "c7f8081e0ef8e06f780a38b1450d8c9b563a77e1",
+   "fork": false
+  },
+  {
+   "repo": "cidverse/test-helm-chart",
+   "path": ".github/workflows/cid-pull-request.yml",
+   "sha": "9516f6160a9b980225e343eb4c07ba5bc904a754",
+   "fork": false
+  },
+  {
+   "repo": "Yoppy03work/seccampminiYamanashi",
+   "path": ".github/workflows/checks.yml",
+   "sha": "ef6c4a633d5ca3398a63f704f253279bcc790485",
+   "fork": false
+  },
+  {
+   "repo": "ahalai-university-projects/devops-6-lab-ui",
+   "path": ".github/workflows/deploy.yml",
+   "sha": "2134b7641fa449a87d2405f94c496446382ec49c",
+   "fork": false
+  },
+  {
+   "repo": "BSK-Media/derclinic",
+   "path": ".github/workflows/security.yml",
+   "sha": "ef7df09f10e094309808b3e94268e49c72be3e73",
+   "fork": false
+  },
+  {
+   "repo": "kigutig/workcontrol",
+   "path": ".github/workflows/security.yml",
+   "sha": "f0bf5f45455e5d483f4d4d7cc03aa56c266477b0",
+   "fork": false
+  },
+  {
+   "repo": "entur/go-mcpkit",
+   "path": ".github/workflows/codeql.yml",
+   "sha": "8be2b3cf1c70059f4c8d1ed698542414f21090d9",
+   "fork": false
+  },
+  {
+   "repo": "akio-outori/brightwheel-project",
+   "path": ".github/workflows/pr-checks.yml",
+   "sha": "0f978602e525260d0d38b98ed1088c2c8eab6107",
+   "fork": false
+  },
+  {
+   "repo": "AminaGhannem/github-repo-search",
+   "path": ".github/workflows/security-ci.yml",
+   "sha": "a15f673101856982c329088d182baa495371bd84",
+   "fork": false
+  },
+  {
+   "repo": "INNOVA-MINEDUC/DIGIKAL",
+   "path": ".github/workflows/frontend-ci.yml",
+   "sha": "483b8bdaae55c008e22ee7855babf5672c2fb57d",
+   "fork": false
+  },
+  {
+   "repo": "WilliamSmithEdward/pyVBAanalysis",
+   "path": ".github/workflows/publish.yml",
+   "sha": "d500af2e50e136a523a94ee132130fe052852ec8",
+   "fork": false
+  },
+  {
+   "repo": "CrisisCore-Systems/Autotrader",
+   "path": ".github/workflows/security-scan.yml",
+   "sha": "74fa500c04bb00e20caefc9f91e126e3627c14d7",
+   "fork": false
+  },
+  {
+   "repo": "UPT-FAING-EPIS/examen-2025-ii-si784-u1-NestorSnIbz",
+   "path": ".github/workflows/documentacion.yml",
+   "sha": "95ab0cc224f5c10050217c40bfb5416d2c985567",
+   "fork": false
+  },
+  {
+   "repo": "Vharse/Custom-built-SIEM",
+   "path": ".github/workflows/security-check.yml",
+   "sha": "90a3e92aa0721b7e8fd71ea1e0367d22b0ce690b",
+   "fork": false
+  },
+  {
+   "repo": "vskanna0510/crispr-sim-app",
+   "path": ".github/workflows/security-review.yml",
+   "sha": "ed16031fe9ebec514a1764f9f434f422eb802342",
+   "fork": false
+  },
+  {
+   "repo": "brooksmcmillin/workflows",
+   "path": ".github/workflows/python-security.yml",
+   "sha": "8f40391ccadec362a28c5b4b02c22fd131ca9c50",
+   "fork": false
+  },
+  {
+   "repo": "jayschaaf71/flowiq-ai-spark",
+   "path": ".github/workflows/production-deploy.yml",
+   "sha": "c45088f4f26a9dc81060b9aa722797b68004e010",
+   "fork": false
+  },
+  {
+   "repo": "sloweyyy/GreenLedger",
+   "path": ".github/workflows/security.yml",
+   "sha": "5cf8dc381a4995958db264b80227cf367d1a93bf",
+   "fork": false
+  },
+  {
+   "repo": "lvonguyen/.github",
+   "path": ".github/workflows/reusable-security-scan.yml",
+   "sha": "2b5293a002131b993695c1f3e8c2b2ad90cf714c",
+   "fork": false
+  },
+  {
+   "repo": "Acevedo-Alan/PijamaParty",
+   "path": ".github/workflows/ci.yml",
+   "sha": "ecf47ebb596f86fe433fb7818ae66aba9eaa7b7f",
+   "fork": false
+  },
+  {
+   "repo": "ck9431751506-star/neerops-test-2",
+   "path": ".github/workflows/neerops-deployment.yaml",
+   "sha": "4466a73549a80337ec424557ed839faced214b0d",
+   "fork": false
+  },
+  {
+   "repo": "vinayakss007/nucrm-bigplan-by-vm-enterprise-v2",
+   "path": ".github/workflows/ci.yml",
+   "sha": "ff8befcaa47d7f1b60b8f30522f71ce5097263ce",
+   "fork": false
+  },
+  {
+   "repo": "saineelofficial/Code-Review-Assistant",
+   "path": ".github/workflows/review.yml",
+   "sha": "25d2abeaacb1c9a983cbe093ea9468f2088201f6",
+   "fork": false
+  },
+  {
+   "repo": "tut12519/devsecops-security-lab",
+   "path": ".github/workflows/security.yml",
+   "sha": "b20a00cb97640cd8bd934573ab8502e068c74ecb",
+   "fork": false
+  },
+  {
+   "repo": "lkolo-prez/template-backend-typescript",
+   "path": ".github/workflows/ci.yml",
+   "sha": "2e2e00860bdebedf95f6aff4752129357be9ce6f",
+   "fork": false
+  },
+  {
+   "repo": "metadata-swiss/toolbox_concept_input",
+   "path": ".github/workflows/build-push-azure.yml",
+   "sha": "bd1be589314015f8d8fb71ae8fa00bba089691a9",
+   "fork": false
+  },
+  {
+   "repo": "Quantum-L9/Enrichment.Inference.Engine",
+   "path": ".github/workflows/ci.yml",
+   "sha": "50b0138ff4870ab499afd844d221a57cf1183538",
+   "fork": false
+  },
+  {
+   "repo": "datumlabsio/lead-magnet",
+   "path": ".github/workflows/ci.yml",
+   "sha": "0bb252381b1c1678d2b7dfb79229ba86646688ce",
+   "fork": false
+  },
+  {
+   "repo": "5x5x5x5/marketplace",
+   "path": ".github/workflows/maintenance.yml",
+   "sha": "23a2602cbe8d753c57ca67ca24ebd4e411ac45b8",
+   "fork": false
+  },
+  {
+   "repo": "RitunjayBhattTech/VulnScanner",
+   "path": ".github/workflows/vuln-scan.yml",
+   "sha": "3dd16983dfc887c64928c7805a1dd393e8d705e3",
+   "fork": false
+  },
+  {
+   "repo": "MohamedaliBz/devsecops-demo",
+   "path": ".github/workflows/devsecops-pipeline.yml",
+   "sha": "3f5eb2e54779b3757dfbaf180080169724941030",
+   "fork": false
+  },
+  {
+   "repo": "zedu-hng/zedu-ci",
+   "path": ".github/workflows/pr-review-comment.yml",
+   "sha": "47f6136371325f639e400fb2a8084dc8490518b7",
+   "fork": false
+  },
+  {
+   "repo": "vincentspereira/Algorithmic-Trading-System",
+   "path": ".github/workflows/security-scanning.yml",
+   "sha": "957b17b68b175a96b0d0b32374c5b08914016fbd",
+   "fork": false
+  },
+  {
+   "repo": "jbhirsh/BoardGames",
+   "path": ".github/workflows/ci.yml",
+   "sha": "5cae066bf656ad0930298d83d16fae5085119c5f",
+   "fork": false
+  },
+  {
+   "repo": "SageCarter98/premium-basic-school-management-system",
+   "path": ".github/workflows/ci.yml",
+   "sha": "c1cafce2cbb4e9f2afb15d4650fff3c779714154",
+   "fork": false
+  },
+  {
+   "repo": "Concord-Voice/Self-Hosted",
+   "path": ".github/workflows/eslint-sarif.yml",
+   "sha": "77b2d22f14793a124921734409ee644537d40fdb",
+   "fork": false
+  },
+  {
+   "repo": "Cmerrill1713/neuroforge-ai-platform",
+   "path": ".github/workflows/docs-deploy.yml",
+   "sha": "48a277f3c11b2a008a6fea0773a7774ac84d2dc7",
+   "fork": false
+  },
+  {
+   "repo": "Oluseyi-Kofoworola/gitops2-healthcare-intelligence-git-commit",
+   "path": ".github/workflows/risk-adaptive-cicd.yml",
+   "sha": "a3f63963c58ccbe969447ed5a60529d686bc3f29",
+   "fork": false
+  },
+  {
+   "repo": "poggit-alternative-test/plugin-registry",
+   "path": ".github/workflows/validate-pr.yml",
+   "sha": "e9cade5691bfc7c9c3356f0adfb2873ca003582a",
+   "fork": false
+  },
+  {
+   "repo": "infectiousstupidity/ani2arr",
+   "path": ".github/workflows/release.yml",
+   "sha": "418e8a1b0d1b7f9d9b1df09aaa7623209dfd8476",
+   "fork": false
+  },
+  {
+   "repo": "sameera-insighture/react-typescript-app-2024-04-04",
+   "path": ".github/workflows/ghfgh_ssr-web-app-prod_app_520b65e_env_055fba9.yaml",
+   "sha": "bca5f5501e7ebdc55c670100c2952fe0877855ea",
+   "fork": false
+  },
+  {
+   "repo": "ThameeraSithnuwan/demo",
+   "path": ".github/workflows/pipeline-9a97979_custom_infra_56d06dc.yaml",
+   "sha": "1dc0385eebecc5876b2ec484c37717d9600d9b1b",
+   "fork": false
+  },
+  {
+   "repo": "kawakaze430/open-notion",
+   "path": ".github/workflows/publish-replay-anonymizer-crate.yml",
+   "sha": "38061f972777c4bcda1ed3015ab78d990f69ab60",
+   "fork": false
+  },
+  {
+   "repo": "jetbrains-qodana/opengrep",
+   "path": ".github/workflows/build-test-manylinux.yml",
+   "sha": "57126597e17dd1a2d05de2b73b92647d2c96a0a3",
+   "fork": false
+  }
+ ]
+}

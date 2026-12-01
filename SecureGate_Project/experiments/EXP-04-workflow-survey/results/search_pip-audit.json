@@ -1,0 +1,6008 @@
+{
+ "query": "pip-audit path:.github/workflows language:YAML",
+ "total_count": 29184,
+ "retrieved": 1000,
+ "date_utc": "2026-12-01T04:23:26Z",
+ "items": [
+  {
+   "repo": "harry0703/AudioNotes",
+   "path": ".github/workflows/ci.yml",
+   "sha": "13bb03fa1ff8260548effc6958f524aac7b2728d",
+   "fork": false
+  },
+  {
+   "repo": "Jwuthri/Tracely-ai",
+   "path": ".github/workflows/ci.yml",
+   "sha": "b940e9a227154b437e386f7f2c01672b56249465",
+   "fork": false
+  },
+  {
+   "repo": "winstonkoh87/Athena-Public",
+   "path": ".github/workflows/ci.yml",
+   "sha": "c09cbb7f832cefe77a89b84543e316746e0405ac",
+   "fork": false
+  },
+  {
+   "repo": "Trusera/ai-bom",
+   "path": ".github/workflows/ci.yml",
+   "sha": "8854c3243618eaab185d06165ac46f08ec898752",
+   "fork": false
+  },
+  {
+   "repo": "vstorm-co/full-stack-ai-agent-template",
+   "path": ".github/workflows/ci.yml",
+   "sha": "ba17babc0eefdfb89f67c15fe07a1f68f58a6937",
+   "fork": false
+  },
+  {
+   "repo": "ecrl/padelpy",
+   "path": ".github/workflows/ci.yml",
+   "sha": "4c7f056d6d0f770529a51b43ad37a5252ffbff0d",
+   "fork": false
+  },
+  {
+   "repo": "Doble-2/osint-d2",
+   "path": ".github/workflows/ci.yml",
+   "sha": "f208c96bbdfa85f90495feff9073d1bf8f97d364",
+   "fork": false
+  },
+  {
+   "repo": "Miasyster/QuantGPT",
+   "path": ".github/workflows/ci.yml",
+   "sha": "6e3c26e63baca1c004652176c4d1be7601627357",
+   "fork": false
+  },
+  {
+   "repo": "limingren0803-lgtm/Mako-Public",
+   "path": ".github/workflows/ci.yml",
+   "sha": "dc2f7098110acb352862f7f912693d3a33c15065",
+   "fork": false
+  },
+  {
+   "repo": "darods/CanSat-Ground-station",
+   "path": ".github/workflows/ci.yml",
+   "sha": "70028a8405010c8f2945e0aa11c58149b7c8cc04",
+   "fork": false
+  },
+  {
+   "repo": "secfoo-com/secfoo",
+   "path": ".github/workflows/ci.yml",
+   "sha": "dbd535cc9cc67e4db0936e95c14404eb11e6d7c0",
+   "fork": false
+  },
+  {
+   "repo": "dj-bolt/django-bolt",
+   "path": ".github/workflows/CI.yml",
+   "sha": "2ca9f7a448cbec2a3312a5fc223d0c42dce5994e",
+   "fork": false
+  },
+  {
+   "repo": "EmpiricaAI/empirica",
+   "path": ".github/workflows/ci.yml",
+   "sha": "acc3dc446b2ce133d3271e4d07b93a1976013a39",
+   "fork": false
+  },
+  {
+   "repo": "Idun-Group/idun-agent-platform",
+   "path": ".github/workflows/ci.yml",
+   "sha": "bfde01a2d56da00ec96a1f2d477bec683929056b",
+   "fork": false
+  },
+  {
+   "repo": "replit/datacat",
+   "path": ".github/workflows/ci.yml",
+   "sha": "de5558e86771782ddd1b852cdd84e0cea28e04b3",
+   "fork": false
+  },
+  {
+   "repo": "Yourdaylight/stock_datasource",
+   "path": ".github/workflows/ci.yml",
+   "sha": "f3915d6e7099d1014d1dfbdbdcf19e1022d77ef1",
+   "fork": false
+  },
+  {
+   "repo": "LvcidPsyche/auto-browser",
+   "path": ".github/workflows/ci.yml",
+   "sha": "a3f01f409868e0b3a430f0cd0f7849c93b4181bd",
+   "fork": false
+  },
+  {
+   "repo": "FXTD-Studios/radiance",
+   "path": ".github/workflows/ci.yml",
+   "sha": "71850ece1c1694d75a06ddfaf62f55e25ee8a6a0",
+   "fork": false
+  },
+  {
+   "repo": "tsvikas/sync-with-uv",
+   "path": ".github/workflows/ci.yml",
+   "sha": "303ffeea2ea9207b21e2f69f649f22e62c166216",
+   "fork": false
+  },
+  {
+   "repo": "lab-emi/OpenDPD",
+   "path": ".github/workflows/ci.yml",
+   "sha": "023135a07193be2dfd94491dbfc7f5ca9eee3848",
+   "fork": false
+  },
+  {
+   "repo": "alexturkey/dubworld",
+   "path": ".github/workflows/ci.yml",
+   "sha": "301fb201217347d52ed3a9473713c36575e5af9f",
+   "fork": false
+  },
+  {
+   "repo": "ECC-BFMC/Brain",
+   "path": ".github/workflows/ci.yml",
+   "sha": "eed67e0390e127a50f5dcc07482a0a315922d4ab",
+   "fork": false
+  },
+  {
+   "repo": "akhilannan/pbir-utils",
+   "path": ".github/workflows/ci.yml",
+   "sha": "2a29ef10ef31e9ce45a7867e2aae9a963ad2b671",
+   "fork": false
+  },
+  {
+   "repo": "RobbsLuo/Coding2API",
+   "path": ".github/workflows/ci.yml",
+   "sha": "90aa0770cb93362611b6c8cd74674246326c90c3",
+   "fork": false
+  },
+  {
+   "repo": "fadelabs/phantom",
+   "path": ".github/workflows/ci.yml",
+   "sha": "8c2c71d4bde12e41f41a584c04860389a328b122",
+   "fork": false
+  },
+  {
+   "repo": "presidio-v/presidio-hardened-vuln-scanner",
+   "path": ".github/workflows/ci.yml",
+   "sha": "e978bf3f25b6627ea8a899bc0575563f4795218d",
+   "fork": false
+  },
+  {
+   "repo": "mrpg/uproot",
+   "path": ".github/workflows/ci.yml",
+   "sha": "19b1520e1897b312ff927ec156fe6f83ab8c362b",
+   "fork": false
+  },
+  {
+   "repo": "BeterXie/ai_price_radar",
+   "path": ".github/workflows/ci.yml",
+   "sha": "a30cb5c85a1d772230b2abddb419d7da8235c1e2",
+   "fork": false
+  },
+  {
+   "repo": "yyq8548/Smart-fish-feeder-digital-control",
+   "path": ".github/workflows/ci.yml",
+   "sha": "ebe3d91b16dfcab3c325aa45efc1e79930feccf5",
+   "fork": false
+  },
+  {
+   "repo": "hamgua/alpha-trading-bot-okx",
+   "path": ".github/workflows/ci.yml",
+   "sha": "1eb8f4159374438d2f84eb5a4bb91d7ce1b5879a",
+   "fork": false
+  },
+  {
+   "repo": "TIGER-AI-Lab/RewardHarness",
+   "path": ".github/workflows/ci.yml",
+   "sha": "31063db5a603417698b823dec27ad676c0bd5fb4",
+   "fork": false
+  },
+  {
+   "repo": "ThetaTau/CMT",
+   "path": ".github/workflows/ci.yml",
+   "sha": "8b7cc0a7bd56a94a58f341f2176b92e3098e8700",
+   "fork": false
+  },
+  {
+   "repo": "ArturSepp/OptimalPortfolios",
+   "path": ".github/workflows/ci.yml",
+   "sha": "60cb0f36e571967ebdbd86fa66d9269549bcc95d",
+   "fork": false
+  },
+  {
+   "repo": "robotocore/robotocore",
+   "path": ".github/workflows/ci.yml",
+   "sha": "7a1f2ea489f1eccbf0ce69e23b0c8b62961f9781",
+   "fork": false
+  },
+  {
+   "repo": "xmpuspus/cloudwright",
+   "path": ".github/workflows/ci.yml",
+   "sha": "9459a23fe0827414b9c3a8fd066b1ceea9475241",
+   "fork": false
+  },
+  {
+   "repo": "christianmeurer/Lula",
+   "path": ".github/workflows/ci.yml",
+   "sha": "0045273565e1ba3e90cd0e2b3d4c5d0e79328a32",
+   "fork": false
+  },
+  {
+   "repo": "Natuworkguy/ABS-Engine",
+   "path": ".github/workflows/ci.yml",
+   "sha": "dc9e9ddb0d843959620a66d9abfe5e8fde128292",
+   "fork": false
+  },
+  {
+   "repo": "Khanz9664/TrustLens",
+   "path": ".github/workflows/ci.yml",
+   "sha": "049fc49a8b75876f0d0616e23093644975b56e1e",
+   "fork": false
+  },
+  {
+   "repo": "OpenLithoHub/OpenLithoHub",
+   "path": ".github/workflows/ci.yml",
+   "sha": "8ba086be2f6dc08b2c7070c94e5f57024959f6ae",
+   "fork": false
+  },
+  {
+   "repo": "jacob-sabella/lazygradle",
+   "path": ".github/workflows/ci.yml",
+   "sha": "ec3d26d3f822d3a8c2b14ef4528814f3b7e8cdae",
+   "fork": false
+  },
+  {
+   "repo": "bittremieuxlab/falcon",
+   "path": ".github/workflows/ci.yml",
+   "sha": "4c3bae02ff062c12476ae437c4d077bfd015c76a",
+   "fork": false
+  },
+  {
+   "repo": "TakumiY235/uniprot-mcp-server",
+   "path": ".github/workflows/ci.yml",
+   "sha": "dafc29188325adf0c8b2d3dc78e29577c0eb7d7c",
+   "fork": false
+  },
+  {
+   "repo": "pawelwiejkut/llot",
+   "path": ".github/workflows/ci.yml",
+   "sha": "4f89e0d21143b9fdb3b627b24a340960c300ae02",
+   "fork": false
+  },
+  {
+   "repo": "PlainsightPro/powerbi-mcp-gateway",
+   "path": ".github/workflows/ci.yml",
+   "sha": "44d3e0d7d2ed1afd6b611c08a72d774328f9195a",
+   "fork": false
+  },
+  {
+   "repo": "astar-as/nm-ai-platform",
+   "path": ".github/workflows/ci.yml",
+   "sha": "1f5dded581a4c8deab27ce64c89ae6fbded7df07",
+   "fork": false
+  },
+  {
+   "repo": "demonno/ynab-import",
+   "path": ".github/workflows/ci.yml",
+   "sha": "c16fd88dd47398de67ff521a191757849a3febab",
+   "fork": false
+  },
+  {
+   "repo": "StarGazerQQD/BiliLiveCut",
+   "path": ".github/workflows/ci.yml",
+   "sha": "79edb614fa181685e42b11b1131eafd0abaa162d",
+   "fork": false
+  },
+  {
+   "repo": "Ali-Marandi/Morva",
+   "path": ".github/workflows/ci.yml",
+   "sha": "ab0fc33a006b313a6f0745cd335571f11877285d",
+   "fork": false
+  },
+  {
+   "repo": "globus-labs/hpc-bridge",
+   "path": ".github/workflows/ci.yml",
+   "sha": "ee40b734c7f2e3089bcc8f4151d93da6f0b2765b",
+   "fork": false
+  },
+  {
+   "repo": "Huy3ko/toolshed",
+   "path": ".github/workflows/ci.yml",
+   "sha": "aa88d286eb1b3784c6c5f09b6172112eedb156a8",
+   "fork": false
+  },
+  {
+   "repo": "Stupidoodle/hinge-client",
+   "path": ".github/workflows/ci.yml",
+   "sha": "22e0696a6b9585e93a210592e598b51c6370f860",
+   "fork": false
+  },
+  {
+   "repo": "BjornMelin/ai-docs-vector-db-hybrid-scraper",
+   "path": ".github/workflows/ci.yml",
+   "sha": "3f03fd1aea083d25abada5e4791042e7c0a82073",
+   "fork": false
+  },
+  {
+   "repo": "Stoneroadd/titan-cv",
+   "path": ".github/workflows/ci.yml",
+   "sha": "e5a42d088871ee4871942a3515d065cef5b8818e",
+   "fork": false
+  },
+  {
+   "repo": "restrok/biometric-ai-platform",
+   "path": ".github/workflows/ci.yml",
+   "sha": "80a3cf5f512dcd499fc90e28070fe3079801b38e",
+   "fork": false
+  },
+  {
+   "repo": "jukkan/xrm-mcp",
+   "path": ".github/workflows/ci.yml",
+   "sha": "241c6d43166cf690bcb3695c1eaac14d9dce102e",
+   "fork": false
+  },
+  {
+   "repo": "Asun28/llm-wiki-flywheel",
+   "path": ".github/workflows/ci.yml",
+   "sha": "72e2077fc35415b3ded26178b6b3513f26413305",
+   "fork": false
+  },
+  {
+   "repo": "artiso-ai/dppvalidator",
+   "path": ".github/workflows/ci.yml",
+   "sha": "c37562b7a1fb1bd91aa57d4549777918de20dc15",
+   "fork": false
+  },
+  {
+   "repo": "indoor47/memfun",
+   "path": ".github/workflows/ci.yml",
+   "sha": "bbfdd84d83894306102d64ba3f8dad2fd79bfb0e",
+   "fork": false
+  },
+  {
+   "repo": "avnlp/llm-finetuning",
+   "path": ".github/workflows/ci.yml",
+   "sha": "b68b6eb24ced8314adc08291d05f54c450fabee5",
+   "fork": false
+  },
+  {
+   "repo": "markmishaev76/ai-harness-scorecard",
+   "path": ".github/workflows/ci.yml",
+   "sha": "f7f0b7ded91a0b434830e01c82c22b77b152b5b1",
+   "fork": false
+  },
+  {
+   "repo": "tmfreiberg/human-against-machine",
+   "path": ".github/workflows/ci.yml",
+   "sha": "7c16890977939e96dd573c8117f9509516ff884f",
+   "fork": false
+  },
+  {
+   "repo": "SEC844/Analysarr",
+   "path": ".github/workflows/ci.yml",
+   "sha": "b4c21a4153f4ec674e29b89d61389248b521ccc0",
+   "fork": false
+  },
+  {
+   "repo": "LibreChat-AI/Starguard",
+   "path": ".github/workflows/ci.yml",
+   "sha": "963aee36dc684cb270e2ad692cec71f076a795b2",
+   "fork": false
+  },
+  {
+   "repo": "msradam/theodosia",
+   "path": ".github/workflows/ci.yml",
+   "sha": "8707e6910898cbca377cb2e4cd017991069526b7",
+   "fork": false
+  },
+  {
+   "repo": "sevakavakians/kato",
+   "path": ".github/workflows/ci.yml",
+   "sha": "b5c3aa9ffda552bde21155e812edfa4212f8e3c5",
+   "fork": false
+  },
+  {
+   "repo": "soluna/zlib-skill",
+   "path": ".github/workflows/ci.yml",
+   "sha": "3341832ffea2e371cb0459e0ec250e73835280ae",
+   "fork": false
+  },
+  {
+   "repo": "Gugilla-Aakash/hakiapi",
+   "path": ".github/workflows/ci.yml",
+   "sha": "f5099987e96384d3b6206886fe12ba10dce5a7bb",
+   "fork": false
+  },
+  {
+   "repo": "desikai-lab/Marrow",
+   "path": ".github/workflows/ci.yml",
+   "sha": "0277e1cecb2d3acc06ab7ace44b4b3d1a3d0a7a0",
+   "fork": false
+  },
+  {
+   "repo": "neoline361-art/fitcheck",
+   "path": ".github/workflows/ci.yml",
+   "sha": "b9ab998210a004d63068b5f842c23b450396bafb",
+   "fork": false
+  },
+  {
+   "repo": "suoten/EdgeLiteGateway",
+   "path": ".github/workflows/ci.yml",
+   "sha": "7ea77430707278063c9c444718399560666aae9f",
+   "fork": false
+  },
+  {
+   "repo": "arnabsinha4u/locus-quarter",
+   "path": ".github/workflows/ci.yml",
+   "sha": "c45f0a6c1697002967bd0034e68217e99e0bbd17",
+   "fork": false
+  },
+  {
+   "repo": "jestatsio/skillroute",
+   "path": ".github/workflows/ci.yml",
+   "sha": "bd6870ce26afcd39ccd4dc119b786bfb883dc606",
+   "fork": false
+  },
+  {
+   "repo": "Anbu-00001/NetForensiq",
+   "path": ".github/workflows/ci.yml",
+   "sha": "38a5e8d5c30630b52efaba76f65a8657cc40cac3",
+   "fork": false
+  },
+  {
+   "repo": "abu-rayhan-alif/djangoSecurityHunter",
+   "path": ".github/workflows/ci.yml",
+   "sha": "b6a6c7208030b92f0049aba7097911d42d2893dd",
+   "fork": false
+  },
+  {
+   "repo": "chambear2809/splunk-cisco-skills",
+   "path": ".github/workflows/ci.yml",
+   "sha": "271e836c7e6b597073d4a1fd47a00ff63b0eed48",
+   "fork": false
+  },
+  {
+   "repo": "avnlp/rag-model-training",
+   "path": ".github/workflows/ci.yml",
+   "sha": "ffdb9596de15c13fd33eaaa568a0b1e27fb7f1d1",
+   "fork": false
+  },
+  {
+   "repo": "agentrust-io/ca2a",
+   "path": ".github/workflows/ci.yml",
+   "sha": "159ff298d9eb9104c7fbdc251c0889f909d59c96",
+   "fork": false
+  },
+  {
+   "repo": "toby-gardner-ai/uc-berkeley-aiml-course",
+   "path": ".github/workflows/ci.yml",
+   "sha": "b30f27a6c2c89f76d5bb77b164996b95e282f756",
+   "fork": false
+  },
+  {
+   "repo": "dynatrace-oss/kimera",
+   "path": ".github/workflows/ci.yml",
+   "sha": "2acb1ccb111ea7a23ab4dbb805963a40d1a9f9e2",
+   "fork": false
+  },
+  {
+   "repo": "cimmich/cimmich",
+   "path": ".github/workflows/ci.yml",
+   "sha": "9793871b0bc5c3c4e8085114351b9ef1a86968db",
+   "fork": false
+  },
+  {
+   "repo": "CZF39631/AutoScript_Hub",
+   "path": ".github/workflows/ci.yml",
+   "sha": "5698c136b179bb4d2a68b7c7514bde65c02c7d20",
+   "fork": false
+  },
+  {
+   "repo": "aahlijia/dekko",
+   "path": ".github/workflows/ci.yml",
+   "sha": "9445950dabd3360e04c4dd67c89b690ba51dd0fb",
+   "fork": false
+  },
+  {
+   "repo": "nicglazkov/commutescout",
+   "path": ".github/workflows/ci.yml",
+   "sha": "1656bcd0383434bb224af62fa2643d5cfde300df",
+   "fork": false
+  },
+  {
+   "repo": "web3guru888/asi-build",
+   "path": ".github/workflows/ci.yml",
+   "sha": "ecd67108111dbb9e6d36baefb4bf58829d5dc59a",
+   "fork": false
+  },
+  {
+   "repo": "zanni098/DuckTap",
+   "path": ".github/workflows/ci.yml",
+   "sha": "92d78f5707cec76164d5492532a21c53910949bf",
+   "fork": false
+  },
+  {
+   "repo": "seifreed/surinort-ast",
+   "path": ".github/workflows/ci.yml",
+   "sha": "5eb13e0929bec5838e513c403e5880074f567542",
+   "fork": false
+  },
+  {
+   "repo": "comfygit-ai/comfygit",
+   "path": ".github/workflows/ci.yml",
+   "sha": "a6ee54dcc6ecccd3cf18ff60c71e36d102eaa388",
+   "fork": false
+  },
+  {
+   "repo": "YianXie/LucidTree",
+   "path": ".github/workflows/ci.yml",
+   "sha": "23b1e2231f8586fd930e649e44cb3292109dcc02",
+   "fork": false
+  },
+  {
+   "repo": "gitpcl/openorchestrator",
+   "path": ".github/workflows/ci.yml",
+   "sha": "665b6b093f2a1b0cf716cd9af33b70ae630a2707",
+   "fork": false
+  },
+  {
+   "repo": "jbaelaw/sentinel-defense-lab",
+   "path": ".github/workflows/ci.yml",
+   "sha": "f123b8580759b7e2c0bea44c90a3bb846364226f",
+   "fork": false
+  },
+  {
+   "repo": "sanmaxdev/legate-agent",
+   "path": ".github/workflows/ci.yml",
+   "sha": "a1f236ed9841055cb11b66d77b583d18e1deb56e",
+   "fork": false
+  },
+  {
+   "repo": "aida-core/aida-core-plugin",
+   "path": ".github/workflows/ci.yml",
+   "sha": "04444f5e8778d6835a018c8447db3774ba0b8972",
+   "fork": false
+  },
+  {
+   "repo": "ika-rwth-aachen/scenario_quality_checker",
+   "path": ".github/workflows/ci.yml",
+   "sha": "2e7a7677bd88d8f47040c51cf6f880b26da55cea",
+   "fork": false
+  },
+  {
+   "repo": "Kranium2002/vramtop",
+   "path": ".github/workflows/ci.yml",
+   "sha": "af7978ba812cbc577d19232bf0af76c90812476e",
+   "fork": false
+  },
+  {
+   "repo": "daviburg/narrative-state-engine",
+   "path": ".github/workflows/ci.yml",
+   "sha": "55750fc439343261d79b620c8fe5187ba0155c1d",
+   "fork": false
+  },
+  {
+   "repo": "AlanViollier/jev-vs-pii",
+   "path": ".github/workflows/ci.yml",
+   "sha": "45accbfb0a185e0088ce0c03acf1b7e871447520",
+   "fork": false
+  },
+  {
+   "repo": "GANGA-Offensive-Ops/HashAxe",
+   "path": ".github/workflows/ci.yml",
+   "sha": "4aeac9fd71ec27fe2b5302fbc8fc19b83dfecfde",
+   "fork": false
+  },
+  {
+   "repo": "adityatawde9699/Leger",
+   "path": ".github/workflows/ci.yml",
+   "sha": "525eaea366d5a7b3a5d1b2b111ca914a11a06ea2",
+   "fork": false
+  },
+  {
+   "repo": "Hellotravisss/cloakpii",
+   "path": ".github/workflows/ci.yml",
+   "sha": "d7c2765831649a1460db5eca20cefb3ef6f3de88",
+   "fork": false
+  },
+  {
+   "repo": "osolmaz/ste100",
+   "path": ".github/workflows/ci.yml",
+   "sha": "c74d5939ac67a562db12d7ea924c19fa3244c2d2",
+   "fork": false
+  },
+  {
+   "repo": "inab/tessap",
+   "path": ".github/workflows/pip-audit.yml",
+   "sha": "fa67abca8b3c7565f8a66de56e8efae8260af283",
+   "fork": false
+  },
+  {
+   "repo": "silverWRX03/craft-conductor",
+   "path": ".github/workflows/pip-audit.yml",
+   "sha": "d14e57c43bc1c68abecfaaf2b095cd6401219985",
+   "fork": false
+  },
+  {
+   "repo": "rauschenberger/collasso",
+   "path": ".github/workflows/pip-audit.yaml",
+   "sha": "40722e77d46509d6bd17947883d4a18ba29d3a7a",
+   "fork": false
+  },
+  {
+   "repo": "monocongo/climate_indices",
+   "path": ".github/workflows/release.yml",
+   "sha": "38f35ffbe806c496eeff8ac14ae8609302704f69",
+   "fork": false
+  },
+  {
+   "repo": "ArturSepp/BloombergFetch",
+   "path": ".github/workflows/audit.yml",
+   "sha": "c8b46c3665b54d868bde6f3f7ac1c7e59d2369a2",
+   "fork": false
+  },
+  {
+   "repo": "mattleonard16/nflalgorithm",
+   "path": ".github/workflows/security.yml",
+   "sha": "a56e008ef92ebf11144b6edca8b0a1ac8cc226e3",
+   "fork": false
+  },
+  {
+   "repo": "ruvnet/onnx-agent",
+   "path": ".github/workflows/validation.yml",
+   "sha": "7aae4c3c67f92419b54313b50c60a8d0c9753499",
+   "fork": false
+  },
+  {
+   "repo": "sudopotito/geo_extension",
+   "path": ".github/workflows/linters.yml",
+   "sha": "09561dce316c9b451928ce2b75e0cb749ca2b658",
+   "fork": false
+  },
+  {
+   "repo": "wuqilei-code/ai-workbench",
+   "path": ".github/workflows/ci.yml",
+   "sha": "6aaabfc7587f21aeebbfe2e28b67076833a85dc8",
+   "fork": false
+  },
+  {
+   "repo": "msobroza/pydocs-mcp",
+   "path": ".github/workflows/fresh-install.yml",
+   "sha": "ef47f0453f969f5a6999eb3bcbfd9766b31a279c",
+   "fork": false
+  },
+  {
+   "repo": "briandenicola/Aurearia",
+   "path": ".github/workflows/security-scan.yml",
+   "sha": "1c4d075d7da6cd7cd04849a6bc4dd227bd70c787",
+   "fork": false
+  },
+  {
+   "repo": "bajutsu-e2e/bajutsu",
+   "path": ".github/workflows/dependency-audit.yml",
+   "sha": "91c9df5dd6d0fa6c9d38a89107b8087aacae714e",
+   "fork": false
+  },
+  {
+   "repo": "shawn-durrani/membro",
+   "path": ".github/workflows/ci.yml",
+   "sha": "0002fbbe9c02253c0381a2b5198ad3846551bcb4",
+   "fork": false
+  },
+  {
+   "repo": "xnorpx/keeppeek",
+   "path": ".github/workflows/security.yml",
+   "sha": "a9ca7bc16a0bf1ab8209c9d280114c12071dcea5",
+   "fork": false
+  },
+  {
+   "repo": "danielmontagna86-source/tdn-protheus-skill-kit",
+   "path": ".github/workflows/ci.yml",
+   "sha": "d49981dfaf73995f530e8d40b63bc7343e5dfaee",
+   "fork": false
+  },
+  {
+   "repo": "MaxExtractoor/MERID",
+   "path": ".github/workflows/ci.yml",
+   "sha": "8b94c6af66f4bf0ef4ad3793462de92a1ede1bcc",
+   "fork": false
+  },
+  {
+   "repo": "liujuanjuan1984/codex-a2a",
+   "path": ".github/workflows/publish.yml",
+   "sha": "c33d8494af0f4201184d558e848a82a39425f4b9",
+   "fork": false
+  },
+  {
+   "repo": "Veydanth-11/Viveka-Analyst-v1.0.0-beta",
+   "path": ".github/workflows/ci.yml",
+   "sha": "7b937a27634d57e5f89a31a4d1dd7b7dd0fadffe",
+   "fork": false
+  },
+  {
+   "repo": "fodorad/LinMulT",
+   "path": ".github/workflows/ci.yml",
+   "sha": "d26820e62c2394135e505a0ead18f8bff4a7380f",
+   "fork": false
+  },
+  {
+   "repo": "danielmontagna86-source/tdn-protheus-skill-kit",
+   "path": ".github/workflows/release.yml",
+   "sha": "c761f472e18379730c05a00472f8c15a62656286",
+   "fork": false
+  },
+  {
+   "repo": "topazyo/s3-sentinel-connector",
+   "path": ".github/workflows/ci.yml",
+   "sha": "e0fb837ee3fbc53839e394efd6714dd15ef56bd8",
+   "fork": false
+  },
+  {
+   "repo": "jassermedhat/IntelliGlove",
+   "path": ".github/workflows/ci.yml",
+   "sha": "701c4bf0cc8fdc502a249ebe431fd8a77bcc0da6",
+   "fork": false
+  },
+  {
+   "repo": "MaciejZiel/Motorsport_API",
+   "path": ".github/workflows/ci.yml",
+   "sha": "ec6805f2c9e2bb918f5fa077b0b7977b943c31dc",
+   "fork": false
+  },
+  {
+   "repo": "Aariso0/logic-layer",
+   "path": ".github/workflows/ci.yml",
+   "sha": "03345ae135a636328ac84998ae1d6e63f928a96f",
+   "fork": false
+  },
+  {
+   "repo": "justinstimatze/drivermap",
+   "path": ".github/workflows/ci.yml",
+   "sha": "4abd2b4f84593faa0798452f1aa9b3f4ecbc0a69",
+   "fork": false
+  },
+  {
+   "repo": "JasonDoug/XgirlfriendGPT",
+   "path": ".github/workflows/ci.yml",
+   "sha": "6fa8aad250b7bb212d5a92bea9c5a85225d72eba",
+   "fork": false
+  },
+  {
+   "repo": "rlorenzo/zoom-icebreaker",
+   "path": ".github/workflows/ci.yml",
+   "sha": "d8a6114d0e510ed3f0a78ce945e82743ccf5296f",
+   "fork": false
+  },
+  {
+   "repo": "tusharg007/AmazonPriceCompetitor",
+   "path": ".github/workflows/ci.yml",
+   "sha": "53cf87d210a3405756f64854521bcdff729345e2",
+   "fork": false
+  },
+  {
+   "repo": "bukowa/pywarscape-sound",
+   "path": ".github/workflows/ci.yml",
+   "sha": "9766e2aae10fd47e8f2a860b78e51768a532e31c",
+   "fork": false
+  },
+  {
+   "repo": "ehlersio/us-officials",
+   "path": ".github/workflows/ci.yml",
+   "sha": "6eb1bc31d540f4e74738a96e777974b7a2adce72",
+   "fork": false
+  },
+  {
+   "repo": "gyulaasztalos/cake-pricing",
+   "path": ".github/workflows/ci.yml",
+   "sha": "576e4fee7fbe86e3d3adafcd5839e61b962efa40",
+   "fork": false
+  },
+  {
+   "repo": "meetstream-ai/recruence-ai-interviewer",
+   "path": ".github/workflows/ci.yml",
+   "sha": "354178e4c73765b560d81553050f3fc40836f3ec",
+   "fork": false
+  },
+  {
+   "repo": "manikantpandey/shelf-to-shop",
+   "path": ".github/workflows/ci.yml",
+   "sha": "00922673d200d0b7aa86163cc339bb1c21a8639b",
+   "fork": false
+  },
+  {
+   "repo": "RoiBrioche/Dashboard_Data_Supermarket",
+   "path": ".github/workflows/ci.yml",
+   "sha": "31a2199857794f6cf55127882a60a28f062caa53",
+   "fork": false
+  },
+  {
+   "repo": "SaiVenkataGaneshBandaluppi/multi-agent-healthcare-provider-validator",
+   "path": ".github/workflows/ci.yml",
+   "sha": "a163b1c8fc7aead8cea6b9299bdc9918a2e19f70",
+   "fork": false
+  },
+  {
+   "repo": "joinalahmed/skilleval",
+   "path": ".github/workflows/ci.yml",
+   "sha": "bf996088bc3c9187e5c1a7166a895d1fc017df52",
+   "fork": false
+  },
+  {
+   "repo": "Akshayab/datacat",
+   "path": ".github/workflows/ci.yml",
+   "sha": "de5558e86771782ddd1b852cdd84e0cea28e04b3",
+   "fork": false
+  },
+  {
+   "repo": "csmarshall/arris-modem-status",
+   "path": ".github/workflows/quality-check.yml",
+   "sha": "b0bf66eb579f690a6347771b90f35dda1d6215c2",
+   "fork": false
+  },
+  {
+   "repo": "ginishuh/sogecon-app",
+   "path": ".github/workflows/ci.yml",
+   "sha": "7c037ccd96a501109de2cdedeb526786a1484292",
+   "fork": false
+  },
+  {
+   "repo": "halojerry/ozon-worker",
+   "path": ".github/workflows/ci.yml",
+   "sha": "46b871903774963e0a7086ea29fe7f8c1ee0080b",
+   "fork": false
+  },
+  {
+   "repo": "BadrELAFI/saharawatch-NASA-space-apps-challenge-2026",
+   "path": ".github/workflows/checks.yml",
+   "sha": "000b7992cb5ccfe4bab25a9fcad268c22f12aacf",
+   "fork": false
+  },
+  {
+   "repo": "knapsfs/dhanada",
+   "path": ".github/workflows/linter.yml",
+   "sha": "bbb5ad5f97198381effddb63d8818da1585367e9",
+   "fork": false
+  },
+  {
+   "repo": "oxyec/Gordian",
+   "path": ".github/workflows/checks.yml",
+   "sha": "01b3ffff840b9040ec1d9fe918406fda88f210f5",
+   "fork": false
+  },
+  {
+   "repo": "zbzq8ztx22-star/AudioNotes",
+   "path": ".github/workflows/ci.yml",
+   "sha": "13bb03fa1ff8260548effc6958f524aac7b2728d",
+   "fork": false
+  },
+  {
+   "repo": "tamasmakos/graphknows",
+   "path": ".github/workflows/ci.yml",
+   "sha": "a818c79e7444140c1c4afae7c14fdec811d1bec6",
+   "fork": false
+  },
+  {
+   "repo": "livesport/homer",
+   "path": ".github/workflows/ci.yml",
+   "sha": "ac247b52246a200f1fa125d03b26de5196f5790a",
+   "fork": false
+  },
+  {
+   "repo": "Saborrr/lra26",
+   "path": ".github/workflows/ci.yml",
+   "sha": "b9970c082e4b41d6c47ada0d966cd692e6bea213",
+   "fork": false
+  },
+  {
+   "repo": "emanuel-luis/dombosco-service-desk",
+   "path": ".github/workflows/security.yml",
+   "sha": "b9b1bb85669f948512b16a026b09c2ed7e4de57a",
+   "fork": false
+  },
+  {
+   "repo": "Dhruvi-Khandelwal/LLM-Finetuning",
+   "path": ".github/workflows/ci.yml",
+   "sha": "b68b6eb24ced8314adc08291d05f54c450fabee5",
+   "fork": false
+  },
+  {
+   "repo": "Caio-MOR/template-cockpitv2",
+   "path": ".github/workflows/security.yml",
+   "sha": "f9c78fa1968e3dc1563b39b20f76d24b1d2ff430",
+   "fork": false
+  },
+  {
+   "repo": "Maverick0351a/oscillink-safety-ops",
+   "path": ".github/workflows/security.yml",
+   "sha": "74e1c0cc9aec969c316d5e77c0f8ce9e0feeea0c",
+   "fork": false
+  },
+  {
+   "repo": "logeshn554/Loopix__",
+   "path": ".github/workflows/security.yml",
+   "sha": "0aa54aecdec0e4b74c4222c01d3108e882ce0c09",
+   "fork": false
+  },
+  {
+   "repo": "AFZidan/syspilot",
+   "path": ".github/workflows/security.yml",
+   "sha": "172bd3b2320b8defe0fe37d8dd743437f46924bc",
+   "fork": false
+  },
+  {
+   "repo": "ernestostarck/market-insight",
+   "path": ".github/workflows/security.yml",
+   "sha": "26edf5b0b97a215b6606c6c9e798d4578c8e3044",
+   "fork": false
+  },
+  {
+   "repo": "FabioAnteloMath/multiagent-rag",
+   "path": ".github/workflows/security.yml",
+   "sha": "fcd6f77bf1e36319fe19d32d101579436fa255a5",
+   "fork": false
+  },
+  {
+   "repo": "nucleus-data/nucleus",
+   "path": ".github/workflows/security.yml",
+   "sha": "3c8fc2a4ebb61286531c713c5618c39a206fde8d",
+   "fork": false
+  },
+  {
+   "repo": "boot-industries/treefall-sdk",
+   "path": ".github/workflows/dep-audit.yml",
+   "sha": "cfb6df5c956cc3a59854a34a1355404978ccd977",
+   "fork": false
+  },
+  {
+   "repo": "cferrerobonet/guardias_patio",
+   "path": ".github/workflows/comprobar.yml",
+   "sha": "cd49258ded1118617dacb8a62b8d986b886f76c9",
+   "fork": false
+  },
+  {
+   "repo": "Ayaan-22/NetScope",
+   "path": ".github/workflows/ci.yml",
+   "sha": "7e119c31c2d6bcac1a27a3acd5a26f333a4838fe",
+   "fork": false
+  },
+  {
+   "repo": "vscoderkek65-dot/J.A.R.V.I.S",
+   "path": ".github/workflows/ci.yml",
+   "sha": "d11c8ef78ba64ede87fc93ccbf272d62069e0d28",
+   "fork": false
+  },
+  {
+   "repo": "n-xlkt/rsdx-rngr",
+   "path": ".github/workflows/ci.yml",
+   "sha": "958b766e723da6bd2f0c645de882dc057af2042c",
+   "fork": false
+  },
+  {
+   "repo": "skluba/prompt-engineering-and-ai-applications",
+   "path": ".github/workflows/qa.yml",
+   "sha": "7c4a634c99b9de087e33c92f2e2141a745726feb",
+   "fork": false
+  },
+  {
+   "repo": "mengze-hong/integrity_guard",
+   "path": ".github/workflows/ci.yml",
+   "sha": "d1b7cfd7338aff11f80e7cd378b9d35dc1327c14",
+   "fork": false
+  },
+  {
+   "repo": "MaChewwwww/PRISM",
+   "path": ".github/workflows/ci.yml",
+   "sha": "bce65979f01b0db9d7941d2ad098bfb224ef36ab",
+   "fork": false
+  },
+  {
+   "repo": "Seijin18/EVI",
+   "path": ".github/workflows/ci.yml",
+   "sha": "cb653401f9fc86b0e58de8d9bd1e97d41ef58636",
+   "fork": false
+  },
+  {
+   "repo": "go-arnold/celebobo",
+   "path": ".github/workflows/ci.yml",
+   "sha": "3cfa11ad4801910473431e3612225d56933f23ec",
+   "fork": false
+  },
+  {
+   "repo": "atharvasawant-dev/ml-scanner-project",
+   "path": ".github/workflows/ci.yml",
+   "sha": "8ff69f90c1c4405ecf3cdec4420bf8c1d6b34159",
+   "fork": false
+  },
+  {
+   "repo": "FIAP-Project/Ford-api",
+   "path": ".github/workflows/ci.yml",
+   "sha": "3012400ee9a3441e83e4dfe9f2c5a8dfbcbac217",
+   "fork": false
+  },
+  {
+   "repo": "mkhalid-s/personal-assistant-os",
+   "path": ".github/workflows/ci.yml",
+   "sha": "b5df1c807f9012e02207bee69257b7f3de401b2d",
+   "fork": false
+  },
+  {
+   "repo": "arumes31/mail-delivery-tester",
+   "path": ".github/workflows/ci.yml",
+   "sha": "9073ed1c57ef64498181d6e26e17e6ca35d50f2f",
+   "fork": false
+  },
+  {
+   "repo": "SahilKhutey/AEGIS-DocIntel",
+   "path": ".github/workflows/ci.yml",
+   "sha": "c22fef07a05d5b5c958adfc49a278cf8ef431ff2",
+   "fork": false
+  },
+  {
+   "repo": "PratikhyaManas/Data-Agent",
+   "path": ".github/workflows/ci-cd.yml",
+   "sha": "bbc34e8e48fd7975e036cd9ee0fc6f7881d48503",
+   "fork": false
+  },
+  {
+   "repo": "P6rguVyrst/opensearch-fscrawler",
+   "path": ".github/workflows/release.yml",
+   "sha": "12eeeb3953cc597dbcf62171287f1f22ddeb7a22",
+   "fork": false
+  },
+  {
+   "repo": "robotjaol/open-control",
+   "path": ".github/workflows/dependency-audit.yml",
+   "sha": "b9f8040aabf12af8ced086529f488a28846770cf",
+   "fork": false
+  },
+  {
+   "repo": "aldanedev-create/nativestore",
+   "path": ".github/workflows/checks.yml",
+   "sha": "ff018d7b4e89896c1b34e33935a702a6a0d21006",
+   "fork": false
+  },
+  {
+   "repo": "srdangat/personal-notes-app",
+   "path": ".github/workflows/3.dependency-scan.yml",
+   "sha": "7db2c065b575b670ba520618bae7d33989a117cd",
+   "fork": false
+  },
+  {
+   "repo": "laozhudu/edu-management",
+   "path": ".github/workflows/ci.yml",
+   "sha": "bfdcb1cdc40e91f341e4dbdc9d47ecef3402efcd",
+   "fork": false
+  },
+  {
+   "repo": "ChiefGyk3D/update-proton-ge",
+   "path": ".github/workflows/security.yml",
+   "sha": "fd4e4ce43fd024b829f361c1c469ff0aec5f60d4",
+   "fork": false
+  },
+  {
+   "repo": "thanqpham/AI-Semantic-Layer-Team07",
+   "path": ".github/workflows/security.yml",
+   "sha": "babda2d7231c64406a36a1bc3ac0875a531ef961",
+   "fork": false
+  },
+  {
+   "repo": "JohandryViles/mini-sprint-devsecops",
+   "path": ".github/workflows/security.yml",
+   "sha": "4f2e267ef032c6d3e7dc00a899bc05374ff9d3c5",
+   "fork": false
+  },
+  {
+   "repo": "Slimydog21/Antiek",
+   "path": ".github/workflows/dep_audit.yml",
+   "sha": "ec3d49b7f9cefeb1637fdb978bbb0a58cc314c19",
+   "fork": false
+  },
+  {
+   "repo": "kpulka/anna-voice-agent",
+   "path": ".github/workflows/ci.yml",
+   "sha": "1e10eac9b85174df52ad6110888a2d3e2d362efd",
+   "fork": false
+  },
+  {
+   "repo": "ptimizeroracle/ondine",
+   "path": ".github/workflows/ci.yml",
+   "sha": "7b315fddaf8fb027cf6b16d0854f845cb912bedc",
+   "fork": false
+  },
+  {
+   "repo": "musharna/plant-genomics-mcp",
+   "path": ".github/workflows/guardrails.yml",
+   "sha": "af7f6f56f27f149247f39cad7d1e5c83ee63ca8d",
+   "fork": false
+  },
+  {
+   "repo": "DeusExTaco/harbor",
+   "path": ".github/workflows/dependency-review.yml",
+   "sha": "e418d5ee8f96121f5190293c2dca4b2180930ed6",
+   "fork": false
+  },
+  {
+   "repo": "AmaLS367/AmaImagery",
+   "path": ".github/workflows/security.yml",
+   "sha": "7353523ae20041fa372250ca2532a056ef517ef2",
+   "fork": false
+  },
+  {
+   "repo": "lindziuseimantas-bit/devops-health-check-api",
+   "path": ".github/workflows/terraform.yml",
+   "sha": "2e7a59c7f9dc753ae29497b81e4932808f8c0aee",
+   "fork": false
+  },
+  {
+   "repo": "ryanwclark1/fastapi-template",
+   "path": ".github/workflows/ci.yml",
+   "sha": "952330e25b0068960485afe1bdfc75449ec8b96c",
+   "fork": false
+  },
+  {
+   "repo": "sulimusa/k8s-runbook-copilot",
+   "path": ".github/workflows/ci.yml",
+   "sha": "cce97b95a5b33f778a6cd9b3f0e1187c4f082fc7",
+   "fork": false
+  },
+  {
+   "repo": "themayursinha/ctem-leader-lab",
+   "path": ".github/workflows/ci.yml",
+   "sha": "34fce8ea257b0e6352535b73590bbfb9ec138811",
+   "fork": false
+  },
+  {
+   "repo": "penwern/penwern-ci",
+   "path": ".github/workflows/reusable-security.yml",
+   "sha": "2ebc61a13f2ed2bca8a773823941213824f5fb16",
+   "fork": false
+  },
+  {
+   "repo": "vamperst/FIAP-Cloud-Based-Machine-Learning",
+   "path": ".github/workflows/04-2-quality.yml",
+   "sha": "93d270ff3b45184a173c8eb401ce30325798dc00",
+   "fork": false
+  },
+  {
+   "repo": "christianlouis/InboxConverge",
+   "path": ".github/workflows/ci.yml",
+   "sha": "6a4a72cadbb9087bd8998b135140f78fabe3e1fe",
+   "fork": false
+  },
+  {
+   "repo": "roy032/bd-legal-rag",
+   "path": ".github/workflows/ci.yml",
+   "sha": "b568cdb74c6bb3a6707d0f8158842a1cfb391b48",
+   "fork": false
+  },
+  {
+   "repo": "alejandrossm/sanramon",
+   "path": ".github/workflows/ci.yml",
+   "sha": "35c58d998bf476e9ef84b4803cbb0a4e31702af8",
+   "fork": false
+  },
+  {
+   "repo": "Andrea23Romano/wikiweaver",
+   "path": ".github/workflows/ci.yml",
+   "sha": "864efd082c6283f56dd6579e1230b5e202447e07",
+   "fork": false
+  },
+  {
+   "repo": "Aditi141004/SecureMonitor",
+   "path": ".github/workflows/ci.yml",
+   "sha": "83aedb34e72e2be7688cf41e2d75fc0df90f93e8",
+   "fork": false
+  },
+  {
+   "repo": "zhenane/ssd-prac",
+   "path": ".github/workflows/ci.yml",
+   "sha": "1b782133697211dd4ea1c0f6a2e23fe656ebd7ed",
+   "fork": false
+  },
+  {
+   "repo": "rotarurazvan07/bet-assistant",
+   "path": ".github/workflows/cicd.yml",
+   "sha": "f07c1ef9fc5974726c39b90c988038e6fdebf826",
+   "fork": false
+  },
+  {
+   "repo": "Jackela/ai_enhanced_pdf_scholar",
+   "path": ".github/workflows/main-ci.yml",
+   "sha": "d49a1a6d7cd52471d7b0c09cdd162dd70e41a322",
+   "fork": false
+  },
+  {
+   "repo": "inab/tessap",
+   "path": ".github/workflows/pip-audit.yml",
+   "sha": "fa67abca8b3c7565f8a66de56e8efae8260af283",
+   "fork": false
+  },
+  {
+   "repo": "rauschenberger/collasso",
+   "path": ".github/workflows/pip-audit.yaml",
+   "sha": "40722e77d46509d6bd17947883d4a18ba29d3a7a",
+   "fork": false
+  },
+  {
+   "repo": "ArturSepp/QuantInvestStrats",
+   "path": ".github/workflows/audit.yml",
+   "sha": "f44204c01648173ae98ca1e5585b48e5c3799f7a",
+   "fork": false
+  },
+  {
+   "repo": "PrefectHQ/prefab",
+   "path": ".github/workflows/audit-dependencies.yml",
+   "sha": "6908f015ee0448a9f521ab0695e1014f42c1fcb9",
+   "fork": false
+  },
+  {
+   "repo": "david-xinyuwei/david-share",
+   "path": ".github/workflows/meeting-agent-ci.yml",
+   "sha": "28cc834889cdcbc0b89cebc0d02ad47a4dd943e0",
+   "fork": false
+  },
+  {
+   "repo": "ArturSepp/TrendFollowingSystems",
+   "path": ".github/workflows/audit.yml",
+   "sha": "c8b46c3665b54d868bde6f3f7ac1c7e59d2369a2",
+   "fork": false
+  },
+  {
+   "repo": "ArturSepp/VanillaOptionPricers",
+   "path": ".github/workflows/audit.yml",
+   "sha": "c8b46c3665b54d868bde6f3f7ac1c7e59d2369a2",
+   "fork": false
+  },
+  {
+   "repo": "Praeviso/crawl4weibo",
+   "path": ".github/workflows/code-quality.yml",
+   "sha": "7ee1a597dc91e934591087f6343d13b45a187025",
+   "fork": false
+  },
+  {
+   "repo": "jagoff/memo",
+   "path": ".github/workflows/dependency-security.yml",
+   "sha": "41ff03674341d4e094233e5e0797bd8a603dbea3",
+   "fork": false
+  },
+  {
+   "repo": "skalenetwork/skale-proxy",
+   "path": ".github/workflows/audit.yml",
+   "sha": "e23f03a134e6e8411580a9e67b5454d9ff11f3d1",
+   "fork": false
+  },
+  {
+   "repo": "ArturSepp/OptionChainAnalytics",
+   "path": ".github/workflows/audit.yml",
+   "sha": "c8b46c3665b54d868bde6f3f7ac1c7e59d2369a2",
+   "fork": false
+  },
+  {
+   "repo": "jamjet-labs/jamjet",
+   "path": ".github/workflows/ci.yml",
+   "sha": "ec51649ff95f0e8cd48d552c6b6a6aff006997ae",
+   "fork": false
+  },
+  {
+   "repo": "briandenicola/Aurearia",
+   "path": ".github/workflows/security-scan.yml",
+   "sha": "1c4d075d7da6cd7cd04849a6bc4dd227bd70c787",
+   "fork": false
+  },
+  {
+   "repo": "therealahall/recommendinator",
+   "path": ".github/workflows/audit.yml",
+   "sha": "1fecdf3fcb9031a2a64989f36780ba8b0606d54d",
+   "fork": false
+  },
+  {
+   "repo": "SolimanAnas/CPG-2025",
+   "path": ".github/workflows/ci.yml",
+   "sha": "3e8c9593106a436332fb57f8b86f4b9a5a1ab94d",
+   "fork": false
+  },
+  {
+   "repo": "xnorpx/keeppeek",
+   "path": ".github/workflows/security.yml",
+   "sha": "a9ca7bc16a0bf1ab8209c9d280114c12071dcea5",
+   "fork": false
+  },
+  {
+   "repo": "Alexandre1116/tailscale-proton-bridge",
+   "path": ".github/workflows/docker-build.yml",
+   "sha": "d1dd58ceb043048331015a0437ed74c37af771dd",
+   "fork": false
+  },
+  {
+   "repo": "homgorn/real-voice-agent-free",
+   "path": ".github/workflows/ci.yml",
+   "sha": "a9215074bf104b4d48886ee37d653758f32e3f34",
+   "fork": false
+  },
+  {
+   "repo": "Avnsx/win11_release_guard",
+   "path": ".github/workflows/dependency-audit.yml",
+   "sha": "b06b80c3bc5335473f83fe6e29f8af79a82d64d3",
+   "fork": false
+  },
+  {
+   "repo": "jassermedhat/IntelliGlove",
+   "path": ".github/workflows/ci.yml",
+   "sha": "701c4bf0cc8fdc502a249ebe431fd8a77bcc0da6",
+   "fork": false
+  },
+  {
+   "repo": "SaiVenkataGaneshBandaluppi/multi-agent-healthcare-provider-validator",
+   "path": ".github/workflows/ci.yml",
+   "sha": "a163b1c8fc7aead8cea6b9299bdc9918a2e19f70",
+   "fork": false
+  },
+  {
+   "repo": "joinalahmed/skilleval",
+   "path": ".github/workflows/ci.yml",
+   "sha": "bf996088bc3c9187e5c1a7166a895d1fc017df52",
+   "fork": false
+  },
+  {
+   "repo": "manuelremon/SPMV3.0",
+   "path": ".github/workflows/ci.yml",
+   "sha": "de89f468dff025ffdb13419a5f4f42120df259c7",
+   "fork": false
+  },
+  {
+   "repo": "r3dlex/github-runners-for-repo",
+   "path": ".github/workflows/ty.yml",
+   "sha": "69300419336d6b9fc952b595ac7512a8b6a74951",
+   "fork": false
+  },
+  {
+   "repo": "TomaszWu14/rcp-log-public",
+   "path": ".github/workflows/ci.yml",
+   "sha": "beb357795a97aa5e070807a4f0d30af4350d5745",
+   "fork": false
+  },
+  {
+   "repo": "linjuhon/local-code-intelligence-toolkit",
+   "path": ".github/workflows/ci.yml",
+   "sha": "7cccc0019e2196bdd1f7be3d3bdf7406d081ddc9",
+   "fork": false
+  },
+  {
+   "repo": "nekw/ai-senticor-engine",
+   "path": ".github/workflows/ci.yml",
+   "sha": "73ee61e752bddf34dbc384d704cb29d3d24086ce",
+   "fork": false
+  },
+  {
+   "repo": "Deekshith-goud/IntuiGaze",
+   "path": ".github/workflows/ci.yml",
+   "sha": "e574d0b94e047c2fdf39684b0ecfcfccd17fc312",
+   "fork": false
+  },
+  {
+   "repo": "KSU-PlantOps/25live-bas-sync",
+   "path": ".github/workflows/ci.yml",
+   "sha": "14fc291c52c92eed4036290dc1c893d47ec8798f",
+   "fork": false
+  },
+  {
+   "repo": "MichaelJTG/Rosetta",
+   "path": ".github/workflows/ci.yml",
+   "sha": "0c074a5c165b8393f01b7c20339d0daa3b5334dc",
+   "fork": false
+  },
+  {
+   "repo": "Souken-Industries/souken-nexus",
+   "path": ".github/workflows/ci.yml",
+   "sha": "3fef7b8e063cac4e27e53ce7001c4e220e0fc01b",
+   "fork": false
+  },
+  {
+   "repo": "anshu706/eSim-Hangar",
+   "path": ".github/workflows/ci.yml",
+   "sha": "7234b70ff529dc83b676380ade8bb003f063bf60",
+   "fork": false
+  },
+  {
+   "repo": "jwradhe/Echo",
+   "path": ".github/workflows/sca.yml",
+   "sha": "672e0303ce7b90bd68c5762c43ce39e7414db1de",
+   "fork": false
+  },
+  {
+   "repo": "gustavovalverde/zentity",
+   "path": ".github/workflows/code-quality.yml",
+   "sha": "e507edf493e9d47c58325a6add2cc73d56f78eb4",
+   "fork": false
+  },
+  {
+   "repo": "fderuiter/QRCraftly-web",
+   "path": ".github/workflows/audit-moderate.yml",
+   "sha": "8e6f54d68e80493d7ed76a08285bb53b859eb843",
+   "fork": false
+  },
+  {
+   "repo": "Miransas/miransas-id",
+   "path": ".github/workflows/main.yml",
+   "sha": "2b36c26bf10ecebf01321fff00991326983c63fa",
+   "fork": false
+  },
+  {
+   "repo": "halojerry/ozon-worker",
+   "path": ".github/workflows/ci.yml",
+   "sha": "46b871903774963e0a7086ea29fe7f8c1ee0080b",
+   "fork": false
+  },
+  {
+   "repo": "oxyec/Gordian",
+   "path": ".github/workflows/checks.yml",
+   "sha": "01b3ffff840b9040ec1d9fe918406fda88f210f5",
+   "fork": false
+  },
+  {
+   "repo": "HalfBakedFullyNuts/Hector",
+   "path": ".github/workflows/ci.yml",
+   "sha": "210163537cd6c262f04437764cbdae9676f70a6e",
+   "fork": false
+  },
+  {
+   "repo": "marcosfpina/radar",
+   "path": ".github/workflows/nightly.yml",
+   "sha": "2efec1270aa96511ae9d10e07396e87b1e77e8b8",
+   "fork": false
+  },
+  {
+   "repo": "pauloedurezende/dotfiles",
+   "path": ".github/workflows/security.yml",
+   "sha": "fc8eb87309c7d088cdec69c82af5bd14134d9c96",
+   "fork": false
+  },
+  {
+   "repo": "setecstuff/aurorair-web",
+   "path": ".github/workflows/security.yml",
+   "sha": "561fc43da00a7d17faaba36ff02cca4d3f7a8651",
+   "fork": false
+  },
+  {
+   "repo": "least-privilege-agent-sandbox/least-privilege-agent-sandbox",
+   "path": ".github/workflows/security.yml",
+   "sha": "e4728941279ea9d4d307f756084c028131c2eaac",
+   "fork": false
+  },
+  {
+   "repo": "Ayaan-22/NetScope",
+   "path": ".github/workflows/ci.yml",
+   "sha": "7e119c31c2d6bcac1a27a3acd5a26f333a4838fe",
+   "fork": false
+  },
+  {
+   "repo": "nhannpl/vietnam_address_converter",
+   "path": ".github/workflows/python-app.yml",
+   "sha": "f280f8cd7ade5f1bc35dbb9e1d22a96f23e70ac4",
+   "fork": false
+  },
+  {
+   "repo": "ConservationInternational/trends.earth-Environment",
+   "path": ".github/workflows/code-quality.yml",
+   "sha": "7c5f26ec29cd271025eab809148d47105b058be3",
+   "fork": false
+  },
+  {
+   "repo": "paulkakell/kellmarks",
+   "path": ".github/workflows/docker.yml",
+   "sha": "3909e01ca562d228f33e3bce4a0b9e4243d8f51c",
+   "fork": false
+  },
+  {
+   "repo": "ItsJT5216/multi-mcp",
+   "path": ".github/workflows/agp-workflow.yml",
+   "sha": "aa2d9b9ae35c1618d536264c79d04b470fe7028a",
+   "fork": false
+  },
+  {
+   "repo": "tgrecojr/grecohome-dagster",
+   "path": ".github/workflows/supply-chain.yml",
+   "sha": "b4cfb1b92827163967ba4de4a2e3e2c79ebdcb09",
+   "fork": false
+  },
+  {
+   "repo": "adhitiad/clip-ai",
+   "path": ".github/workflows/security-zap.yml",
+   "sha": "26dbde73c71c2ee5483e19f776065c2b5c781ea2",
+   "fork": false
+  },
+  {
+   "repo": "atharva6905/job-tracker-v2",
+   "path": ".github/workflows/ci.yml",
+   "sha": "fb97efa86a16d8e5ecf97a633e835fe709235010",
+   "fork": false
+  },
+  {
+   "repo": "srigurudattadavuluri/prompt-automation-challenge",
+   "path": ".github/workflows/ci.yml",
+   "sha": "143f8d185fcb05da480a7665c4c6e4f6f6942ac5",
+   "fork": false
+  },
+  {
+   "repo": "Naki-404/triage-demo-crm",
+   "path": ".github/workflows/ci.yml",
+   "sha": "7523d2e5acbb29d6adbb3b955faa61e14b7e8138",
+   "fork": false
+  },
+  {
+   "repo": "vorameet123-debug/AIBodyScan12",
+   "path": ".github/workflows/ci.yml",
+   "sha": "f4d5dfd1a27b4d647875f4c878c4aa00406ffa15",
+   "fork": false
+  },
+  {
+   "repo": "abishekss2007/Veda-X",
+   "path": ".github/workflows/ci.yml",
+   "sha": "091e1f3a09382e0eaa908f8da8f7d07f0ae4828a",
+   "fork": false
+  },
+  {
+   "repo": "EvertonKaylon/sejong-companion",
+   "path": ".github/workflows/ci.yml",
+   "sha": "721fbf72b9aa6ad925dffda92d1f84c0c60f86e5",
+   "fork": false
+  },
+  {
+   "repo": "sdivyanshu90/build-your-own-clip-projector",
+   "path": ".github/workflows/ci.yml",
+   "sha": "04642305f7739dab6e2bdaf9846123bf7d71c083",
+   "fork": false
+  },
+  {
+   "repo": "angelvilarino/depor-hub",
+   "path": ".github/workflows/ci.yml",
+   "sha": "01c662d4e93edabe5cfa061d46782f7f9be71b95",
+   "fork": false
+  },
+  {
+   "repo": "steyhome/stayhome",
+   "path": ".github/workflows/ci.yml",
+   "sha": "c8207b0ec3e3cc465539ea529f52f3db26520f3a",
+   "fork": false
+  },
+  {
+   "repo": "rudrxkshi/Vyper",
+   "path": ".github/workflows/ci.yml",
+   "sha": "7e969fe956ca12be5a88c2d31b158ca00a4bfe2d",
+   "fork": false
+  },
+  {
+   "repo": "Gunn2710/GREAI",
+   "path": ".github/workflows/ci.yml",
+   "sha": "e7de2fa16aa264d1c1033d44f795c9cae52a768c",
+   "fork": false
+  },
+  {
+   "repo": "UttamSingh809/musical-road",
+   "path": ".github/workflows/ci.yml",
+   "sha": "fe33885262e06be3b96fc3118f999fe06e031bb5",
+   "fork": false
+  },
+  {
+   "repo": "akilanpl/enterprise-rag-platform",
+   "path": ".github/workflows/ci.yml",
+   "sha": "fd57f76d7dad664e9a06ac8dda88678980d5151b",
+   "fork": false
+  },
+  {
+   "repo": "Jungoari/SCHIoT-AI_Evaluation_Platform",
+   "path": ".github/workflows/ci.yml",
+   "sha": "a35c2b028969b6399be253890cf1dc627285ae19",
+   "fork": false
+  },
+  {
+   "repo": "arumes31/mail-delivery-tester",
+   "path": ".github/workflows/ci.yml",
+   "sha": "9073ed1c57ef64498181d6e26e17e6ca35d50f2f",
+   "fork": false
+  },
+  {
+   "repo": "ShashankS1011/advanced-hybrid-rag",
+   "path": ".github/workflows/security-audit.yml",
+   "sha": "bb4d33bebd862957dbae84fe0afb75bbb1751fd7",
+   "fork": false
+  },
+  {
+   "repo": "SahilKhutey/AEGIS-DocIntel",
+   "path": ".github/workflows/ci.yml",
+   "sha": "c22fef07a05d5b5c958adfc49a278cf8ef431ff2",
+   "fork": false
+  },
+  {
+   "repo": "dev25bansal-ops/distributed-llm",
+   "path": ".github/workflows/dependency-scan.yml",
+   "sha": "d362bb481269e6bb686d3a9a5042b5f826cb8b14",
+   "fork": false
+  },
+  {
+   "repo": "jaderld/pro8605",
+   "path": ".github/workflows/ci-cd.yml",
+   "sha": "40c42abf4b254e87d550ab44e1bab67c6a986428",
+   "fork": false
+  },
+  {
+   "repo": "ktreharrison/pyclichecker",
+   "path": ".github/workflows/ci.yml",
+   "sha": "5dfa3f09a099c36cd95e476640448feb286474ea",
+   "fork": false
+  },
+  {
+   "repo": "neuron7x/bnsyn-phase-controlled-emergent-dynamics",
+   "path": ".github/workflows/dependency-watch.yml",
+   "sha": "3360954353fd8825d588e036d0ccf76cbe8bf7fc",
+   "fork": false
+  },
+  {
+   "repo": "cristelleal/workshop_m2",
+   "path": ".github/workflows/config.yml",
+   "sha": "64b4692e3ab4225fa70991f496598fac4e5a61a8",
+   "fork": false
+  },
+  {
+   "repo": "geminislabs/siscom-api",
+   "path": ".github/workflows/quality.yml",
+   "sha": "3467e01f0584977753209f1fe7f9b2ffdc9a929f",
+   "fork": false
+  },
+  {
+   "repo": "100-hours-a-week/KTB4-17th-AI",
+   "path": ".github/workflows/prod-ci.yml",
+   "sha": "8a569592c23cd7f71c4b4e919c0dcf74776a4e3b",
+   "fork": false
+  },
+  {
+   "repo": "afuslu/e-infak",
+   "path": ".github/workflows/quality.yml",
+   "sha": "ba1cbb2b4198488a1eaa4ad176fd0adf61449ae6",
+   "fork": false
+  },
+  {
+   "repo": "laozhudu/edu-management",
+   "path": ".github/workflows/ci.yml",
+   "sha": "bfdcb1cdc40e91f341e4dbdc9d47ecef3402efcd",
+   "fork": false
+  },
+  {
+   "repo": "Thv0n9K1nG/DoAn-NT219.Q22-Cloud-API-Based-Network-Application-Security-for-Small-Company-Services",
+   "path": ".github/workflows/security.yml",
+   "sha": "50c206761e4a65a8101054c6259254d79448ce11",
+   "fork": false
+  },
+  {
+   "repo": "SuperGremlin25/Procure-Me",
+   "path": ".github/workflows/cve-scan.yml",
+   "sha": "03f0b04bde0ea42949378262726a87116c3c9c43",
+   "fork": false
+  },
+  {
+   "repo": "regev121/S3CUREv2.0",
+   "path": ".github/workflows/security.yml",
+   "sha": "fdbbe7a3ac449f7962a5976ab1fe45fde93da16a",
+   "fork": false
+  },
+  {
+   "repo": "BNIX-VN/bpanel",
+   "path": ".github/workflows/ci.yml",
+   "sha": "7d1ee93d01e04052400afb903a5dcaf224f659f3",
+   "fork": false
+  },
+  {
+   "repo": "minhlongs/mekong-cli",
+   "path": ".github/workflows/security-hardening.yml",
+   "sha": "6bb2409f573a0e9047bffdf5b58f1a5072c3348e",
+   "fork": false
+  },
+  {
+   "repo": "dannoetc/baseliner",
+   "path": ".github/workflows/security.yml",
+   "sha": "6af7feebc2465da6d5d277f496f8f778e0845f9f",
+   "fork": false
+  },
+  {
+   "repo": "openreading-ai/openreading-core",
+   "path": ".github/workflows/ci.yml",
+   "sha": "7c832c919e6d12aabc4bcbbb1cbadb5bead3c033",
+   "fork": false
+  },
+  {
+   "repo": "sam300705/neuroinsight-ai",
+   "path": ".github/workflows/verify.yml",
+   "sha": "d1e9490536daf1fb8f810829524c451718ee3a36",
+   "fork": false
+  },
+  {
+   "repo": "musharna/ldraw-mcp",
+   "path": ".github/workflows/guardrails.yml",
+   "sha": "af7f6f56f27f149247f39cad7d1e5c83ee63ca8d",
+   "fork": false
+  },
+  {
+   "repo": "kishoreismac/V-AzureApp",
+   "path": ".github/workflows/security.yml",
+   "sha": "9f86ece87887cdd0a5e6e6d8c0f228bd6bee4377",
+   "fork": false
+  },
+  {
+   "repo": "sachiv1984/swing-trading-model",
+   "path": ".github/workflows/non-registry-dependency-check.yml",
+   "sha": "baa6749718e377a81b71e3d5004374708bb73667",
+   "fork": false
+  },
+  {
+   "repo": "dev25bansal-ops/distributed-llm",
+   "path": ".github/workflows/ci.yml",
+   "sha": "79a09f932c97568867b49e154ce2fca2076dc1fd",
+   "fork": false
+  },
+  {
+   "repo": "Gethubsathvik/Ragnarok-AI",
+   "path": ".github/workflows/scheduled.yml",
+   "sha": "97146f6ba4b249fdbc9db150004c9e321c9f824a",
+   "fork": false
+  },
+  {
+   "repo": "ishikatyagi-star/OSAI",
+   "path": ".github/workflows/hermes-sidecar-ci.yml",
+   "sha": "15013f8b42ea2f3fb03212c278504667ed08a889",
+   "fork": false
+  },
+  {
+   "repo": "agr-23/gcperros",
+   "path": ".github/workflows/ci.yml",
+   "sha": "571b2954b4f97830726ce65c09248c5868f5bc79",
+   "fork": false
+  },
+  {
+   "repo": "eric847b/AI-Collaboration-Hub",
+   "path": ".github/workflows/ci-self-heal.yml",
+   "sha": "1900f33be421c25a8e30a0b8de115e325f9a4d80",
+   "fork": false
+  },
+  {
+   "repo": "shreyashjagtap157/nexus-agent",
+   "path": ".github/workflows/security.yml",
+   "sha": "759cb52708648aea7c268aa45a988f124b9e7437",
+   "fork": false
+  },
+  {
+   "repo": "MohAwwad04/RitajChatbotProd",
+   "path": ".github/workflows/ci.yml",
+   "sha": "22e5a04ea2c05cc90453586a05399a19016c6533",
+   "fork": false
+  },
+  {
+   "repo": "over7-maker/Advanced-Multi-Agent-Intelligence-System",
+   "path": ".github/workflows/core-06-security-gateway.yml",
+   "sha": "529b5f447754dccc61c42bab821d85107243b08c",
+   "fork": false
+  },
+  {
+   "repo": "El37628/FluxFast",
+   "path": ".github/workflows/release.yml",
+   "sha": "4f9cd530f525609d89e348da55988b73dac452b8",
+   "fork": false
+  },
+  {
+   "repo": "temidev1/hashbreak-toolkit",
+   "path": ".github/workflows/tests.yml",
+   "sha": "fa53bfdcb83abe1ae6983eeeb05329087595dffe",
+   "fork": false
+  },
+  {
+   "repo": "Willian-Cruz/hub_vagas",
+   "path": ".github/workflows/tests.yml",
+   "sha": "b535108ef3efef4a5518a725e13d81aa29ee1e59",
+   "fork": false
+  },
+  {
+   "repo": "ScorpDasy/Llama",
+   "path": ".github/workflows/test.yml",
+   "sha": "9b365cd59fb4b231a0ac0621d2880c1878859bf3",
+   "fork": false
+  },
+  {
+   "repo": "Memnoch86/matrix-transfer",
+   "path": ".github/workflows/test.yml",
+   "sha": "a258cde1c7076d86ace79c0d21a92780f84955cc",
+   "fork": false
+  },
+  {
+   "repo": "Thevesh/paper-meco-results",
+   "path": ".github/workflows/pip-audit.yml",
+   "sha": "450656030da957361080c642a6017901a6d8a34e",
+   "fork": false
+  },
+  {
+   "repo": "ArturSepp/QuantInvestStrats",
+   "path": ".github/workflows/audit.yml",
+   "sha": "f44204c01648173ae98ca1e5585b48e5c3799f7a",
+   "fork": false
+  },
+  {
+   "repo": "AIOSAI/AIPass",
+   "path": ".github/workflows/security.yml",
+   "sha": "1c8ddd09df59728cb9488b643c7796c48ff0ded7",
+   "fork": false
+  },
+  {
+   "repo": "eneo-ai/eneo",
+   "path": ".github/workflows/security.yml",
+   "sha": "ac8c5d959ccebd88209db5b0d92281d1ec9659dd",
+   "fork": false
+  },
+  {
+   "repo": "Lumen-Labs/brainapi2",
+   "path": ".github/workflows/quality.yaml",
+   "sha": "d5343575f748778b37e793b08a64058c8f5e7d1f",
+   "fork": false
+  },
+  {
+   "repo": "tmatens/compose-lint",
+   "path": ".github/workflows/vuln-report.yml",
+   "sha": "adcdf2775138bd167a95b66a0e2240bad3499302",
+   "fork": false
+  },
+  {
+   "repo": "star-ga/mind-mem",
+   "path": ".github/workflows/security.yml",
+   "sha": "27a8c6eb9d81426bff0b080306c25e257fc53272",
+   "fork": false
+  },
+  {
+   "repo": "MohammadThabetHassan/trustweave",
+   "path": ".github/workflows/dependency-review.yml",
+   "sha": "7595e27d12f2427ccdb95c6efb8d1874233e6844",
+   "fork": false
+  },
+  {
+   "repo": "charliebarmore/LedgerTB",
+   "path": ".github/workflows/security.yml",
+   "sha": "2289e5509b629ff518c2ad6b3990c5da6550a315",
+   "fork": false
+  },
+  {
+   "repo": "calimero-network/mero-tee",
+   "path": ".github/workflows/security-audit.yaml",
+   "sha": "fb1eebd2dbeee15e63d28c3f93c55795e2821641",
+   "fork": false
+  },
+  {
+   "repo": "LetsGetToWorkBro/dreamlayer",
+   "path": ".github/workflows/sbom.yml",
+   "sha": "170d510266670bf55613a88e57ee65465f57f45b",
+   "fork": false
+  },
+  {
+   "repo": "oliverhruby/youtube-mcp",
+   "path": ".github/workflows/security.yml",
+   "sha": "0d39cf44ac47a4981064af152cf11c484ee7e1c5",
+   "fork": false
+  },
+  {
+   "repo": "Avnsx/win11_release_guard",
+   "path": ".github/workflows/dependency-audit.yml",
+   "sha": "b06b80c3bc5335473f83fe6e29f8af79a82d64d3",
+   "fork": false
+  },
+  {
+   "repo": "Deekshith-goud/IntuiGaze",
+   "path": ".github/workflows/ci.yml",
+   "sha": "e574d0b94e047c2fdf39684b0ecfcfccd17fc312",
+   "fork": false
+  },
+  {
+   "repo": "KSU-PlantOps/25live-bas-sync",
+   "path": ".github/workflows/ci.yml",
+   "sha": "14fc291c52c92eed4036290dc1c893d47ec8798f",
+   "fork": false
+  },
+  {
+   "repo": "MichaelJTG/Rosetta",
+   "path": ".github/workflows/ci.yml",
+   "sha": "0c074a5c165b8393f01b7c20339d0daa3b5334dc",
+   "fork": false
+  },
+  {
+   "repo": "Souken-Industries/souken-nexus",
+   "path": ".github/workflows/ci.yml",
+   "sha": "3fef7b8e063cac4e27e53ce7001c4e220e0fc01b",
+   "fork": false
+  },
+  {
+   "repo": "anshu706/eSim-Hangar",
+   "path": ".github/workflows/ci.yml",
+   "sha": "7234b70ff529dc83b676380ade8bb003f063bf60",
+   "fork": false
+  },
+  {
+   "repo": "luisdossantos-dev/legis-agent",
+   "path": ".github/workflows/ci.yml",
+   "sha": "438926d7a6f8714bdae8f551ee9c993fc2927182",
+   "fork": false
+  },
+  {
+   "repo": "bodoinon/GoogleCloudPlatformSOAR",
+   "path": ".github/workflows/ci.yml",
+   "sha": "e6157c87212f794f0805b5cd3b0fcc6ebd05d883",
+   "fork": false
+  },
+  {
+   "repo": "Ajinkyabhintade91/appointment-scheduling-api",
+   "path": ".github/workflows/ci.yml",
+   "sha": "64badc6acb89b014c7dde7940941a0710ac99995",
+   "fork": false
+  },
+  {
+   "repo": "V1cky16112003/research-intelligence-agent",
+   "path": ".github/workflows/ci.yml",
+   "sha": "a32e5a6c3d242fe1f43379f51dbe4f069b751458",
+   "fork": false
+  },
+  {
+   "repo": "zainab021/ForensiX-ZR",
+   "path": ".github/workflows/ci.yml",
+   "sha": "eefda2575db1f92be9d0927e1d867ceced911259",
+   "fork": false
+  },
+  {
+   "repo": "RevanthM/pixel-call-notes-root-sync",
+   "path": ".github/workflows/ci.yml",
+   "sha": "dfa7aca3295e8ebf233754801e9cc168eab05c80",
+   "fork": false
+  },
+  {
+   "repo": "AshenDary/PolyMerge",
+   "path": ".github/workflows/ci.yml",
+   "sha": "8f006c2efe7424a716f6c281c41f87864721519a",
+   "fork": false
+  },
+  {
+   "repo": "mot-yelraf/Caelus",
+   "path": ".github/workflows/ci.yml",
+   "sha": "381fb27673d6a9b2048727ceeedac235b199f2dc",
+   "fork": false
+  },
+  {
+   "repo": "Dremaus/Edge-llm",
+   "path": ".github/workflows/ci.yml",
+   "sha": "88d4588c5076ba87c6c75048f4806610101a5fe6",
+   "fork": false
+  },
+  {
+   "repo": "RudreshRajvansh/CrimeAI",
+   "path": ".github/workflows/ci.yml",
+   "sha": "3af892a048c9cb6336b119d8379633cea26c5df4",
+   "fork": false
+  },
+  {
+   "repo": "cgallic/paperboy",
+   "path": ".github/workflows/ci.yml",
+   "sha": "9c5615824ea7022973c2ba0518d609bc47f141e4",
+   "fork": false
+  },
+  {
+   "repo": "ymdarake/agent-zoo",
+   "path": ".github/workflows/ci.yml",
+   "sha": "8fb0f26583510afa2a0f7b4c25d31e317c9465e0",
+   "fork": false
+  },
+  {
+   "repo": "Sigit-AP/know-your-context",
+   "path": ".github/workflows/ci.yml",
+   "sha": "bb9b944e15c33f8c61338cf3047a2c2e40c544ff",
+   "fork": false
+  },
+  {
+   "repo": "iamdongwang/robustrep",
+   "path": ".github/workflows/ci.yml",
+   "sha": "dd2a8f74e7a0d85cbd43faf8c3fd3159ea54986d",
+   "fork": false
+  },
+  {
+   "repo": "xDefox/qa-startup",
+   "path": ".github/workflows/ci.yml",
+   "sha": "14432826d13493ce4056371400114f38048ebe03",
+   "fork": false
+  },
+  {
+   "repo": "scar8969/promptkeep",
+   "path": ".github/workflows/ci.yml",
+   "sha": "cd1aadb998f4b7f9553d57d0640721ad7a693688",
+   "fork": false
+  },
+  {
+   "repo": "gustavovalverde/zentity",
+   "path": ".github/workflows/code-quality.yml",
+   "sha": "e507edf493e9d47c58325a6add2cc73d56f78eb4",
+   "fork": false
+  },
+  {
+   "repo": "Miransas/miransas-id",
+   "path": ".github/workflows/main.yml",
+   "sha": "2b36c26bf10ecebf01321fff00991326983c63fa",
+   "fork": false
+  },
+  {
+   "repo": "psihotest0-dot/Flet",
+   "path": ".github/workflows/audit.yml",
+   "sha": "696e37d9c1bb2204c9ba022abb3dfd69db6375ca",
+   "fork": false
+  },
+  {
+   "repo": "nadegelemperiere-aws/it-orchestrator",
+   "path": ".github/workflows/latest.yml",
+   "sha": "f491aa270fb4313a90560b4b179a9a06b07deaff",
+   "fork": false
+  },
+  {
+   "repo": "AnyStackArchitect/veeam_designer",
+   "path": ".github/workflows/dependency-review.yml",
+   "sha": "4c5026546a68a9e28326939761f0fa40822cd512",
+   "fork": false
+  },
+  {
+   "repo": "marcosfpina/radar",
+   "path": ".github/workflows/nightly.yml",
+   "sha": "2efec1270aa96511ae9d10e07396e87b1e77e8b8",
+   "fork": false
+  },
+  {
+   "repo": "Mikenahh92/Pathlight-mcp",
+   "path": ".github/workflows/release.yml",
+   "sha": "56433c8f898bd5c69d99c631160315b89f7da1ae",
+   "fork": false
+  },
+  {
+   "repo": "inxeoz-org/frappe_wiki",
+   "path": ".github/workflows/linters.yml",
+   "sha": "37ab721a0d78739de9e3c4f3599132ceb7ed3f43",
+   "fork": false
+  },
+  {
+   "repo": "ritiksah141/iotsentinel",
+   "path": ".github/workflows/security.yml",
+   "sha": "b75a74923e144ea2e2645155df41d6514919c201",
+   "fork": false
+  },
+  {
+   "repo": "sundayayandele/fde-03-evaluation-starter",
+   "path": ".github/workflows/security.yml",
+   "sha": "038715e5a7cd472402c5525c5dab75dfcf9c9543",
+   "fork": false
+  },
+  {
+   "repo": "xdanielsb/survey-app",
+   "path": ".github/workflows/security.yml",
+   "sha": "55a009401c247e34ace51ff161bfb378f44660e9",
+   "fork": false
+  },
+  {
+   "repo": "Latent-Lens/PhaseFinder",
+   "path": ".github/workflows/security.yml",
+   "sha": "3559bef5780c54064f449de292a7d99bbd02df2b",
+   "fork": false
+  },
+  {
+   "repo": "stritti/nak-district-planner",
+   "path": ".github/workflows/security.yml",
+   "sha": "7f6ca59c460adb58641f87727f397e89486d296b",
+   "fork": false
+  },
+  {
+   "repo": "adityaagrawall/udhaar-ledger",
+   "path": ".github/workflows/security.yml",
+   "sha": "cf806e689f63b8417e6895548590b3247d2909d1",
+   "fork": false
+  },
+  {
+   "repo": "mkdirer/ai-sre-platform",
+   "path": ".github/workflows/platform.yml",
+   "sha": "5dac509f7210bf718ebacbf5f08fe3c5025d8e64",
+   "fork": false
+  },
+  {
+   "repo": "KUNDURUHIMANEESHREDDY/MECH",
+   "path": ".github/workflows/security.yml",
+   "sha": "4f5163b1057cbd1ba932db087139eb7e430e90cd",
+   "fork": false
+  },
+  {
+   "repo": "AdrienLF/planefuse",
+   "path": ".github/workflows/ci.yml",
+   "sha": "55b7884dc7ae780c485b57f3f014a361f733b2ca",
+   "fork": false
+  },
+  {
+   "repo": "OpenSource-Syndicate/semindex",
+   "path": ".github/workflows/dependency-check.yml",
+   "sha": "f7475140bf3533228389d247bc2829e4fbc50edc",
+   "fork": false
+  },
+  {
+   "repo": "mdxsuhail/luna",
+   "path": ".github/workflows/ci.yml",
+   "sha": "05c8606242340838c36f57e801279e2db2ff2d69",
+   "fork": false
+  },
+  {
+   "repo": "paulkakell/kellmarks",
+   "path": ".github/workflows/docker.yml",
+   "sha": "3909e01ca562d228f33e3bce4a0b9e4243d8f51c",
+   "fork": false
+  },
+  {
+   "repo": "tgrecojr/grecohome-dagster",
+   "path": ".github/workflows/supply-chain.yml",
+   "sha": "b4cfb1b92827163967ba4de4a2e3e2c79ebdcb09",
+   "fork": false
+  },
+  {
+   "repo": "Slimydog21/Antiek",
+   "path": ".github/workflows/dep_audit.yml",
+   "sha": "ec3d49b7f9cefeb1637fdb978bbb0a58cc314c19",
+   "fork": false
+  },
+  {
+   "repo": "0xFl4g/qira-ocr",
+   "path": ".github/workflows/security.yml",
+   "sha": "26bb7531d97feb50e55f6f7d61520d54e4963f48",
+   "fork": false
+  },
+  {
+   "repo": "fmanza/util_bbdd_web",
+   "path": ".github/workflows/ci.yml",
+   "sha": "127a055df5ae62b3080ab38255a9bcaaae4e17bc",
+   "fork": false
+  },
+  {
+   "repo": "potashnikeil/ai-devfactory",
+   "path": ".github/workflows/ci-security.yml",
+   "sha": "5e2c246f76245d95a187db6f1bbc23dcd4383567",
+   "fork": false
+  },
+  {
+   "repo": "mattumali579/cloud-ai-os",
+   "path": ".github/workflows/site-monitor.yml",
+   "sha": "3a2e843a6ae15e7ea4b2994c6ddaec5d7f8fb7c5",
+   "fork": false
+  },
+  {
+   "repo": "tigers2020/AnimeSorter",
+   "path": ".github/workflows/code-quality.yml",
+   "sha": "a375478155726bee66ec9d6ef8a05518cdb7d57d",
+   "fork": false
+  },
+  {
+   "repo": "martingit2/eksamens-agent",
+   "path": ".github/workflows/security-gates.yml",
+   "sha": "06d64401f0997890ec2bd076f3721999eea3ca4b",
+   "fork": false
+  },
+  {
+   "repo": "sulimusa/k8s-runbook-copilot",
+   "path": ".github/workflows/ci.yml",
+   "sha": "cce97b95a5b33f778a6cd9b3f0e1187c4f082fc7",
+   "fork": false
+  },
+  {
+   "repo": "praneethb7/devOps_Assignment",
+   "path": ".github/workflows/yatri-devsecops.yml",
+   "sha": "a05cfc5125702611619ac4397961e61754a146dc",
+   "fork": false
+  },
+  {
+   "repo": "yashaskn8/-FraudLens-AI-Advanced-Job-Fraud-Detection-System",
+   "path": ".github/workflows/dependency-audit.yml",
+   "sha": "72a3b560534bbee21d7dad9d3b452dbaec15a005",
+   "fork": false
+  },
+  {
+   "repo": "penwern/penwern-ci",
+   "path": ".github/workflows/reusable-security.yml",
+   "sha": "2ebc61a13f2ed2bca8a773823941213824f5fb16",
+   "fork": false
+  },
+  {
+   "repo": "JhonnyCCM/U3-A4-Mini-Sprint-DevSecOps",
+   "path": ".github/workflows/devsecops-pipeline.yml",
+   "sha": "5291daf54ccd04fd683190239373cd8cb742bf1b",
+   "fork": false
+  },
+  {
+   "repo": "1981-teck/WaveHelm",
+   "path": ".github/workflows/ci.yml",
+   "sha": "2d461d6630c217bb69a3d3ae142a6981f49f7ebf",
+   "fork": false
+  },
+  {
+   "repo": "RickCiviero/one-man-band",
+   "path": ".github/workflows/security.yml",
+   "sha": "eff5d6db83109ee2891c4e34851b11b2149c0c54",
+   "fork": false
+  },
+  {
+   "repo": "amosgeva/PortfolioDB",
+   "path": ".github/workflows/security-scan.yml",
+   "sha": "f80bdfedd0e634b403ba1e622993c7e235d0794c",
+   "fork": false
+  },
+  {
+   "repo": "kamol-nazarov/myBurnRate",
+   "path": ".github/workflows/ci.yml",
+   "sha": "37bde8947260660dde47a18b5b84417ca0199d5a",
+   "fork": false
+  },
+  {
+   "repo": "alejandrossm/sanramon",
+   "path": ".github/workflows/ci.yml",
+   "sha": "35c58d998bf476e9ef84b4803cbb0a4e31702af8",
+   "fork": false
+  },
+  {
+   "repo": "MaximA21/CHECKstdu-PUBLIC-KIRO",
+   "path": ".github/workflows/code-quality-security.yml",
+   "sha": "05553c008fd79d9d1bc196722c57f536ac4b251e",
+   "fork": false
+  },
+  {
+   "repo": "VaughnDV/sync",
+   "path": ".github/workflows/ci.yml",
+   "sha": "aa5a0939d110ce32f7a52c75859103e229819352",
+   "fork": false
+  },
+  {
+   "repo": "zhenane/ssd-prac",
+   "path": ".github/workflows/ci.yml",
+   "sha": "1b782133697211dd4ea1c0f6a2e23fe656ebd7ed",
+   "fork": false
+  },
+  {
+   "repo": "Jackela/ai_enhanced_pdf_scholar",
+   "path": ".github/workflows/main-ci.yml",
+   "sha": "d49a1a6d7cd52471d7b0c09cdd162dd70e41a322",
+   "fork": false
+  },
+  {
+   "repo": "JavierIsma05/Hadesjsk",
+   "path": ".github/workflows/sca.yml",
+   "sha": "3305786f5274c59745df750d883a293cadd1dcb2",
+   "fork": false
+  },
+  {
+   "repo": "dannoetc/baseliner",
+   "path": ".github/workflows/security.yml",
+   "sha": "6af7feebc2465da6d5d277f496f8f778e0845f9f",
+   "fork": false
+  },
+  {
+   "repo": "d4rk22/hrafnholt",
+   "path": ".github/workflows/ci.yml",
+   "sha": "60e7a124464c877247512ecc479bd6d9b38f9d44",
+   "fork": false
+  },
+  {
+   "repo": "Namita24292176/expense-tracker-devsecops",
+   "path": ".github/workflows/ci-cd.yml",
+   "sha": "fcaa9e4886687cc6d893c3d96d5d3d508daf66a7",
+   "fork": false
+  },
+  {
+   "repo": "ChelseaKR/olive-bark-logger",
+   "path": ".github/workflows/ci.yml",
+   "sha": "fac2b00c335e551f4a801fe52c2e9b0ca7a7713a",
+   "fork": false
+  },
+  {
+   "repo": "eljaplacido/causalagentplatform",
+   "path": ".github/workflows/ci.yml",
+   "sha": "ff5da8f07d279169de2d110c80a29e2d9b5b36a1",
+   "fork": false
+  },
+  {
+   "repo": "kishoreismac/V-AzureApp",
+   "path": ".github/workflows/security.yml",
+   "sha": "9f86ece87887cdd0a5e6e6d8c0f228bd6bee4377",
+   "fork": false
+  },
+  {
+   "repo": "jinwon-int/ccc-node",
+   "path": ".github/workflows/ci.yml",
+   "sha": "3d0decc99087ad6864849f9ffd39d1f2c0883478",
+   "fork": false
+  },
+  {
+   "repo": "lucasluize-tech/canastra",
+   "path": ".github/workflows/ci.yml",
+   "sha": "643ace9dec2a8b0e9d90ecf9b8beb9be9e2b1117",
+   "fork": false
+  },
+  {
+   "repo": "Corrierethan/devsecops-cicd-pipeline",
+   "path": ".github/workflows/devsecops.yml",
+   "sha": "46add7dfbe30a55f9b6e6d8f16e2648b693757cb",
+   "fork": false
+  },
+  {
+   "repo": "rahiming/ml-housting-project",
+   "path": ".github/workflows/ci.yml",
+   "sha": "bf0e0a8674dc5a12909a903f2988217d5f7e90ef",
+   "fork": false
+  },
+  {
+   "repo": "mapup/tollguru-tolltally-country-coverage-api",
+   "path": ".github/workflows/osv-scanner.yml",
+   "sha": "54c32a148a3a232119d7c530963d37a5a20112d5",
+   "fork": false
+  },
+  {
+   "repo": "mapup/tollguru-tolltally-vehicle-coverage-api",
+   "path": ".github/workflows/osv-scanner.yml",
+   "sha": "54c32a148a3a232119d7c530963d37a5a20112d5",
+   "fork": false
+  },
+  {
+   "repo": "mapup/tollguru-tolltally-api-payload-examples",
+   "path": ".github/workflows/osv-scanner.yml",
+   "sha": "54c32a148a3a232119d7c530963d37a5a20112d5",
+   "fork": false
+  },
+  {
+   "repo": "suman-saha789/github-action-first-repo",
+   "path": ".github/workflows/dependency-scan.yml",
+   "sha": "0c1edf9a72c5f7c5cf5f78d5aabbae6161e288b9",
+   "fork": false
+  },
+  {
+   "repo": "shreyashjagtap157/nexus-agent",
+   "path": ".github/workflows/security.yml",
+   "sha": "759cb52708648aea7c268aa45a988f124b9e7437",
+   "fork": false
+  },
+  {
+   "repo": "SnHr1707/campuspass",
+   "path": ".github/workflows/ci-cd.yml",
+   "sha": "d27c6fc36374890b093f7f337ef5e4349ac9166f",
+   "fork": false
+  },
+  {
+   "repo": "asg58/vorta",
+   "path": ".github/workflows/dependency-update.yml",
+   "sha": "9abd629a4715d78eb3f000bf288f04641e538f0c",
+   "fork": false
+  },
+  {
+   "repo": "MaximA21/CHECKstdu-PUBLIC-KIRO",
+   "path": ".github/workflows/streamlined-deployment-testing.yml",
+   "sha": "208a1396bdd0dfc1c03e7b74077d476c2314a84f",
+   "fork": false
+  },
+  {
+   "repo": "murrayheaton/soleil",
+   "path": ".github/workflows/quality-gates.yml",
+   "sha": "115c29c00dcfa4d28124eea89a668bb2c49a0b81",
+   "fork": false
+  },
+  {
+   "repo": "astro-roro/Astro-Coverage-Planner",
+   "path": ".github/workflows/tests.yml",
+   "sha": "c42e329fc6b8797964a084f505fe55e16f9ca314",
+   "fork": false
+  },
+  {
+   "repo": "Willian-Cruz/hub_vagas",
+   "path": ".github/workflows/tests.yml",
+   "sha": "b535108ef3efef4a5518a725e13d81aa29ee1e59",
+   "fork": false
+  },
+  {
+   "repo": "Davon-Rolage/FreeRealEstate",
+   "path": ".github/workflows/test.yml",
+   "sha": "0724ec2f6e101e0b21b74630b28ede98586c7d77",
+   "fork": false
+  },
+  {
+   "repo": "skgchp/cbzify",
+   "path": ".github/workflows/test.yml",
+   "sha": "240e7ae82779885b127245537467650cf7649de1",
+   "fork": false
+  },
+  {
+   "repo": "codethesaurus/codethesaur.us",
+   "path": ".github/workflows/security.yml",
+   "sha": "31387b3adac2314a8cb811758199ccde3d521271",
+   "fork": false
+  },
+  {
+   "repo": "AIOSAI/AIPass",
+   "path": ".github/workflows/security.yml",
+   "sha": "1c8ddd09df59728cb9488b643c7796c48ff0ded7",
+   "fork": false
+  },
+  {
+   "repo": "eneo-ai/eneo",
+   "path": ".github/workflows/security.yml",
+   "sha": "ac8c5d959ccebd88209db5b0d92281d1ec9659dd",
+   "fork": false
+  },
+  {
+   "repo": "Lumen-Labs/brainapi2",
+   "path": ".github/workflows/quality.yaml",
+   "sha": "d5343575f748778b37e793b08a64058c8f5e7d1f",
+   "fork": false
+  },
+  {
+   "repo": "planetmint/planetmint",
+   "path": ".github/workflows/audit.yml",
+   "sha": "eca25be39d7aab48f04bccecdec1088795ef4717",
+   "fork": false
+  },
+  {
+   "repo": "tmatens/compose-lint",
+   "path": ".github/workflows/vuln-report.yml",
+   "sha": "adcdf2775138bd167a95b66a0e2240bad3499302",
+   "fork": false
+  },
+  {
+   "repo": "star-ga/mind-mem",
+   "path": ".github/workflows/security.yml",
+   "sha": "27a8c6eb9d81426bff0b080306c25e257fc53272",
+   "fork": false
+  },
+  {
+   "repo": "muend/geoai-skills",
+   "path": ".github/workflows/validate.yml",
+   "sha": "58ea3c94b9d5eae47021c59e4ba98d778ecb078e",
+   "fork": false
+  },
+  {
+   "repo": "MohammadThabetHassan/trustweave",
+   "path": ".github/workflows/dependency-review.yml",
+   "sha": "7595e27d12f2427ccdb95c6efb8d1874233e6844",
+   "fork": false
+  },
+  {
+   "repo": "MaximilianKhan/openbeast",
+   "path": ".github/workflows/dependency-audit.yml",
+   "sha": "1f4818426b42495ed96c2873cde2afc92eb9af7b",
+   "fork": false
+  },
+  {
+   "repo": "charliebarmore/LedgerTB",
+   "path": ".github/workflows/security.yml",
+   "sha": "2289e5509b629ff518c2ad6b3990c5da6550a315",
+   "fork": false
+  },
+  {
+   "repo": "sreejithraman/isotope",
+   "path": ".github/workflows/ci.yml",
+   "sha": "541d4ffd9afa28f089bd3529d52aeb4f4ac90a19",
+   "fork": false
+  },
+  {
+   "repo": "Ghenghis/AI-Project-Synthesizer",
+   "path": ".github/workflows/security.yml",
+   "sha": "eb44d8c7729a2f43cafc52917f8aaef410d3fab2",
+   "fork": false
+  },
+  {
+   "repo": "calimero-network/mero-tee",
+   "path": ".github/workflows/security-audit.yaml",
+   "sha": "fb1eebd2dbeee15e63d28c3f93c55795e2821641",
+   "fork": false
+  },
+  {
+   "repo": "LetsGetToWorkBro/dreamlayer",
+   "path": ".github/workflows/sbom.yml",
+   "sha": "170d510266670bf55613a88e57ee65465f57f45b",
+   "fork": false
+  },
+  {
+   "repo": "ebrandi/forca-command-grid",
+   "path": ".github/workflows/image-scan.yml",
+   "sha": "0230a18b038eeaeab05587a99ee88b3f540bcac2",
+   "fork": false
+  },
+  {
+   "repo": "voltov-tom/zh-gallery",
+   "path": ".github/workflows/ci.yml",
+   "sha": "109a446606f1183cea16b6f2b5707594c1edfa56",
+   "fork": false
+  },
+  {
+   "repo": "adamtasteslikegood/tasteslikegood.com",
+   "path": ".github/workflows/ci.yml",
+   "sha": "dd121ea91951c125a8259e60953071f95fc550e8",
+   "fork": false
+  },
+  {
+   "repo": "zainab021/ForensiX-ZR",
+   "path": ".github/workflows/ci.yml",
+   "sha": "eefda2575db1f92be9d0927e1d867ceced911259",
+   "fork": false
+  },
+  {
+   "repo": "RevanthM/pixel-call-notes-root-sync",
+   "path": ".github/workflows/ci.yml",
+   "sha": "dfa7aca3295e8ebf233754801e9cc168eab05c80",
+   "fork": false
+  },
+  {
+   "repo": "AshenDary/PolyMerge",
+   "path": ".github/workflows/ci.yml",
+   "sha": "8f006c2efe7424a716f6c281c41f87864721519a",
+   "fork": false
+  },
+  {
+   "repo": "mot-yelraf/Caelus",
+   "path": ".github/workflows/ci.yml",
+   "sha": "381fb27673d6a9b2048727ceeedac235b199f2dc",
+   "fork": false
+  },
+  {
+   "repo": "Dremaus/Edge-llm",
+   "path": ".github/workflows/ci.yml",
+   "sha": "88d4588c5076ba87c6c75048f4806610101a5fe6",
+   "fork": false
+  },
+  {
+   "repo": "RudreshRajvansh/CrimeAI",
+   "path": ".github/workflows/ci.yml",
+   "sha": "3af892a048c9cb6336b119d8379633cea26c5df4",
+   "fork": false
+  },
+  {
+   "repo": "cgallic/paperboy",
+   "path": ".github/workflows/ci.yml",
+   "sha": "9c5615824ea7022973c2ba0518d609bc47f141e4",
+   "fork": false
+  },
+  {
+   "repo": "ymdarake/agent-zoo",
+   "path": ".github/workflows/ci.yml",
+   "sha": "8fb0f26583510afa2a0f7b4c25d31e317c9465e0",
+   "fork": false
+  },
+  {
+   "repo": "Sigit-AP/know-your-context",
+   "path": ".github/workflows/ci.yml",
+   "sha": "bb9b944e15c33f8c61338cf3047a2c2e40c544ff",
+   "fork": false
+  },
+  {
+   "repo": "iamdongwang/robustrep",
+   "path": ".github/workflows/ci.yml",
+   "sha": "dd2a8f74e7a0d85cbd43faf8c3fd3159ea54986d",
+   "fork": false
+  },
+  {
+   "repo": "xDefox/qa-startup",
+   "path": ".github/workflows/ci.yml",
+   "sha": "14432826d13493ce4056371400114f38048ebe03",
+   "fork": false
+  },
+  {
+   "repo": "scar8969/promptkeep",
+   "path": ".github/workflows/ci.yml",
+   "sha": "cd1aadb998f4b7f9553d57d0640721ad7a693688",
+   "fork": false
+  },
+  {
+   "repo": "inxeoz-org/wiki_no_guest",
+   "path": ".github/workflows/linters.yml",
+   "sha": "37ab721a0d78739de9e3c4f3599132ceb7ed3f43",
+   "fork": false
+  },
+  {
+   "repo": "adhitiad/clip-ai",
+   "path": ".github/workflows/security-zap.yml",
+   "sha": "26dbde73c71c2ee5483e19f776065c2b5c781ea2",
+   "fork": false
+  },
+  {
+   "repo": "UttamSingh809/musical-road",
+   "path": ".github/workflows/ci.yml",
+   "sha": "fe33885262e06be3b96fc3118f999fe06e031bb5",
+   "fork": false
+  },
+  {
+   "repo": "akilanpl/enterprise-rag-platform",
+   "path": ".github/workflows/ci.yml",
+   "sha": "fd57f76d7dad664e9a06ac8dda88678980d5151b",
+   "fork": false
+  },
+  {
+   "repo": "Jungoari/SCHIoT-AI_Evaluation_Platform",
+   "path": ".github/workflows/ci.yml",
+   "sha": "a35c2b028969b6399be253890cf1dc627285ae19",
+   "fork": false
+  },
+  {
+   "repo": "gabrielluizs1996/a11y-pulse",
+   "path": ".github/workflows/ci.yml",
+   "sha": "ff0ea13410d92d95c13d38dc34ddc199813bf857",
+   "fork": false
+  },
+  {
+   "repo": "weeband/python-boilerplate",
+   "path": ".github/workflows/ci.yml",
+   "sha": "e6beca623b80e2b05f17655d1b0f48780b853f30",
+   "fork": false
+  },
+  {
+   "repo": "joshmaerk/BoardOfDirectors",
+   "path": ".github/workflows/ci.yml",
+   "sha": "a248e776d82b2b6165d32525b98d3933e6831ed2",
+   "fork": false
+  },
+  {
+   "repo": "Saad-Driouech/ApplAI",
+   "path": ".github/workflows/ci.yml",
+   "sha": "19e0b613db0880d96e80f73fb93484e6c929e1f5",
+   "fork": false
+  },
+  {
+   "repo": "aurelius-in/OPERAIN",
+   "path": ".github/workflows/ci.yml",
+   "sha": "667dd05285dd5cb1724ec1ce9382589683137421",
+   "fork": false
+  },
+  {
+   "repo": "AnonimniyGeniy/infosec-lab1-secure-api",
+   "path": ".github/workflows/ci.yml",
+   "sha": "8429a31a484daee54e01b46d090b593e8dae31e5",
+   "fork": false
+  },
+  {
+   "repo": "firstnattapon/lego",
+   "path": ".github/workflows/ci.yml",
+   "sha": "4c5fa4df053d45fab518c32aa6da96fc21af6642",
+   "fork": false
+  },
+  {
+   "repo": "firstnattapon/lego-firebase",
+   "path": ".github/workflows/ci.yml",
+   "sha": "4c5fa4df053d45fab518c32aa6da96fc21af6642",
+   "fork": false
+  },
+  {
+   "repo": "liteshperumalla/Powering-AI-Infrastructure-at-Scale",
+   "path": ".github/workflows/security-scan.yml",
+   "sha": "e2dfff446f98f450dc2974c60d9d0ce934e8f0b0",
+   "fork": false
+  },
+  {
+   "repo": "ditar94/LabAid",
+   "path": ".github/workflows/ci.yml",
+   "sha": "8470847de6783185c411218b3360fab9bedc527b",
+   "fork": false
+  },
+  {
+   "repo": "shiva-69/insightlm",
+   "path": ".github/workflows/ci.yml",
+   "sha": "a6e810faee3f22067ba4a287d36313e91cf09310",
+   "fork": false
+  },
+  {
+   "repo": "dev25bansal-ops/distributed-llm",
+   "path": ".github/workflows/dependency-scan.yml",
+   "sha": "d362bb481269e6bb686d3a9a5042b5f826cb8b14",
+   "fork": false
+  },
+  {
+   "repo": "GuardiNet/GuardiNet",
+   "path": ".github/workflows/ci-cd.yml",
+   "sha": "4af36144e542f1fe1028c58638818af1c57f20d2",
+   "fork": false
+  },
+  {
+   "repo": "ktreharrison/pyclichecker",
+   "path": ".github/workflows/ci.yml",
+   "sha": "5dfa3f09a099c36cd95e476640448feb286474ea",
+   "fork": false
+  },
+  {
+   "repo": "bencan1a/calendarBot",
+   "path": ".github/workflows/dependency-review.yml",
+   "sha": "14c289eac8198d1731cb4218d231e4d54765ae78",
+   "fork": false
+  },
+  {
+   "repo": "omaralraas/exact-mutation-adequacy-replication",
+   "path": ".github/workflows/dependency-review.yml",
+   "sha": "7595e27d12f2427ccdb95c6efb8d1874233e6844",
+   "fork": false
+  },
+  {
+   "repo": "Fukuchan77/pydantic-ai-sandbox",
+   "path": ".github/workflows/dependency-review.yml",
+   "sha": "cbec1877040eb75d93bb1f757eb78c71b7e0b535",
+   "fork": false
+  },
+  {
+   "repo": "iTxAspect/Expense-Tracker-Project",
+   "path": ".github/workflows/nightly.yml",
+   "sha": "595bb2aa9067fdb51fe745f702dc081a090555ae",
+   "fork": false
+  },
+  {
+   "repo": "devrafaelbrauner/fincontrol",
+   "path": ".github/workflows/security.yml",
+   "sha": "dc14a3d44d9520f19daee8ee4fa9a9f37ef9aeb3",
+   "fork": false
+  },
+  {
+   "repo": "wilky00/templehe-consign",
+   "path": ".github/workflows/security.yml",
+   "sha": "44a05eb448a0fac971f2cff16597ad5d5aeba6c0",
+   "fork": false
+  },
+  {
+   "repo": "23Karan/agent-intent-firewall",
+   "path": ".github/workflows/security.yml",
+   "sha": "3224cda4e66aec9cd7b2d4742bbfd169b4cbcfab",
+   "fork": false
+  },
+  {
+   "repo": "Enterprise-Business-Unext/Operations-Hub",
+   "path": ".github/workflows/security.yml",
+   "sha": "1ca73271cdf5a077f956003a816456cc46d8bd9a",
+   "fork": false
+  },
+  {
+   "repo": "iago-aragao/property-value-insights",
+   "path": ".github/workflows/ci.yml",
+   "sha": "4095478bd77874432dd5bf664d16a430cdb9bec7",
+   "fork": false
+  },
+  {
+   "repo": "arunb-lab/django-task-manager",
+   "path": ".github/workflows/ci.yml",
+   "sha": "696bac7bd827927d7c24368d3b3c48b24973dac3",
+   "fork": false
+  },
+  {
+   "repo": "AndUm423/vias-escolares-bogota",
+   "path": ".github/workflows/ci.yml",
+   "sha": "20b7a504339a3448328b3105473666eba89277c0",
+   "fork": false
+  },
+  {
+   "repo": "ericson-j-santos/reqsys-v2-enterprise-real",
+   "path": ".github/workflows/ci.yml",
+   "sha": "875464779dc2492798e526dacf528c8d8441aae4",
+   "fork": false
+  },
+  {
+   "repo": "Lennox9898/SithAssembly-SithInsta",
+   "path": ".github/workflows/weekly-security-audit.yml",
+   "sha": "f226f5ecbd8f4a60f9bf326e135f574ee57890b5",
+   "fork": false
+  },
+  {
+   "repo": "potashnikeil/ai-devfactory",
+   "path": ".github/workflows/ci-security.yml",
+   "sha": "5e2c246f76245d95a187db6f1bbc23dcd4383567",
+   "fork": false
+  },
+  {
+   "repo": "XplorodoX/CampusNow",
+   "path": ".github/workflows/dependencies.yml",
+   "sha": "184c5a0f759f7b95de2ae631f96921541f4884b8",
+   "fork": false
+  },
+  {
+   "repo": "united-nations/mandates",
+   "path": ".github/workflows/security-checks.yml",
+   "sha": "1b75f2a4c9e0cc646b76da6813a50696805b01cf",
+   "fork": false
+  },
+  {
+   "repo": "blakegallagher1/magnolia-communities",
+   "path": ".github/workflows/security-audit.yml",
+   "sha": "6db01d6b6fe5a323a03c2fdb01c948b2fba26367",
+   "fork": false
+  },
+  {
+   "repo": "LethaboMH14/V.U.KA--Geekulcha",
+   "path": ".github/workflows/checks.yml",
+   "sha": "5895bf8314f6b97772187cd91cbd0ac1cebc3bc4",
+   "fork": false
+  },
+  {
+   "repo": "slfields/TkCurses",
+   "path": ".github/workflows/ci.yml",
+   "sha": "195a55dc8c77442b020803b490aa4c306d83383a",
+   "fork": false
+  },
+  {
+   "repo": "Gyliardson/FinanceFlow",
+   "path": ".github/workflows/ci.yml",
+   "sha": "f2288bd62e4dba7917c12959b28108e838fd0142",
+   "fork": false
+  },
+  {
+   "repo": "sripadma-git/GitHub-Actions-Practice",
+   "path": ".github/workflows/dependency-scan.yml",
+   "sha": "8cc0d46e4317d8b385cc3e6fd219992eb8e8723d",
+   "fork": false
+  },
+  {
+   "repo": "Roderick47/wikonomi-v2",
+   "path": ".github/workflows/security-checks.yml",
+   "sha": "8ceb9baaae30b647a1f20d9e9e9c29e5a60da7a7",
+   "fork": false
+  },
+  {
+   "repo": "mcp-tool-shop-org/escape-the-valley",
+   "path": ".github/workflows/ci.yml",
+   "sha": "d653399ca646c4d30c265a5704835af12ec4e438",
+   "fork": false
+  },
+  {
+   "repo": "yashaskn8/-FraudLens-AI-Advanced-Job-Fraud-Detection-System",
+   "path": ".github/workflows/dependency-audit.yml",
+   "sha": "72a3b560534bbee21d7dad9d3b452dbaec15a005",
+   "fork": false
+  },
+  {
+   "repo": "luprinli/orcaalgo",
+   "path": ".github/workflows/dependency-audit.yml",
+   "sha": "7bcbbfa4c9ac7365b59a50a1d09b00df9564f34b",
+   "fork": false
+  },
+  {
+   "repo": "Zrokyprod/Layers",
+   "path": ".github/workflows/zroky-backend-ci.yml",
+   "sha": "3b68a9dc3b794be632556cbe0109dbd8ea5185e2",
+   "fork": false
+  },
+  {
+   "repo": "JhonnyCCM/U3-A4-Mini-Sprint-DevSecOps",
+   "path": ".github/workflows/devsecops-pipeline.yml",
+   "sha": "5291daf54ccd04fd683190239373cd8cb742bf1b",
+   "fork": false
+  },
+  {
+   "repo": "Cmerrill1713/neuroforge-ai-platform",
+   "path": ".github/workflows/security-scan.yml",
+   "sha": "be0e205d72d134dd01063be40317c48c086943a1",
+   "fork": false
+  },
+  {
+   "repo": "amosgeva/PortfolioDB",
+   "path": ".github/workflows/security-scan.yml",
+   "sha": "f80bdfedd0e634b403ba1e622993c7e235d0794c",
+   "fork": false
+  },
+  {
+   "repo": "letoan9319/ChatBot",
+   "path": ".github/workflows/security.yml",
+   "sha": "875963657ac490d0078429366768d8b55b71231d",
+   "fork": false
+  },
+  {
+   "repo": "d4rk22/hrafnholt",
+   "path": ".github/workflows/ci.yml",
+   "sha": "60e7a124464c877247512ecc479bd6d9b38f9d44",
+   "fork": false
+  },
+  {
+   "repo": "shambelmebratu/system-status",
+   "path": ".github/workflows/docker-publish.yml",
+   "sha": "8f5eed7b65c13766ea766d22dddc364849aeaa3f",
+   "fork": false
+  },
+  {
+   "repo": "BeeGrech/stellarPdf",
+   "path": ".github/workflows/ci.yml",
+   "sha": "40b131110c438a0960dc763745230e8fbc48a244",
+   "fork": false
+  },
+  {
+   "repo": "ChelseaKR/olive-bark-logger",
+   "path": ".github/workflows/ci.yml",
+   "sha": "fac2b00c335e551f4a801fe52c2e9b0ca7a7713a",
+   "fork": false
+  },
+  {
+   "repo": "SabineLaurent/K-B",
+   "path": ".github/workflows/ci.yml",
+   "sha": "f8a7c36891ede4f0418350ed8894ce38d84ac64e",
+   "fork": false
+  },
+  {
+   "repo": "sohailataiml/AIPrivacyGateway",
+   "path": ".github/workflows/ci.yml",
+   "sha": "41431d2a3f19ed26ba87966a6f11f47f4cdcd922",
+   "fork": false
+  },
+  {
+   "repo": "mickey-kras/hindsight-memory-router",
+   "path": ".github/workflows/ci.yml",
+   "sha": "edc7ca8e1d4f4769f9ff97471ae08141f154a92a",
+   "fork": false
+  },
+  {
+   "repo": "66nodes/prds",
+   "path": ".github/workflows/dependency-updates.yml",
+   "sha": "87b09e32080921768ac8f57bba6919bd5d496984",
+   "fork": false
+  },
+  {
+   "repo": "marshallguillory86/maintainability-agent",
+   "path": ".github/workflows/quality-gates.yml",
+   "sha": "cac5aedea5f7923ad40aced78931440780d65fe4",
+   "fork": false
+  },
+  {
+   "repo": "EnriqueMartinez26/shifty",
+   "path": ".github/workflows/security-scan.yml",
+   "sha": "a87e2c02c21e83d84b74a163cf3331f1e49e152d",
+   "fork": false
+  },
+  {
+   "repo": "wghami/python-project-standards",
+   "path": ".github/workflows/ci.yml",
+   "sha": "3571706f8e7b26fff334839137f51c810c113e1d",
+   "fork": false
+  },
+  {
+   "repo": "pablo-health/pablo",
+   "path": ".github/workflows/ci.yml",
+   "sha": "7503a16457dc0c1b06ce7c58058223ebd56b4fbe",
+   "fork": false
+  },
+  {
+   "repo": "rahiming/ml-housting-project",
+   "path": ".github/workflows/ci.yml",
+   "sha": "bf0e0a8674dc5a12909a903f2988217d5f7e90ef",
+   "fork": false
+  },
+  {
+   "repo": "AES256Afro/FinancialAuthority",
+   "path": ".github/workflows/image.yml",
+   "sha": "731e85eca8f079edc967507afeb46f3cfaa74c15",
+   "fork": false
+  },
+  {
+   "repo": "asg58/vorta",
+   "path": ".github/workflows/dependency-update.yml",
+   "sha": "9abd629a4715d78eb3f000bf288f04641e538f0c",
+   "fork": false
+  },
+  {
+   "repo": "KiloAlpha021/security-policy",
+   "path": ".github/workflows/security-workflows-policy.yml",
+   "sha": "e121d7a34eeed5737ca102259e987a153bb8e69f",
+   "fork": false
+  },
+  {
+   "repo": "jasona7/ChatCVE",
+   "path": ".github/workflows/test.yml",
+   "sha": "b25c44774321bfc35afc3d78c2ce78bbfc9a6597",
+   "fork": false
+  },
+  {
+   "repo": "tzi4/itu-mcp-paperbridge",
+   "path": ".github/workflows/tests.yml",
+   "sha": "dc7fc9849c9233e0533dc84d2c36b692c72e573b",
+   "fork": false
+  },
+  {
+   "repo": "astro-roro/Astro-Coverage-Planner",
+   "path": ".github/workflows/tests.yml",
+   "sha": "c42e329fc6b8797964a084f505fe55e16f9ca314",
+   "fork": false
+  },
+  {
+   "repo": "navnoorthapar/vol-system-dashboard",
+   "path": ".github/workflows/tests.yml",
+   "sha": "9072badce9e3403d92b229c67d4fe8b415448c17",
+   "fork": false
+  },
+  {
+   "repo": "blue-slate/churn-inference-service",
+   "path": ".github/workflows/tests.yml",
+   "sha": "e5e8eb1ff7a2cb0ae939f9a78a986e9cf167fd0d",
+   "fork": false
+  },
+  {
+   "repo": "strands-agents/harness-sdk",
+   "path": ".github/workflows/harness-py-security-audit.yml",
+   "sha": "71ccc38201ed9cbf9333692130c4e4ce57c7a3bb",
+   "fork": false
+  },
+  {
+   "repo": "josedab/genesis",
+   "path": ".github/workflows/ci.yml",
+   "sha": "7fca48d82d1a148cc63d1312e3cc15a1fa59a81d",
+   "fork": false
+  },
+  {
+   "repo": "aiwithpranav/securesearch-ai",
+   "path": ".github/workflows/ci.yml",
+   "sha": "ee4b9772c7ad19a12af8af4275433e2f7a2f918b",
+   "fork": false
+  },
+  {
+   "repo": "Fatemehmohammadganji/agahyar-project",
+   "path": ".github/workflows/ci.yml",
+   "sha": "c16ae517c387ed3d72f3957596e9e71f07dea96d",
+   "fork": false
+  },
+  {
+   "repo": "DesignForFailure/Tax_Co-Pilot",
+   "path": ".github/workflows/ci.yml",
+   "sha": "10d2e105b8cf5dd0f2ee99a2ce5e8b962b32397d",
+   "fork": false
+  },
+  {
+   "repo": "AaronZhou-THU/OpenAgent",
+   "path": ".github/workflows/ci.yml",
+   "sha": "e46f9f19be937324f1bf39df6b00c15d799c3a0f",
+   "fork": false
+  },
+  {
+   "repo": "psihotest0-dot/Flet",
+   "path": ".github/workflows/audit.yml",
+   "sha": "696e37d9c1bb2204c9ba022abb3dfd69db6375ca",
+   "fork": false
+  },
+  {
+   "repo": "nadegelemperiere-aws/it-orchestrator",
+   "path": ".github/workflows/latest.yml",
+   "sha": "f491aa270fb4313a90560b4b179a9a06b07deaff",
+   "fork": false
+  },
+  {
+   "repo": "Mikenahh92/Pathlight-mcp",
+   "path": ".github/workflows/release.yml",
+   "sha": "56433c8f898bd5c69d99c631160315b89f7da1ae",
+   "fork": false
+  },
+  {
+   "repo": "inxeoz-org/frappe_wiki",
+   "path": ".github/workflows/linters.yml",
+   "sha": "37ab721a0d78739de9e3c4f3599132ceb7ed3f43",
+   "fork": false
+  },
+  {
+   "repo": "inxeoz-org/wiki_no_guest",
+   "path": ".github/workflows/linters.yml",
+   "sha": "37ab721a0d78739de9e3c4f3599132ceb7ed3f43",
+   "fork": false
+  },
+  {
+   "repo": "veillette/hands-on",
+   "path": ".github/workflows/security.yml",
+   "sha": "a5a87720ffd62adb025d89b370a0ec27edd66d09",
+   "fork": false
+  },
+  {
+   "repo": "ritiksah141/iotsentinel",
+   "path": ".github/workflows/security.yml",
+   "sha": "b75a74923e144ea2e2645155df41d6514919c201",
+   "fork": false
+  },
+  {
+   "repo": "sundayayandele/fde-03-evaluation-starter",
+   "path": ".github/workflows/security.yml",
+   "sha": "038715e5a7cd472402c5525c5dab75dfcf9c9543",
+   "fork": false
+  },
+  {
+   "repo": "xdanielsb/survey-app",
+   "path": ".github/workflows/security.yml",
+   "sha": "55a009401c247e34ace51ff161bfb378f44660e9",
+   "fork": false
+  },
+  {
+   "repo": "Latent-Lens/PhaseFinder",
+   "path": ".github/workflows/security.yml",
+   "sha": "3559bef5780c54064f449de292a7d99bbd02df2b",
+   "fork": false
+  },
+  {
+   "repo": "stritti/nak-district-planner",
+   "path": ".github/workflows/security.yml",
+   "sha": "7f6ca59c460adb58641f87727f397e89486d296b",
+   "fork": false
+  },
+  {
+   "repo": "adityaagrawall/udhaar-ledger",
+   "path": ".github/workflows/security.yml",
+   "sha": "cf806e689f63b8417e6895548590b3247d2909d1",
+   "fork": false
+  },
+  {
+   "repo": "mkdirer/ai-sre-platform",
+   "path": ".github/workflows/platform.yml",
+   "sha": "5dac509f7210bf718ebacbf5f08fe3c5025d8e64",
+   "fork": false
+  },
+  {
+   "repo": "KUNDURUHIMANEESHREDDY/MECH",
+   "path": ".github/workflows/security.yml",
+   "sha": "4f5163b1057cbd1ba932db087139eb7e430e90cd",
+   "fork": false
+  },
+  {
+   "repo": "BytesAndCoffee/Tailpaste",
+   "path": ".github/workflows/security.yml",
+   "sha": "37c09dc46d437914ffe27e09d5ef90c68dda6b39",
+   "fork": false
+  },
+  {
+   "repo": "AdrienLF/planefuse",
+   "path": ".github/workflows/ci.yml",
+   "sha": "55b7884dc7ae780c485b57f3f014a361f733b2ca",
+   "fork": false
+  },
+  {
+   "repo": "ayushsingh257/SentraDesk",
+   "path": ".github/workflows/ci.yml",
+   "sha": "35f56d55230e6cc46d79a53b45352f61370f3405",
+   "fork": false
+  },
+  {
+   "repo": "markurtz/template-apache2.0",
+   "path": ".github/workflows/_security.yml",
+   "sha": "2d2210c94deb00cedf9029eada432205956e53d0",
+   "fork": false
+  },
+  {
+   "repo": "markurtz/markurtz",
+   "path": ".github/workflows/_security.yml",
+   "sha": "2d2210c94deb00cedf9029eada432205956e53d0",
+   "fork": false
+  },
+  {
+   "repo": "luisfermezaramrez-stack/code-m2-asistente-cad",
+   "path": ".github/workflows/seguridad.yml",
+   "sha": "d7f5720d2cf7b93828007e473ddd30287a1c14ec",
+   "fork": false
+  },
+  {
+   "repo": "mdxsuhail/luna",
+   "path": ".github/workflows/ci.yml",
+   "sha": "05c8606242340838c36f57e801279e2db2ff2d69",
+   "fork": false
+  },
+  {
+   "repo": "joshmaerk/BoardOfDirectors",
+   "path": ".github/workflows/ci.yml",
+   "sha": "a248e776d82b2b6165d32525b98d3933e6831ed2",
+   "fork": false
+  },
+  {
+   "repo": "Saad-Driouech/ApplAI",
+   "path": ".github/workflows/ci.yml",
+   "sha": "19e0b613db0880d96e80f73fb93484e6c929e1f5",
+   "fork": false
+  },
+  {
+   "repo": "aurelius-in/OPERAIN",
+   "path": ".github/workflows/ci.yml",
+   "sha": "667dd05285dd5cb1724ec1ce9382589683137421",
+   "fork": false
+  },
+  {
+   "repo": "AnonimniyGeniy/infosec-lab1-secure-api",
+   "path": ".github/workflows/ci.yml",
+   "sha": "8429a31a484daee54e01b46d090b593e8dae31e5",
+   "fork": false
+  },
+  {
+   "repo": "firstnattapon/lego",
+   "path": ".github/workflows/ci.yml",
+   "sha": "4c5fa4df053d45fab518c32aa6da96fc21af6642",
+   "fork": false
+  },
+  {
+   "repo": "firstnattapon/lego-firebase",
+   "path": ".github/workflows/ci.yml",
+   "sha": "4c5fa4df053d45fab518c32aa6da96fc21af6642",
+   "fork": false
+  },
+  {
+   "repo": "antonchou/agent-security-lab",
+   "path": ".github/workflows/ci.yml",
+   "sha": "f63611ec7861b335ad68730d5ab39edd67f0e2e5",
+   "fork": false
+  },
+  {
+   "repo": "LynxPardelle/zoolanding-combo-catalog",
+   "path": ".github/workflows/ci.yml",
+   "sha": "a6e56dd0619830be0eedf5effb6337b28736bc5c",
+   "fork": false
+  },
+  {
+   "repo": "ftuchsch/DailyViral",
+   "path": ".github/workflows/ci.yml",
+   "sha": "b89dd636640d550a670e9b6f826621d60f7cd386",
+   "fork": false
+  },
+  {
+   "repo": "aparaxsarkar/TortoiseAndHire",
+   "path": ".github/workflows/ci.yml",
+   "sha": "41e1d3b2174e6dc1cc1928c164b244071a3d46ef",
+   "fork": false
+  },
+  {
+   "repo": "kirilurbonas/RAG-DocQA",
+   "path": ".github/workflows/ci.yml",
+   "sha": "9aea04cda2025df6e60c7c82a85f03b4ccc10347",
+   "fork": false
+  },
+  {
+   "repo": "Hexmagistus/sospana-sonke",
+   "path": ".github/workflows/ci.yml",
+   "sha": "77e3530c91bc1e0ef66bbde80e76e5283cd43963",
+   "fork": false
+  },
+  {
+   "repo": "Alihaiderk689/Smart-Task-Productivity-Manager",
+   "path": ".github/workflows/ci.yml",
+   "sha": "6f84b2e99d7e8279e0dd60a2282af9f384a7b937",
+   "fork": false
+  },
+  {
+   "repo": "lokomotifai/hushmark-open-core",
+   "path": ".github/workflows/supply-chain.yml",
+   "sha": "ae35d0da0fc8dca0e3dc26678da1e0f4c83185b7",
+   "fork": false
+  },
+  {
+   "repo": "ditar94/LabAid",
+   "path": ".github/workflows/ci.yml",
+   "sha": "8470847de6783185c411218b3360fab9bedc527b",
+   "fork": false
+  },
+  {
+   "repo": "weynne/taskflow-devsecops",
+   "path": ".github/workflows/sca.yml",
+   "sha": "f7151dd6743cd71544e3f583211aea3bff2bc30f",
+   "fork": false
+  },
+  {
+   "repo": "ericfitz/tmi-clients",
+   "path": ".github/workflows/security-audit.yml",
+   "sha": "9f4a9470ea03f451ea41fb332ded72b5980f6e79",
+   "fork": false
+  },
+  {
+   "repo": "shiva-69/insightlm",
+   "path": ".github/workflows/ci.yml",
+   "sha": "a6e810faee3f22067ba4a287d36313e91cf09310",
+   "fork": false
+  },
+  {
+   "repo": "GuardiNet/GuardiNet",
+   "path": ".github/workflows/ci-cd.yml",
+   "sha": "4af36144e542f1fe1028c58638818af1c57f20d2",
+   "fork": false
+  },
+  {
+   "repo": "hongyime/musicstream",
+   "path": ".github/workflows/dependency-audit.yml",
+   "sha": "e7a1cb622c7741a7f6ecbc9c4a28101ea5c21ca2",
+   "fork": false
+  },
+  {
+   "repo": "ayush-jsrt/code-analyzer",
+   "path": ".github/workflows/ci-cd.yaml",
+   "sha": "3dd8d675512522525f284780a0991f2234ff9cd5",
+   "fork": false
+  },
+  {
+   "repo": "Nivin-Sithija/Swift",
+   "path": ".github/workflows/ci.yml",
+   "sha": "2efad2784d68fed1961129e7e9ecd5d775e95b84",
+   "fork": false
+  },
+  {
+   "repo": "bencan1a/calendarBot",
+   "path": ".github/workflows/dependency-review.yml",
+   "sha": "14c289eac8198d1731cb4218d231e4d54765ae78",
+   "fork": false
+  },
+  {
+   "repo": "omaralraas/exact-mutation-adequacy-replication",
+   "path": ".github/workflows/dependency-review.yml",
+   "sha": "7595e27d12f2427ccdb95c6efb8d1874233e6844",
+   "fork": false
+  },
+  {
+   "repo": "Fukuchan77/pydantic-ai-sandbox",
+   "path": ".github/workflows/dependency-review.yml",
+   "sha": "cbec1877040eb75d93bb1f757eb78c71b7e0b535",
+   "fork": false
+  },
+  {
+   "repo": "iTxAspect/Expense-Tracker-Project",
+   "path": ".github/workflows/nightly.yml",
+   "sha": "595bb2aa9067fdb51fe745f702dc081a090555ae",
+   "fork": false
+  },
+  {
+   "repo": "albarami/QNWIS",
+   "path": ".github/workflows/security.yml",
+   "sha": "e48927857ac98176a398ab98de3606d138fa71db",
+   "fork": false
+  },
+  {
+   "repo": "wilky00/templehe-consign",
+   "path": ".github/workflows/security.yml",
+   "sha": "44a05eb448a0fac971f2cff16597ad5d5aeba6c0",
+   "fork": false
+  },
+  {
+   "repo": "23Karan/agent-intent-firewall",
+   "path": ".github/workflows/security.yml",
+   "sha": "3224cda4e66aec9cd7b2d4742bbfd169b4cbcfab",
+   "fork": false
+  },
+  {
+   "repo": "Enterprise-Business-Unext/Operations-Hub",
+   "path": ".github/workflows/security.yml",
+   "sha": "1ca73271cdf5a077f956003a816456cc46d8bd9a",
+   "fork": false
+  },
+  {
+   "repo": "nk-droid/AutoPR",
+   "path": ".github/workflows/security.yml",
+   "sha": "75f9687cfd341a3a64cd393ffca2e919f8301356",
+   "fork": false
+  },
+  {
+   "repo": "peterkahumu/alx-project-nexus",
+   "path": ".github/workflows/security.yml",
+   "sha": "2a8021358c879006650fa4f0524d7fc155b580d8",
+   "fork": false
+  },
+  {
+   "repo": "iago-aragao/property-value-insights",
+   "path": ".github/workflows/ci.yml",
+   "sha": "4095478bd77874432dd5bf664d16a430cdb9bec7",
+   "fork": false
+  },
+  {
+   "repo": "arunb-lab/django-task-manager",
+   "path": ".github/workflows/ci.yml",
+   "sha": "696bac7bd827927d7c24368d3b3c48b24973dac3",
+   "fork": false
+  },
+  {
+   "repo": "steamEngineer/pybravia-connect",
+   "path": ".github/workflows/dependency-security.yml",
+   "sha": "7132583a12a9fe0af121fb477c6388c985376aeb",
+   "fork": false
+  },
+  {
+   "repo": "AndUm423/vias-escolares-bogota",
+   "path": ".github/workflows/ci.yml",
+   "sha": "20b7a504339a3448328b3105473666eba89277c0",
+   "fork": false
+  },
+  {
+   "repo": "Carter-75/Topcoder",
+   "path": ".github/workflows/guardrails.yml",
+   "sha": "4e4b63e4e0e81211916e87e1e6713c4a0308279e",
+   "fork": false
+  },
+  {
+   "repo": "ericson-j-santos/reqsys-v2-enterprise-real",
+   "path": ".github/workflows/ci.yml",
+   "sha": "875464779dc2492798e526dacf528c8d8441aae4",
+   "fork": false
+  },
+  {
+   "repo": "Lennox9898/SithAssembly-SithInsta",
+   "path": ".github/workflows/weekly-security-audit.yml",
+   "sha": "f226f5ecbd8f4a60f9bf326e135f574ee57890b5",
+   "fork": false
+  },
+  {
+   "repo": "bio-aeon/wps_blog",
+   "path": ".github/workflows/blog-admin-ci.yml",
+   "sha": "27fd18fe0a0b05cb40a168ea173cb155c1adf770",
+   "fork": false
+  },
+  {
+   "repo": "XplorodoX/CampusNow",
+   "path": ".github/workflows/dependencies.yml",
+   "sha": "184c5a0f759f7b95de2ae631f96921541f4884b8",
+   "fork": false
+  },
+  {
+   "repo": "farazkabbo/mew",
+   "path": ".github/workflows/ci.yml",
+   "sha": "139ebf7592edec7606c5fa41c782366268ac7a4a",
+   "fork": false
+  },
+  {
+   "repo": "blakegallagher1/magnolia-communities",
+   "path": ".github/workflows/security-audit.yml",
+   "sha": "6db01d6b6fe5a323a03c2fdb01c948b2fba26367",
+   "fork": false
+  },
+  {
+   "repo": "slfields/TkCurses",
+   "path": ".github/workflows/ci.yml",
+   "sha": "195a55dc8c77442b020803b490aa4c306d83383a",
+   "fork": false
+  },
+  {
+   "repo": "Roderick47/wikonomi-v2",
+   "path": ".github/workflows/security-checks.yml",
+   "sha": "8ceb9baaae30b647a1f20d9e9e9c29e5a60da7a7",
+   "fork": false
+  },
+  {
+   "repo": "windowsrefundday/warranty-label-printer",
+   "path": ".github/workflows/cross-platform.yml",
+   "sha": "0e94dbb8e3d3d9ef089b6978a0e5adbdd978f56a",
+   "fork": false
+  },
+  {
+   "repo": "windowsrefundday/working-warranty-print",
+   "path": ".github/workflows/cross-platform.yml",
+   "sha": "0e94dbb8e3d3d9ef089b6978a0e5adbdd978f56a",
+   "fork": false
+  },
+  {
+   "repo": "Zrokyprod/Layers",
+   "path": ".github/workflows/zroky-backend-ci.yml",
+   "sha": "3b68a9dc3b794be632556cbe0109dbd8ea5185e2",
+   "fork": false
+  },
+  {
+   "repo": "Cmerrill1713/neuroforge-ai-platform",
+   "path": ".github/workflows/security-scan.yml",
+   "sha": "be0e205d72d134dd01063be40317c48c086943a1",
+   "fork": false
+  },
+  {
+   "repo": "letoan9319/ChatBot",
+   "path": ".github/workflows/security.yml",
+   "sha": "875963657ac490d0078429366768d8b55b71231d",
+   "fork": false
+  },
+  {
+   "repo": "Aliipou/ride-startup",
+   "path": ".github/workflows/ci.yml",
+   "sha": "e18ae2f790812dc89e829e5261439dcd41da73d0",
+   "fork": false
+  },
+  {
+   "repo": "Alex1980Alex/1C-Framework",
+   "path": ".github/workflows/ci.yml",
+   "sha": "81bf84c62c5df05d5d254cbe7182ed6a516c9976",
+   "fork": false
+  },
+  {
+   "repo": "shambelmebratu/system-status",
+   "path": ".github/workflows/docker-publish.yml",
+   "sha": "8f5eed7b65c13766ea766d22dddc364849aeaa3f",
+   "fork": false
+  },
+  {
+   "repo": "BeeGrech/stellarPdf",
+   "path": ".github/workflows/ci.yml",
+   "sha": "40b131110c438a0960dc763745230e8fbc48a244",
+   "fork": false
+  },
+  {
+   "repo": "yaswanthtechie/eaicsp-platform",
+   "path": ".github/workflows/inventory-ci.yml",
+   "sha": "4ebd0efa7d50144452763d77eabc6d09ff5f536a",
+   "fork": false
+  },
+  {
+   "repo": "TheDarkLightX/ZenoDEX",
+   "path": ".github/workflows/dependency-assurance.yml",
+   "sha": "8b11ebaf3c7d6e9471c5cea5ed7e10741057dccf",
+   "fork": false
+  },
+  {
+   "repo": "sohailataiml/AIPrivacyGateway",
+   "path": ".github/workflows/ci.yml",
+   "sha": "41431d2a3f19ed26ba87966a6f11f47f4cdcd922",
+   "fork": false
+  },
+  {
+   "repo": "Arrkkkk/MarketPulse",
+   "path": ".github/workflows/ci.yml",
+   "sha": "6f2441153331d7f2d4802d84ced1a0d244a698ea",
+   "fork": false
+  },
+  {
+   "repo": "66nodes/prds",
+   "path": ".github/workflows/dependency-updates.yml",
+   "sha": "87b09e32080921768ac8f57bba6919bd5d496984",
+   "fork": false
+  },
+  {
+   "repo": "marshallguillory86/maintainability-agent",
+   "path": ".github/workflows/quality-gates.yml",
+   "sha": "cac5aedea5f7923ad40aced78931440780d65fe4",
+   "fork": false
+  },
+  {
+   "repo": "EnriqueMartinez26/shifty",
+   "path": ".github/workflows/security-scan.yml",
+   "sha": "a87e2c02c21e83d84b74a163cf3331f1e49e152d",
+   "fork": false
+  },
+  {
+   "repo": "wghami/python-project-standards",
+   "path": ".github/workflows/ci.yml",
+   "sha": "3571706f8e7b26fff334839137f51c810c113e1d",
+   "fork": false
+  },
+  {
+   "repo": "pablo-health/pablo",
+   "path": ".github/workflows/ci.yml",
+   "sha": "7503a16457dc0c1b06ce7c58058223ebd56b4fbe",
+   "fork": false
+  },
+  {
+   "repo": "nolte/kamerplanter",
+   "path": ".github/workflows/frontend.yml",
+   "sha": "b3e6b109e164951019cb1c5e8737b74c77f41c88",
+   "fork": false
+  },
+  {
+   "repo": "zmihai/.github",
+   "path": ".github/workflows/reusable-security-scan.yml",
+   "sha": "686f90544ded38e0121b1c2de6a05196def23587",
+   "fork": false
+  },
+  {
+   "repo": "AES256Afro/FinancialAuthority",
+   "path": ".github/workflows/image.yml",
+   "sha": "731e85eca8f079edc967507afeb46f3cfaa74c15",
+   "fork": false
+  },
+  {
+   "repo": "Raghavendra1729-cell/devops-2028",
+   "path": ".github/workflows/final-project.yml",
+   "sha": "68bdf702c213fe367aa9be14521bfd4c2be4f664",
+   "fork": false
+  },
+  {
+   "repo": "KiloAlpha021/security-policy",
+   "path": ".github/workflows/security-workflows-policy.yml",
+   "sha": "e121d7a34eeed5737ca102259e987a153bb8e69f",
+   "fork": false
+  },
+  {
+   "repo": "jasona7/ChatCVE",
+   "path": ".github/workflows/test.yml",
+   "sha": "b25c44774321bfc35afc3d78c2ce78bbfc9a6597",
+   "fork": false
+  },
+  {
+   "repo": "tradeverifyd/sd-cwt",
+   "path": ".github/workflows/test.yml",
+   "sha": "d912e35d647d07469dddb497fb6e2b52740154e4",
+   "fork": false
+  },
+  {
+   "repo": "inno-hq/sentinelos",
+   "path": ".github/workflows/test.yml",
+   "sha": "55bf75be579883eeb1766f3645792facb07d71e0",
+   "fork": false
+  },
+  {
+   "repo": "navnoorthapar/vol-system-dashboard",
+   "path": ".github/workflows/tests.yml",
+   "sha": "9072badce9e3403d92b229c67d4fe8b415448c17",
+   "fork": false
+  },
+  {
+   "repo": "Shuralot/Room-4-DevOps",
+   "path": ".github/workflows/_reusable-test.yml",
+   "sha": "46309ffa0058cd3be56c9abc77d0632f183c0b18",
+   "fork": false
+  },
+  {
+   "repo": "Webbie412/homie-core",
+   "path": ".github/workflows/pip-audit.yml",
+   "sha": "7f0bc4ae500f21fb26dbfdcb220808c9e3fc1efe",
+   "fork": false
+  },
+  {
+   "repo": "PraiseZhu/project-akb2",
+   "path": ".github/workflows/pip-audit.yml",
+   "sha": "fd0d3f863248e525898391bdf661ebc740ae692c",
+   "fork": false
+  },
+  {
+   "repo": "Maselkov/GW2Bot",
+   "path": ".github/workflows/audit.yml",
+   "sha": "83f6353617645a1547d4ca5b575d4c42b8b801ac",
+   "fork": false
+  },
+  {
+   "repo": "wilsonfreitas/python-bcb",
+   "path": ".github/workflows/dependency-audit.yml",
+   "sha": "c0e7d58b69f9a5e549059e602570222e3dd6fbb0",
+   "fork": false
+  },
+  {
+   "repo": "emmatyping/ryaml",
+   "path": ".github/workflows/audit.yaml",
+   "sha": "acdd98444f2652e9a8750cf5544c5ffe37d0bdb2",
+   "fork": false
+  },
+  {
+   "repo": "VirtualPatientEngine/AIAgents4Pharma",
+   "path": ".github/workflows/security_audit.yml",
+   "sha": "da87d29a2f05f2b70bafdaf9b54eab55f2d33a77",
+   "fork": false
+  },
+  {
+   "repo": "italia/eudi-wallet-it-python",
+   "path": ".github/workflows/security-audit.yml",
+   "sha": "937dd09469a6b91ffd304033d8eb325455ff0478",
+   "fork": false
+  },
+  {
+   "repo": "ChiefGyk3D/FrankenLLM",
+   "path": ".github/workflows/security.yml",
+   "sha": "6f461fd3db2045c8ddc1a9a39a4c6d42dd083772",
+   "fork": false
+  },
+  {
+   "repo": "muend/geoai-skills",
+   "path": ".github/workflows/validate.yml",
+   "sha": "58ea3c94b9d5eae47021c59e4ba98d778ecb078e",
+   "fork": false
+  },
+  {
+   "repo": "docdyhr/simplenote-mcp-server",
+   "path": ".github/workflows/reusable-security-scan.yml",
+   "sha": "adfb06467f02d54b9b3af88d7724556e05322d35",
+   "fork": false
+  },
+  {
+   "repo": "jysnctcutn/vaultex",
+   "path": ".github/workflows/security.yml",
+   "sha": "7b861970b8c17e92e17e7fbed5b316add2088061",
+   "fork": false
+  },
+  {
+   "repo": "open-devops-agent/open-devops-agent",
+   "path": ".github/workflows/ci.yml",
+   "sha": "03829d71ac4d74e5b444afcf34d4be97fbd0ca2f",
+   "fork": false
+  },
+  {
+   "repo": "LabSid-USP/RUBEM",
+   "path": ".github/workflows/ci.yml",
+   "sha": "60457af9efc9f0c804c6a3b69279b35a04defdf0",
+   "fork": false
+  },
+  {
+   "repo": "neomatrix369/rag-params-finder",
+   "path": ".github/workflows/ci.yml",
+   "sha": "354933c18665bd2970a06caee35b36c1899ef5d2",
+   "fork": false
+  },
+  {
+   "repo": "RustamovAkrom/Marketplace-FastAPI",
+   "path": ".github/workflows/ci.yml",
+   "sha": "c7be8f54b7d490b2843fac4ef18d397bd1c7fa74",
+   "fork": false
+  },
+  {
+   "repo": "vicotrbb/devboxes",
+   "path": ".github/workflows/ci.yml",
+   "sha": "8cfcd1fcab502938a329afc19b0ead554919057e",
+   "fork": false
+  },
+  {
+   "repo": "Data-Unix/MCP-MALTEGO",
+   "path": ".github/workflows/ci.yml",
+   "sha": "da11e2e126e0920b8f6eff10696f0c0b3dc95f86",
+   "fork": false
+  },
+  {
+   "repo": "Senzing/mapper-base",
+   "path": ".github/workflows/dependency-scan.yaml",
+   "sha": "f19a3375fe58e208d62ea11e2b2176d70ff0fc7b",
+   "fork": false
+  },
+  {
+   "repo": "president-xd/raptor",
+   "path": ".github/workflows/ci.yml",
+   "sha": "f19b725aa733b4423271e65246cf3f1f17b73dad",
+   "fork": false
+  },
+  {
+   "repo": "Dking2007/DXOS_Desktiny",
+   "path": ".github/workflows/ci.yml",
+   "sha": "c5fb560242e84d583ce43266c5453e336397bf67",
+   "fork": false
+  },
+  {
+   "repo": "Satya8848/whatsapp_connect",
+   "path": ".github/workflows/linters.yml",
+   "sha": "c83f00365c42fc7520792398f6a4b73903c6d366",
+   "fork": false
+  },
+  {
+   "repo": "BizraInfo/bizra-data-lake",
+   "path": ".github/workflows/security.yml",
+   "sha": "0af2d8d2a1a23d7e0f322dbedff9727da0da6f65",
+   "fork": false
+  },
+  {
+   "repo": "clayseal/clayseal-receipts",
+   "path": ".github/workflows/security.yml",
+   "sha": "e0d40083950a205c06aa4e3c772e636c6ea0e133",
+   "fork": false
+  },
+  {
+   "repo": "PequiProject/pequi",
+   "path": ".github/workflows/security.yml",
+   "sha": "d330ec967845e011aee7f57e0fe6ad464fb08baf",
+   "fork": false
+  },
+  {
+   "repo": "ebrandi/forca-command-grid",
+   "path": ".github/workflows/image-scan.yml",
+   "sha": "0230a18b038eeaeab05587a99ee88b3f540bcac2",
+   "fork": false
+  },
+  {
+   "repo": "Skelf-Research/l0l1",
+   "path": ".github/workflows/ci.yml",
+   "sha": "9a3e89cbbb8fdd734a46cad3c87fe2b7e1723774",
+   "fork": false
+  },
+  {
+   "repo": "AaronZhou-THU/OpenAgent",
+   "path": ".github/workflows/ci.yml",
+   "sha": "e46f9f19be937324f1bf39df6b00c15d799c3a0f",
+   "fork": false
+  },
+  {
+   "repo": "tabassom-entezami/signal_finder",
+   "path": ".github/workflows/ci.yml",
+   "sha": "01c9924f5f9776ded8c0480f9cc99d69d9c73695",
+   "fork": false
+  },
+  {
+   "repo": "mhightower/Autonomous_Delta-Neutral_Arbitrageur",
+   "path": ".github/workflows/ci.yml",
+   "sha": "50229d1e4c09c789963629158b16b893a0a563f1",
+   "fork": false
+  },
+  {
+   "repo": "sweksha-cloud/Fairlens-a",
+   "path": ".github/workflows/ci.yml",
+   "sha": "85b9c09f0ee5e2468c6a70cbfc8504b105bc64b2",
+   "fork": false
+  },
+  {
+   "repo": "vladyslav-babych/RealmProtector",
+   "path": ".github/workflows/ci.yml",
+   "sha": "9c57add5a33591cf8ec0366b84227bee3d76c703",
+   "fork": false
+  },
+  {
+   "repo": "LightYagami28/hp-probook-640-g1-opensource",
+   "path": ".github/workflows/ci.yml",
+   "sha": "188b8d50879ecbfecacbd80e5bb1fa23b40383ad",
+   "fork": false
+  },
+  {
+   "repo": "timalamenciak/loom",
+   "path": ".github/workflows/ci.yml",
+   "sha": "f6087ee06437be31557aa9b6bda978665d4294dd",
+   "fork": false
+  },
+  {
+   "repo": "ibihubbridge2026/ibihub-django-template",
+   "path": ".github/workflows/ci.yml",
+   "sha": "5f8798776d0a19702528c12c2d6a02ac34bd5912",
+   "fork": false
+  },
+  {
+   "repo": "karthikeya1220/job-radar-ai",
+   "path": ".github/workflows/ci.yml",
+   "sha": "4d20508d3b9f0ac949c7ae6dd613ecae1abdf375",
+   "fork": false
+  },
+  {
+   "repo": "Harisudhan4127/Saliva-Based-Ulcer-Risk-Assessment-System",
+   "path": ".github/workflows/ci.yml",
+   "sha": "d762d70268739ebb62d6561d9824bf918610b48f",
+   "fork": false
+  },
+  {
+   "repo": "tsilva/datamixxer",
+   "path": ".github/workflows/ci.yml",
+   "sha": "c797da42e83bfc68e43b04cc695aa3d90c23d0be",
+   "fork": false
+  },
+  {
+   "repo": "clduab11/project-chimera",
+   "path": ".github/workflows/ci.yml",
+   "sha": "0b081521cf1fb3d59f417f5d7b5300b04caac5da",
+   "fork": false
+  },
+  {
+   "repo": "hretheum/ha-rbac-gateway",
+   "path": ".github/workflows/ci.yml",
+   "sha": "d9f33c1dc05895dee2e7968f2848e2195ae8ce55",
+   "fork": false
+  },
+  {
+   "repo": "velantrian/velantrim-exocortex-crystal",
+   "path": ".github/workflows/ci.yml",
+   "sha": "9530406ca364adc410963a770c53c82d9a494534",
+   "fork": false
+  },
+  {
+   "repo": "kborysovsky/budgenta",
+   "path": ".github/workflows/checks.yml",
+   "sha": "c2679e685c86055128224dc15c26b4da30c8f769",
+   "fork": false
+  },
+  {
+   "repo": "aaronrmDev/OOAgent-Architecture",
+   "path": ".github/workflows/ci-core.yml",
+   "sha": "535c6b6f9f9e43047ed9a32487917f4b0eb44500",
+   "fork": false
+  },
+  {
+   "repo": "parv15/python-price-drop-alerts",
+   "path": ".github/workflows/quality.yml",
+   "sha": "20a0fed928c609619baa4033a22606b5410a3579",
+   "fork": false
+  },
+  {
+   "repo": "ace-code-engine/hooh-agent",
+   "path": ".github/workflows/security.yml",
+   "sha": "ef6ed9022ded8a35e074a66532544f74d00c9785",
+   "fork": false
+  },
+  {
+   "repo": "MrTaherAmine/evidenceveil",
+   "path": ".github/workflows/security.yml",
+   "sha": "016a1adf704a5c24e4a17e56433cdda498e22dd5",
+   "fork": false
+  },
+  {
+   "repo": "Henrik-Hung-Pham/weather-data-observatory",
+   "path": ".github/workflows/security.yml",
+   "sha": "38662091e59696bbe17a142a5a544925ec2cbd39",
+   "fork": false
+  },
+  {
+   "repo": "SamoraDC/FinancialAuditAgenticSystem",
+   "path": ".github/workflows/ci-cd.yml",
+   "sha": "b929a351483cf81325a33d4ac565ffae95ff968b",
+   "fork": false
+  },
+  {
+   "repo": "Lotus-Gaming-DE/ptcgp-api",
+   "path": ".github/workflows/ci.yml",
+   "sha": "caa82739516bf0a6977d5c02a7f9fc786d400558",
+   "fork": false
+  },
+  {
+   "repo": "00-lightbarers-00-company/.github",
+   "path": ".github/workflows/triage-ci.yml",
+   "sha": "202f2d07e07e0369df864984a3dc28728f17d844",
+   "fork": false
+  },
+  {
+   "repo": "jus7inbones/Doberman-Core",
+   "path": ".github/workflows/ci-nightly.yml",
+   "sha": "6fb2829e059bc19a08d72beb10c484847cb4fff6",
+   "fork": false
+  },
+  {
+   "repo": "041067/EcoCity-Dashboard",
+   "path": ".github/workflows/backend-ci.yml",
+   "sha": "df39af7c5abfe731936eabc788fa204f2a6121b0",
+   "fork": false
+  },
+  {
+   "repo": "khanakhun/yakhnama",
+   "path": ".github/workflows/ci.yml",
+   "sha": "49374489609de47fb7e99209740ee58208a5b137",
+   "fork": false
+  },
+  {
+   "repo": "JonaszWD/personal-RAG",
+   "path": ".github/workflows/ci.yml",
+   "sha": "e221f5cf0dac939fb921c79420d57bd317e93cde",
+   "fork": false
+  },
+  {
+   "repo": "Hexmagistus/sospana-sonke",
+   "path": ".github/workflows/ci.yml",
+   "sha": "77e3530c91bc1e0ef66bbde80e76e5283cd43963",
+   "fork": false
+  },
+  {
+   "repo": "Alihaiderk689/Smart-Task-Productivity-Manager",
+   "path": ".github/workflows/ci.yml",
+   "sha": "6f84b2e99d7e8279e0dd60a2282af9f384a7b937",
+   "fork": false
+  },
+  {
+   "repo": "GiddyGiddy/agentic-patient-intake-tiplatform-accelerator",
+   "path": ".github/workflows/ci.yml",
+   "sha": "572d54a9c4971460f86d665a45155cd1550d8494",
+   "fork": false
+  },
+  {
+   "repo": "Diirs16/PETCONNECT-PROYECTO",
+   "path": ".github/workflows/ci.yml",
+   "sha": "747bbca49c0311080b1ce40e53893986c0d868ca",
+   "fork": false
+  },
+  {
+   "repo": "Am01102007/Klyvon-Limpieza-de-habitaciones-verificada",
+   "path": ".github/workflows/ci.yml",
+   "sha": "09c2654f273106d9ea977893dd075e17f4164d01",
+   "fork": false
+  },
+  {
+   "repo": "mmmakskl/TaskFlow",
+   "path": ".github/workflows/ci.yml",
+   "sha": "573edea8b5bdf95a6070b07bf1bffccf7d6e733e",
+   "fork": false
+  },
+  {
+   "repo": "neosimmerling/devOps-semester6",
+   "path": ".github/workflows/ci.yml",
+   "sha": "4b2806b03660225af409685226d81bf7785c04be",
+   "fork": false
+  },
+  {
+   "repo": "pondof/AgroTrustAI",
+   "path": ".github/workflows/ci.yml",
+   "sha": "512dff58522aa7a7904f7a3ac0cb9720178b9fac",
+   "fork": false
+  },
+  {
+   "repo": "qsmaincontractor-tech/qs-management",
+   "path": ".github/workflows/ci.yml",
+   "sha": "17bf5a3a8f4cdf12c0d0783ff744f4835443ce4e",
+   "fork": false
+  },
+  {
+   "repo": "Raypratik123/LDAP-PROJ",
+   "path": ".github/workflows/ci.yml",
+   "sha": "f79a5a757b03d45298d4acbe575710369d313439",
+   "fork": false
+  },
+  {
+   "repo": "Roshann78/Legal-Assist-Chatbot",
+   "path": ".github/workflows/ci.yml",
+   "sha": "62abd61422b1f03e097f4e85e271fb27edc8831d",
+   "fork": false
+  },
+  {
+   "repo": "lokomotifai/hushmark-open-core",
+   "path": ".github/workflows/supply-chain.yml",
+   "sha": "ae35d0da0fc8dca0e3dc26678da1e0f4c83185b7",
+   "fork": false
+  },
+  {
+   "repo": "xngg1021/academic-research-kernel",
+   "path": ".github/workflows/live-contract.yml",
+   "sha": "5ad19e03be111e08e951f63cf39e7eec1b747717",
+   "fork": false
+  },
+  {
+   "repo": "Craacky/ankie-web",
+   "path": ".github/workflows/security-audit.yml",
+   "sha": "4d638fbf20c7323e965ccef26e76391cb108a750",
+   "fork": false
+  },
+  {
+   "repo": "adrien19/nzovu-sdk-python",
+   "path": ".github/workflows/ci.yml",
+   "sha": "ea0efc7cfc67cac6cceb03f9c173ea92a5efbb86",
+   "fork": false
+  },
+  {
+   "repo": "faridrasidov/caspra",
+   "path": ".github/workflows/ci.yml",
+   "sha": "e4e443e3fff523831cbf43a4fe20463495965ff0",
+   "fork": false
+  },
+  {
+   "repo": "anonyme56/helpdesk-platform",
+   "path": ".github/workflows/ci.yml",
+   "sha": "7550dd3b682628e6fe93e9ddd961ed8ab11220a4",
+   "fork": false
+  },
+  {
+   "repo": "bernd-wiswedel/vocab_app",
+   "path": ".github/workflows/dependency-check.yml",
+   "sha": "847062620c2d48eb150a86a0d8bde4b79a47fa32",
+   "fork": false
+  },
+  {
+   "repo": "seneca-innovation-center/dalanda",
+   "path": ".github/workflows/ci.yml",
+   "sha": "0cfbaed6a7b63569eb6a61447132f1fe64b8ed45",
+   "fork": false
+  },
+  {
+   "repo": "peterkahumu/alx-project-nexus",
+   "path": ".github/workflows/security.yml",
+   "sha": "2a8021358c879006650fa4f0524d7fc155b580d8",
+   "fork": false
+  },
+  {
+   "repo": "contemno/repo_standard",
+   "path": ".github/workflows/security.yml",
+   "sha": "268877f48e214892b059d0ab307fa15856664484",
+   "fork": false
+  },
+  {
+   "repo": "Random310/Information-Security-work1-secure-api",
+   "path": ".github/workflows/security.yml",
+   "sha": "1ba0987d6a2aa94473be2115ad10dd8c2f45de2a",
+   "fork": false
+  },
+  {
+   "repo": "Monkey0-9/Delta-",
+   "path": ".github/workflows/security.yml",
+   "sha": "3bdad70689ba2b1c5d689cf37d4fe41d17ccaccd",
+   "fork": false
+  },
+  {
+   "repo": "mathbeal/avenir-mcp",
+   "path": ".github/workflows/quality.yml",
+   "sha": "070d94831e6909df86b9df8ae3e9b4a95ff41f1a",
+   "fork": false
+  },
+  {
+   "repo": "SoderTorp/TorpTradingBot",
+   "path": ".github/workflows/dependency-scanning.yml",
+   "sha": "ca79dbb1e5cdd0046813414a04da24519fba47c9",
+   "fork": false
+  },
+  {
+   "repo": "kazunguyen/philobiblus",
+   "path": ".github/workflows/security.yaml",
+   "sha": "af6b3cfc4e267d78eb8cb87b3b26bfff5198c48b",
+   "fork": false
+  },
+  {
+   "repo": "NHID-Clinical/NHID-Clinical-SaaS",
+   "path": ".github/workflows/ci.yml",
+   "sha": "ea116487f9ac56cf104c1bafc369d11247a03095",
+   "fork": false
+  },
+  {
+   "repo": "BlackRoad-OS/blackroad-agents",
+   "path": ".github/workflows/security.yml",
+   "sha": "588a29a3f1e58d77e7e7e9170486e952ae9de7b9",
+   "fork": false
+  },
+  {
+   "repo": "zkaelxz/U00",
+   "path": ".github/workflows/dependency-audit-code.yml",
+   "sha": "0ac4586a22b7b2193de969a619e5d47aefac04ca",
+   "fork": false
+  },
+  {
+   "repo": "jae-labs/jobpulse",
+   "path": ".github/workflows/ci.yml",
+   "sha": "8cb939d53233ced1e68215b75f5725602a1e8736",
+   "fork": false
+  },
+  {
+   "repo": "xxnoodl/cisrice",
+   "path": ".github/workflows/ci.yaml",
+   "sha": "f3d5dd613bc4905fa17f31cf5269eb80d6dc4c98",
+   "fork": false
+  },
+  {
+   "repo": "Diving-Di/Cortex",
+   "path": ".github/workflows/ci.yml",
+   "sha": "ded95be02b9ef3d07551b30253998df675688aff",
+   "fork": false
+  },
+  {
+   "repo": "andresfranco/portfolio-suite",
+   "path": ".github/workflows/security-scan.yml",
+   "sha": "afc236df6fae142dfca71fd46fb42c2ce2d8e21d",
+   "fork": false
+  },
+  {
+   "repo": "niyu07/BulletFeed",
+   "path": ".github/workflows/backend-security.yml",
+   "sha": "803951158130c193427b0dd60a869263c3e808b1",
+   "fork": false
+  },
+  {
+   "repo": "ISCOUTB/AS_202620_TAIA_-Task-Artificial-Intelligence-Assistant",
+   "path": ".github/workflows/ci.yml",
+   "sha": "910ce619f5ca5deb3e67099c7dd175057610123a",
+   "fork": false
+  },
+  {
+   "repo": "iamudesharma/dukaan_ai",
+   "path": ".github/workflows/security.yml",
+   "sha": "bd546ab3e83f3f96b07c38f3a2dd4116c58ecd51",
+   "fork": false
+  },
+  {
+   "repo": "ideathlord/Python",
+   "path": ".github/workflows/security.yml",
+   "sha": "ef8c7ac7f6a7fe47e1e0800cb5cf417618f6e26e",
+   "fork": false
+  },
+  {
+   "repo": "fivetran/proxy_agent",
+   "path": ".github/workflows/ci.yml",
+   "sha": "72c6494f5c273c92cf450b74da0283385d5210fb",
+   "fork": false
+  },
+  {
+   "repo": "abdurahim50/medibook",
+   "path": ".github/workflows/ci.yml",
+   "sha": "6b54ac9696c9140246bb189063cf2f93e0fe2e57",
+   "fork": false
+  },
+  {
+   "repo": "neelpote/nyayagraph",
+   "path": ".github/workflows/ci.yml",
+   "sha": "9e38ea83e6ec0cefc0961d71197488402f502a71",
+   "fork": false
+  },
+  {
+   "repo": "VaishnaviChelagola/oop-bank-account",
+   "path": ".github/workflows/ci.yml",
+   "sha": "79d56cf48dd18276510b366ebb7c7173e7b7fb17",
+   "fork": false
+  },
+  {
+   "repo": "Avidiyah/inventory_app_git",
+   "path": ".github/workflows/ci.yml",
+   "sha": "f5626e546e0bf27fe0283778cd54272233fe1755",
+   "fork": false
+  },
+  {
+   "repo": "sophilyn/csec2300_G--ForceX",
+   "path": ".github/workflows/security-gates.yml",
+   "sha": "f4f8d638b64380a73230ad01a0ec053f44d8a226",
+   "fork": false
+  },
+  {
+   "repo": "chakirou18/final-project-AIzoomcamp-2026",
+   "path": ".github/workflows/checks.yml",
+   "sha": "29aabf7684e8214f605743dc50b10f8899ae4e1a",
+   "fork": false
+  },
+  {
+   "repo": "m-cahill/foundry-verification",
+   "path": ".github/workflows/ci-research-legacy.yml",
+   "sha": "f21c8e4c338edb3c10e362788b44479cef2edaf0",
+   "fork": false
+  },
+  {
+   "repo": "shaoccc3/video-factory",
+   "path": ".github/workflows/ci.yml",
+   "sha": "aa404336d0d76e2f3284491642fd7c4453bcb331",
+   "fork": false
+  },
+  {
+   "repo": "Qualified4/roadviewer-ha",
+   "path": ".github/workflows/build.yaml",
+   "sha": "51f6b242bc1bbebfee580de9e4f2fb297b68193e",
+   "fork": false
+  },
+  {
+   "repo": "Webbie412/homie-core",
+   "path": ".github/workflows/pip-audit.yml",
+   "sha": "7f0bc4ae500f21fb26dbfdcb220808c9e3fc1efe",
+   "fork": false
+  },
+  {
+   "repo": "PraiseZhu/project-akb2",
+   "path": ".github/workflows/pip-audit.yml",
+   "sha": "fd0d3f863248e525898391bdf661ebc740ae692c",
+   "fork": false
+  },
+  {
+   "repo": "wilsonfreitas/python-bcb",
+   "path": ".github/workflows/dependency-audit.yml",
+   "sha": "c0e7d58b69f9a5e549059e602570222e3dd6fbb0",
+   "fork": false
+  },
+  {
+   "repo": "VirtualPatientEngine/AIAgents4Pharma",
+   "path": ".github/workflows/security_audit.yml",
+   "sha": "da87d29a2f05f2b70bafdaf9b54eab55f2d33a77",
+   "fork": false
+  },
+  {
+   "repo": "rilma/pyHWM14",
+   "path": ".github/workflows/ci.yaml",
+   "sha": "4c263327952d1f412b56dab294ea4f15d1d04ad6",
+   "fork": false
+  },
+  {
+   "repo": "italia/eudi-wallet-it-python",
+   "path": ".github/workflows/security-audit.yml",
+   "sha": "937dd09469a6b91ffd304033d8eb325455ff0478",
+   "fork": false
+  },
+  {
+   "repo": "UXARRAY/uxarray-mcp-server",
+   "path": ".github/workflows/audit.yml",
+   "sha": "4ed7ccb1593042cd2c7a06f57b5ea01f74670fd7",
+   "fork": false
+  },
+  {
+   "repo": "jysnctcutn/vaultex",
+   "path": ".github/workflows/security.yml",
+   "sha": "7b861970b8c17e92e17e7fbed5b316add2088061",
+   "fork": false
+  },
+  {
+   "repo": "open-devops-agent/open-devops-agent",
+   "path": ".github/workflows/ci.yml",
+   "sha": "03829d71ac4d74e5b444afcf34d4be97fbd0ca2f",
+   "fork": false
+  },
+  {
+   "repo": "RustamovAkrom/Marketplace-FastAPI",
+   "path": ".github/workflows/ci.yml",
+   "sha": "c7be8f54b7d490b2843fac4ef18d397bd1c7fa74",
+   "fork": false
+  },
+  {
+   "repo": "Catafal/lead-gen-factory",
+   "path": ".github/workflows/ci.yml",
+   "sha": "337c3a5f2a7d41183403637fbfc8f97a5f1e3a3d",
+   "fork": false
+  },
+  {
+   "repo": "vicotrbb/devboxes",
+   "path": ".github/workflows/ci.yml",
+   "sha": "8cfcd1fcab502938a329afc19b0ead554919057e",
+   "fork": false
+  },
+  {
+   "repo": "bobmatnyc/ai-trackdown-pytools",
+   "path": ".github/workflows/ci.yml",
+   "sha": "a32e1c17dd83d8844f86163b5d73840c4cc03e2e",
+   "fork": false
+  },
+  {
+   "repo": "Senzing/mapper-base",
+   "path": ".github/workflows/dependency-scan.yaml",
+   "sha": "f19a3375fe58e208d62ea11e2b2176d70ff0fc7b",
+   "fork": false
+  },
+  {
+   "repo": "president-xd/raptor",
+   "path": ".github/workflows/ci.yml",
+   "sha": "f19b725aa733b4423271e65246cf3f1f17b73dad",
+   "fork": false
+  },
+  {
+   "repo": "Dking2007/DXOS_Desktiny",
+   "path": ".github/workflows/ci.yml",
+   "sha": "c5fb560242e84d583ce43266c5453e336397bf67",
+   "fork": false
+  },
+  {
+   "repo": "Satya8848/whatsapp_connect",
+   "path": ".github/workflows/linters.yml",
+   "sha": "c83f00365c42fc7520792398f6a4b73903c6d366",
+   "fork": false
+  },
+  {
+   "repo": "BizraInfo/bizra-data-lake",
+   "path": ".github/workflows/security.yml",
+   "sha": "0af2d8d2a1a23d7e0f322dbedff9727da0da6f65",
+   "fork": false
+  },
+  {
+   "repo": "clayseal/clayseal-receipts",
+   "path": ".github/workflows/security.yml",
+   "sha": "e0d40083950a205c06aa4e3c772e636c6ea0e133",
+   "fork": false
+  },
+  {
+   "repo": "PequiProject/pequi",
+   "path": ".github/workflows/security.yml",
+   "sha": "d330ec967845e011aee7f57e0fe6ad464fb08baf",
+   "fork": false
+  },
+  {
+   "repo": "Skelf-Research/l0l1",
+   "path": ".github/workflows/ci.yml",
+   "sha": "9a3e89cbbb8fdd734a46cad3c87fe2b7e1723774",
+   "fork": false
+  },
+  {
+   "repo": "timalamenciak/loom",
+   "path": ".github/workflows/ci.yml",
+   "sha": "f6087ee06437be31557aa9b6bda978665d4294dd",
+   "fork": false
+  },
+  {
+   "repo": "ibihubbridge2026/ibihub-django-template",
+   "path": ".github/workflows/ci.yml",
+   "sha": "5f8798776d0a19702528c12c2d6a02ac34bd5912",
+   "fork": false
+  },
+  {
+   "repo": "karthikeya1220/job-radar-ai",
+   "path": ".github/workflows/ci.yml",
+   "sha": "4d20508d3b9f0ac949c7ae6dd613ecae1abdf375",
+   "fork": false
+  },
+  {
+   "repo": "Harisudhan4127/Saliva-Based-Ulcer-Risk-Assessment-System",
+   "path": ".github/workflows/ci.yml",
+   "sha": "d762d70268739ebb62d6561d9824bf918610b48f",
+   "fork": false
+  },
+  {
+   "repo": "tsilva/datamixxer",
+   "path": ".github/workflows/ci.yml",
+   "sha": "c797da42e83bfc68e43b04cc695aa3d90c23d0be",
+   "fork": false
+  },
+  {
+   "repo": "clduab11/project-chimera",
+   "path": ".github/workflows/ci.yml",
+   "sha": "0b081521cf1fb3d59f417f5d7b5300b04caac5da",
+   "fork": false
+  },
+  {
+   "repo": "hretheum/ha-rbac-gateway",
+   "path": ".github/workflows/ci.yml",
+   "sha": "d9f33c1dc05895dee2e7968f2848e2195ae8ce55",
+   "fork": false
+  },
+  {
+   "repo": "amirpvry/ai-grading-portfolio",
+   "path": ".github/workflows/ci.yml",
+   "sha": "8e25ebb49ea63d076bff3d0082fdd616fe8cd17e",
+   "fork": false
+  },
+  {
+   "repo": "theperrygroup/signtraker",
+   "path": ".github/workflows/ci.yml",
+   "sha": "2fa78c6f73e119a8bce75a34f1243876c5518c8e",
+   "fork": false
+  },
+  {
+   "repo": "velantrian/velantrim-exocortex-crystal",
+   "path": ".github/workflows/ci.yml",
+   "sha": "9530406ca364adc410963a770c53c82d9a494534",
+   "fork": false
+  },
+  {
+   "repo": "lavallee/daymark",
+   "path": ".github/workflows/ci.yml",
+   "sha": "cd45c417810cb9164ee93b41c0e3ae6c9d21a335",
+   "fork": false
+  },
+  {
+   "repo": "kborysovsky/budgenta",
+   "path": ".github/workflows/checks.yml",
+   "sha": "c2679e685c86055128224dc15c26b4da30c8f769",
+   "fork": false
+  },
+  {
+   "repo": "fingoldo/mlframe",
+   "path": ".github/workflows/dependency-review.yml",
+   "sha": "043a7836b16968d25d0970d08f95872a21fa83c7",
+   "fork": false
+  },
+  {
+   "repo": "8848digital/Custom-Attendance",
+   "path": ".github/workflows/linters.yml",
+   "sha": "c83f00365c42fc7520792398f6a4b73903c6d366",
+   "fork": false
+  },
+  {
+   "repo": "8848digital/fixed_asset",
+   "path": ".github/workflows/linters.yml",
+   "sha": "c83f00365c42fc7520792398f6a4b73903c6d366",
+   "fork": false
+  },
+  {
+   "repo": "aaronrmDev/OOAgent-Architecture",
+   "path": ".github/workflows/ci-core.yml",
+   "sha": "535c6b6f9f9e43047ed9a32487917f4b0eb44500",
+   "fork": false
+  },
+  {
+   "repo": "parv15/python-price-drop-alerts",
+   "path": ".github/workflows/quality.yml",
+   "sha": "20a0fed928c609619baa4033a22606b5410a3579",
+   "fork": false
+  },
+  {
+   "repo": "MrTaherAmine/evidenceveil",
+   "path": ".github/workflows/security.yml",
+   "sha": "016a1adf704a5c24e4a17e56433cdda498e22dd5",
+   "fork": false
+  },
+  {
+   "repo": "Henrik-Hung-Pham/weather-data-observatory",
+   "path": ".github/workflows/security.yml",
+   "sha": "38662091e59696bbe17a142a5a544925ec2cbd39",
+   "fork": false
+  },
+  {
+   "repo": "aftervoid/Leaklab",
+   "path": ".github/workflows/security.yml",
+   "sha": "624a14b96d918796565f1cb12ed8a18daa4a1c36",
+   "fork": false
+  },
+  {
+   "repo": "GiancaGIS/APE-PDF-Studio",
+   "path": ".github/workflows/security.yml",
+   "sha": "8465b80e0696d06eb17aa390d684b697ad0acc23",
+   "fork": false
+  },
+  {
+   "repo": "jose-cisco/MEDILOGIC---Ai-Agents-In-Cryptocurrency-trading-In-Blockchain",
+   "path": ".github/workflows/security.yml",
+   "sha": "1f2e324980761fc07acb14e762e39ac7798ec023",
+   "fork": false
+  },
+  {
+   "repo": "NicolasSchuler/arxiv-subscription-viewer",
+   "path": ".github/workflows/ci-cd.yml",
+   "sha": "5bb5d9e3299e1d5cd1b6c889d7a4a9a34c397861",
+   "fork": false
+  },
+  {
+   "repo": "SamoraDC/FinancialAuditAgenticSystem",
+   "path": ".github/workflows/ci-cd.yml",
+   "sha": "b929a351483cf81325a33d4ac565ffae95ff968b",
+   "fork": false
+  },
+  {
+   "repo": "Lotus-Gaming-DE/ptcgp-api",
+   "path": ".github/workflows/ci.yml",
+   "sha": "caa82739516bf0a6977d5c02a7f9fc786d400558",
+   "fork": false
+  },
+  {
+   "repo": "AnkushGitRepo/MapToPoster",
+   "path": ".github/workflows/pr-checks.yml",
+   "sha": "e5497cf78d30a5d5aefacbdd69450e5a31503791",
+   "fork": false
+  },
+  {
+   "repo": "041067/EcoCity-Dashboard",
+   "path": ".github/workflows/backend-ci.yml",
+   "sha": "df39af7c5abfe731936eabc788fa204f2a6121b0",
+   "fork": false
+  },
+  {
+   "repo": "khanakhun/yakhnama",
+   "path": ".github/workflows/ci.yml",
+   "sha": "49374489609de47fb7e99209740ee58208a5b137",
+   "fork": false
+  },
+  {
+   "repo": "JonaszWD/personal-RAG",
+   "path": ".github/workflows/ci.yml",
+   "sha": "e221f5cf0dac939fb921c79420d57bd317e93cde",
+   "fork": false
+  },
+  {
+   "repo": "lippytm/AI-Time-Machines",
+   "path": ".github/workflows/integrations.yml",
+   "sha": "3733c1f35c891feed18ad77c5f26dd4bb62b92e3",
+   "fork": false
+  },
+  {
+   "repo": "mmmakskl/TaskFlow",
+   "path": ".github/workflows/ci.yml",
+   "sha": "573edea8b5bdf95a6070b07bf1bffccf7d6e733e",
+   "fork": false
+  },
+  {
+   "repo": "neosimmerling/devOps-semester6",
+   "path": ".github/workflows/ci.yml",
+   "sha": "4b2806b03660225af409685226d81bf7785c04be",
+   "fork": false
+  },
+  {
+   "repo": "pondof/AgroTrustAI",
+   "path": ".github/workflows/ci.yml",
+   "sha": "512dff58522aa7a7904f7a3ac0cb9720178b9fac",
+   "fork": false
+  },
+  {
+   "repo": "qsmaincontractor-tech/qs-management",
+   "path": ".github/workflows/ci.yml",
+   "sha": "17bf5a3a8f4cdf12c0d0783ff744f4835443ce4e",
+   "fork": false
+  },
+  {
+   "repo": "Raypratik123/LDAP-PROJ",
+   "path": ".github/workflows/ci.yml",
+   "sha": "f79a5a757b03d45298d4acbe575710369d313439",
+   "fork": false
+  },
+  {
+   "repo": "Roshann78/Legal-Assist-Chatbot",
+   "path": ".github/workflows/ci.yml",
+   "sha": "62abd61422b1f03e097f4e85e271fb27edc8831d",
+   "fork": false
+  },
+  {
+   "repo": "coralamin1394/Amin_AI_OS",
+   "path": ".github/workflows/ci.yml",
+   "sha": "5f0f2344407b8e5e985f25422a1346eb6b69a426",
+   "fork": false
+  },
+  {
+   "repo": "JR8705/Revisa",
+   "path": ".github/workflows/ci.yml",
+   "sha": "533140fdd0f7698f4baf6ff10fd9486c2fbd1818",
+   "fork": false
+  },
+  {
+   "repo": "Craacky/ankie-web",
+   "path": ".github/workflows/security-audit.yml",
+   "sha": "4d638fbf20c7323e965ccef26e76391cb108a750",
+   "fork": false
+  },
+  {
+   "repo": "adrien19/nzovu-sdk-python",
+   "path": ".github/workflows/ci.yml",
+   "sha": "ea0efc7cfc67cac6cceb03f9c173ea92a5efbb86",
+   "fork": false
+  },
+  {
+   "repo": "faridrasidov/caspra",
+   "path": ".github/workflows/ci.yml",
+   "sha": "e4e443e3fff523831cbf43a4fe20463495965ff0",
+   "fork": false
+  },
+  {
+   "repo": "bernd-wiswedel/vocab_app",
+   "path": ".github/workflows/dependency-check.yml",
+   "sha": "847062620c2d48eb150a86a0d8bde4b79a47fa32",
+   "fork": false
+  },
+  {
+   "repo": "poojakira/hf-model-provenance-scanner",
+   "path": ".github/workflows/ci.yml",
+   "sha": "8d999acf7f3daf75ef052fded636bee82e56cc25",
+   "fork": false
+  },
+  {
+   "repo": "seneca-innovation-center/dalanda",
+   "path": ".github/workflows/ci.yml",
+   "sha": "0cfbaed6a7b63569eb6a61447132f1fe64b8ed45",
+   "fork": false
+  },
+  {
+   "repo": "Monkey0-9/Delta-",
+   "path": ".github/workflows/security.yml",
+   "sha": "3bdad70689ba2b1c5d689cf37d4fe41d17ccaccd",
+   "fork": false
+  },
+  {
+   "repo": "SAYKimlong/FinGuard",
+   "path": ".github/workflows/security.yml",
+   "sha": "1a8c5fc984bef4f5ac9fc7c46b0b5101e03ea583",
+   "fork": false
+  },
+  {
+   "repo": "mathbeal/avenir-mcp",
+   "path": ".github/workflows/quality.yml",
+   "sha": "070d94831e6909df86b9df8ae3e9b4a95ff41f1a",
+   "fork": false
+  },
+  {
+   "repo": "snoodleboot-io/phlatline-core",
+   "path": ".github/workflows/ci-cd.yml",
+   "sha": "cbc8869aaea1951df85910248a2574d1a03df6e4",
+   "fork": false
+  },
+  {
+   "repo": "kazunguyen/philobiblus",
+   "path": ".github/workflows/security.yaml",
+   "sha": "af6b3cfc4e267d78eb8cb87b3b26bfff5198c48b",
+   "fork": false
+  },
+  {
+   "repo": "NHID-Clinical/NHID-Clinical-SaaS",
+   "path": ".github/workflows/ci.yml",
+   "sha": "ea116487f9ac56cf104c1bafc369d11247a03095",
+   "fork": false
+  },
+  {
+   "repo": "BlackRoad-Archive/blackroad-os-beacon",
+   "path": ".github/workflows/security.yml",
+   "sha": "588a29a3f1e58d77e7e7e9170486e952ae9de7b9",
+   "fork": false
+  },
+  {
+   "repo": "BlackRoad-Archive/blackroad-os-agents",
+   "path": ".github/workflows/security.yml",
+   "sha": "588a29a3f1e58d77e7e7e9170486e952ae9de7b9",
+   "fork": false
+  },
+  {
+   "repo": "BlackRoad-OS/blackroad-tools",
+   "path": ".github/workflows/security.yml",
+   "sha": "588a29a3f1e58d77e7e7e9170486e952ae9de7b9",
+   "fork": false
+  },
+  {
+   "repo": "BlackRoad-OS/blackroad-agents",
+   "path": ".github/workflows/security.yml",
+   "sha": "588a29a3f1e58d77e7e7e9170486e952ae9de7b9",
+   "fork": false
+  },
+  {
+   "repo": "zkaelxz/U00",
+   "path": ".github/workflows/dependency-audit-code.yml",
+   "sha": "0ac4586a22b7b2193de969a619e5d47aefac04ca",
+   "fork": false
+  },
+  {
+   "repo": "jae-labs/jobpulse",
+   "path": ".github/workflows/ci.yml",
+   "sha": "8cb939d53233ced1e68215b75f5725602a1e8736",
+   "fork": false
+  },
+  {
+   "repo": "tymaan/v1",
+   "path": ".github/workflows/supply-chain.yml",
+   "sha": "6c96fc3775c7ae0db1997e5a701ef2904c76de64",
+   "fork": false
+  },
+  {
+   "repo": "xxnoodl/cisrice",
+   "path": ".github/workflows/ci.yaml",
+   "sha": "f3d5dd613bc4905fa17f31cf5269eb80d6dc4c98",
+   "fork": false
+  },
+  {
+   "repo": "kimonus/kubernetes-mcp",
+   "path": ".github/workflows/ci.yaml",
+   "sha": "9dd9aedc88dedaa244c2a9c561be6428eceef194",
+   "fork": false
+  },
+  {
+   "repo": "Diving-Di/Cortex",
+   "path": ".github/workflows/ci.yml",
+   "sha": "ded95be02b9ef3d07551b30253998df675688aff",
+   "fork": false
+  },
+  {
+   "repo": "andresfranco/portfolio-suite",
+   "path": ".github/workflows/security-scan.yml",
+   "sha": "afc236df6fae142dfca71fd46fb42c2ce2d8e21d",
+   "fork": false
+  },
+  {
+   "repo": "manwithacat/dazzle",
+   "path": ".github/workflows/ci.yml",
+   "sha": "a7e701fcda9c23d73ebd5136c6459a41881a0109",
+   "fork": false
+  },
+  {
+   "repo": "Diyorbek-Faxriddinov/yaqin",
+   "path": ".github/workflows/backend.yml",
+   "sha": "1d5d109851aa3f90268730642f717cfe1627f26d",
+   "fork": false
+  },
+  {
+   "repo": "amitpaz/strands-python-interactive-background",
+   "path": ".github/workflows/harness-py-security-audit.yml",
+   "sha": "71ccc38201ed9cbf9333692130c4e4ce57c7a3bb",
+   "fork": false
+  },
+  {
+   "repo": "octolo/python-qualitybase",
+   "path": ".github/workflows/ci.yml",
+   "sha": "1fbcec8557136ee4a4ba4ca2d26d614f70ba4992",
+   "fork": false
+  },
+  {
+   "repo": "niyu07/BulletFeed",
+   "path": ".github/workflows/backend-security.yml",
+   "sha": "803951158130c193427b0dd60a869263c3e808b1",
+   "fork": false
+  },
+  {
+   "repo": "vittop89/pantedu",
+   "path": ".github/workflows/ci.yml",
+   "sha": "566ac7d3c7289a1557b9a2bca51caebec4a196fc",
+   "fork": false
+  },
+  {
+   "repo": "prataykarali/Archipelago",
+   "path": ".github/workflows/ci.yml",
+   "sha": "12f203d860fac860158a60b87ba8e63971a9c038",
+   "fork": false
+  },
+  {
+   "repo": "backspring-labs/squad-ops",
+   "path": ".github/workflows/ci.yml",
+   "sha": "b2ded6229dab3a61dbb4b8e2e7c41cba700028f6",
+   "fork": false
+  },
+  {
+   "repo": "michelepatella/lstm-cache-eviction-policy",
+   "path": ".github/workflows/ci.yml",
+   "sha": "0d11f9b928a414feab0a71555a396d8b5e2dae23",
+   "fork": false
+  },
+  {
+   "repo": "tyuanww/fuqing-crm-analytics",
+   "path": ".github/workflows/lint.yml",
+   "sha": "bd6ae33391d31bd58af9b99cbb7d6b1f7bd2f715",
+   "fork": false
+  },
+  {
+   "repo": "shubhamkumar9199/devops-heros",
+   "path": ".github/workflows/shelfwise-ci-cd.yml",
+   "sha": "0f0498858ce5c263c57fb2b9b12ea30d89b464ce",
+   "fork": false
+  },
+  {
+   "repo": "AndreiSavaC/self-healing-demo",
+   "path": ".github/workflows/ci.yml",
+   "sha": "f81612bc1a4196fa26cf9b38cb44666eed04201b",
+   "fork": false
+  },
+  {
+   "repo": "Logithloki/smartretailx",
+   "path": ".github/workflows/reusable-python-quality.yml",
+   "sha": "28c5d974b9d2f82e0993de72ac941e3f0e41617c",
+   "fork": false
+  },
+  {
+   "repo": "po4erk91/thread-keeper",
+   "path": ".github/workflows/test.yml",
+   "sha": "fdd9bddb2ea75c0af03f6f855c6517ddc23ed359",
+   "fork": false
+  },
+  {
+   "repo": "hucker/crcglot",
+   "path": ".github/workflows/tests.yml",
+   "sha": "0e7b9b3c67917c5263b47dcb443d6eaa114f989e",
+   "fork": false
+  },
+  {
+   "repo": "FoxOps/kairos",
+   "path": ".github/workflows/tests.yml",
+   "sha": "4d1d5a937434346ce94a77c6a6eb2efed53f4ed7",
+   "fork": false
+  },
+  {
+   "repo": "chodzkos/epubforge",
+   "path": ".github/workflows/test.yml",
+   "sha": "6c707050e0f7089bcc7c1b2c6d7796366849a9e5",
+   "fork": false
+  },
+  {
+   "repo": "alyanmo96/devops-todo-flask-api",
+   "path": ".github/workflows/build-test-deploy.yml",
+   "sha": "01105cc695feb4b11f83e342f6d9388e0803d9ca",
+   "fork": false
+  },
+  {
+   "repo": "rilma/pyHWM14",
+   "path": ".github/workflows/ci.yaml",
+   "sha": "4c263327952d1f412b56dab294ea4f15d1d04ad6",
+   "fork": false
+  },
+  {
+   "repo": "UXARRAY/uxarray-mcp-server",
+   "path": ".github/workflows/audit.yml",
+   "sha": "4ed7ccb1593042cd2c7a06f57b5ea01f74670fd7",
+   "fork": false
+  },
+  {
+   "repo": "edithatogo/mars",
+   "path": ".github/workflows/security.yml",
+   "sha": "f54a79f6787c2d82f0243bdb7fe3a1edb6f81097",
+   "fork": false
+  },
+  {
+   "repo": "databricks-industry-solutions/site-feasibility-workbench-open",
+   "path": ".github/workflows/ci.yml",
+   "sha": "e666511cf1ab3413f6c6bb52238ab7ca1d21049f",
+   "fork": false
+  },
+  {
+   "repo": "Madhumasa84/cyberdigest_84",
+   "path": ".github/workflows/ci.yml",
+   "sha": "aacaa7103bcbf7b84b3e574e8777c4cc1bffe387",
+   "fork": false
+  },
+  {
+   "repo": "Rajaykumar12/ringo",
+   "path": ".github/workflows/ci.yml",
+   "sha": "b0e52e1b58c6101451c001a72f72cdeebdfe3975",
+   "fork": false
+  },
+  {
+   "repo": "deslicer/ai-sidekick-for-splunk",
+   "path": ".github/workflows/code-quality.yml",
+   "sha": "8a37069d3d631b23e65028b0e685e0096584eaf7",
+   "fork": false
+  },
+  {
+   "repo": "NeoFinSol/neo-fin-ai",
+   "path": ".github/workflows/ci.yml",
+   "sha": "3c6d5908bcb1d2883911461f50f48ad6af2b31f4",
+   "fork": false
+  },
+  {
+   "repo": "cgfixit/CyClaw",
+   "path": ".github/workflows/copilot-setup-steps.yml",
+   "sha": "3f01c7bf1efb8a8b6d901fa2e9aad8cef56316a7",
+   "fork": false
+  },
+  {
+   "repo": "RealMaxPower/StockPredictorWithSentiment",
+   "path": ".github/workflows/ci.yml",
+   "sha": "b025381a105e74d312a06ac318121d4ed1b15248",
+   "fork": false
+  },
+  {
+   "repo": "theperrygroup/signtraker",
+   "path": ".github/workflows/ci.yml",
+   "sha": "2fa78c6f73e119a8bce75a34f1243876c5518c8e",
+   "fork": false
+  },
+  {
+   "repo": "Soham11k/Rollback",
+   "path": ".github/workflows/ci.yml",
+   "sha": "fcc4c588b88c7366d605d9d407e5b9e10e93ea1e",
+   "fork": false
+  },
+  {
+   "repo": "solerpedroo/autoscale",
+   "path": ".github/workflows/ci.yml",
+   "sha": "4263300b620cba17323872470838958fc13deac0",
+   "fork": false
+  },
+  {
+   "repo": "tiroq/pricely",
+   "path": ".github/workflows/ci.yml",
+   "sha": "59d3fd70cdec8f10ab7ef8624bfa9859b44ae25d",
+   "fork": false
+  },
+  {
+   "repo": "csmarshall/netdata-was110-plugin",
+   "path": ".github/workflows/ci.yml",
+   "sha": "dcde66f23c6596761855eb2cf84d0e9256eaebcd",
+   "fork": false
+  },
+  {
+   "repo": "SVstudent/Porchlight",
+   "path": ".github/workflows/ci.yml",
+   "sha": "ad3d618f66791a4d82bbb3da32abbc405f0fe64e",
+   "fork": false
+  },
+  {
+   "repo": "manuelhorvey/EigenCapital",
+   "path": ".github/workflows/ci.yml",
+   "sha": "1383d8426feecd2290e31c5904001deea95069b1",
+   "fork": false
+  },
+  {
+   "repo": "Stan69000/c5-envelope-generator",
+   "path": ".github/workflows/ci.yml",
+   "sha": "d6914ff918fb6ad96b5f04eac2296d1b96777c60",
+   "fork": false
+  },
+  {
+   "repo": "natblog/vuln-AI-chatbot",
+   "path": ".github/workflows/ci.yml",
+   "sha": "2f708cf2be8dcd53f0c28efb76e2d5d6fb20bf32",
+   "fork": false
+  },
+  {
+   "repo": "Rblea97/aegis-flow",
+   "path": ".github/workflows/ci.yml",
+   "sha": "e08beeb5b7f195886d026a543f0047de298fe5d5",
+   "fork": false
+  },
+  {
+   "repo": "tsharan17/The-Green-Computer-Nebius-Nvidia",
+   "path": ".github/workflows/ci.yml",
+   "sha": "b45a510c211251b5c4dda32eecea747c0f7732f2",
+   "fork": false
+  },
+  {
+   "repo": "irfan512/portfolio-ai-backend",
+   "path": ".github/workflows/ci.yml",
+   "sha": "55d48f465d187d5f729400d58e0b640eea4250a8",
+   "fork": false
+  },
+  {
+   "repo": "taitai2661/MIX-agent",
+   "path": ".github/workflows/ci.yml",
+   "sha": "93b44f043040bf5cb8ec3e3141a1a5ae907a4c80",
+   "fork": false
+  },
+  {
+   "repo": "cryptoinsider1/EEIA",
+   "path": ".github/workflows/security-scan.yml",
+   "sha": "f5cc7febf10e84df2fdd71475dde21d7a220a29e",
+   "fork": false
+  },
+  {
+   "repo": "abul-lab/Voice-Agent-Evaluation",
+   "path": ".github/workflows/ci.yml",
+   "sha": "3544db5aa9219f462600ae257c9a326b83b99e9a",
+   "fork": false
+  },
+  {
+   "repo": "thesamotar/BI-Assistant",
+   "path": ".github/workflows/ci-cd.yml",
+   "sha": "7ce6179c2a0489c4d5f5f5581cbfaaf1d087b4df",
+   "fork": false
+  },
+  {
+   "repo": "Scovant/scovant-core",
+   "path": ".github/workflows/audit.yml",
+   "sha": "fd985a2ebfa1b2a9c0debc3b7538f13cdd75d486",
+   "fork": false
+  },
+  {
+   "repo": "fingoldo/mlframe",
+   "path": ".github/workflows/dependency-review.yml",
+   "sha": "043a7836b16968d25d0970d08f95872a21fa83c7",
+   "fork": false
+  },
+  {
+   "repo": "8848digital/Custom-Attendance",
+   "path": ".github/workflows/linters.yml",
+   "sha": "c83f00365c42fc7520792398f6a4b73903c6d366",
+   "fork": false
+  },
+  {
+   "repo": "8848digital/fixed_asset",
+   "path": ".github/workflows/linters.yml",
+   "sha": "c83f00365c42fc7520792398f6a4b73903c6d366",
+   "fork": false
+  },
+  {
+   "repo": "brujack/math",
+   "path": ".github/workflows/scripts.yml",
+   "sha": "6b8c6b34efcf6682422a82d68924a4440fd2c44f",
+   "fork": false
+  },
+  {
+   "repo": "mohi-devhub/StudyQuest",
+   "path": ".github/workflows/security.yml",
+   "sha": "4893afce4c1b21d5f572f253368a057f6146ca3b",
+   "fork": false
+  },
+  {
+   "repo": "jose-cisco/MEDILOGIC---Ai-Agents-In-Cryptocurrency-trading-In-Blockchain",
+   "path": ".github/workflows/security.yml",
+   "sha": "1f2e324980761fc07acb14e762e39ac7798ec023",
+   "fork": false
+  },
+  {
+   "repo": "Deepak392/nexus-career",
+   "path": ".github/workflows/security.yml",
+   "sha": "4039e1faaf275052a1ec9262aa1bb5c15218ce74",
+   "fork": false
+  },
+  {
+   "repo": "trbrewer/puckworks",
+   "path": ".github/workflows/security.yml",
+   "sha": "13862e505d343cc055b52d54452eab8f85736b83",
+   "fork": false
+  },
+  {
+   "repo": "ajayasai/OpenCollate",
+   "path": ".github/workflows/security.yml",
+   "sha": "56cc6369a16e42afef97e47dab4c56f2241ad0cf",
+   "fork": false
+  },
+  {
+   "repo": "guiltykeyboard/isms-bunny",
+   "path": ".github/workflows/ci-issue.yml",
+   "sha": "21789caf6d34051f9802b4a8940ef26e9dc63a64",
+   "fork": false
+  },
+  {
+   "repo": "Java-Mx/bitchat-rustpy",
+   "path": ".github/workflows/security.yml",
+   "sha": "84e41766811a2e35278e337878f60707403de6d7",
+   "fork": false
+  },
+  {
+   "repo": "mohamedmahersaid/Enterprise-AI-and-Intelligent-Systems",
+   "path": ".github/workflows/validate.yml",
+   "sha": "281b56ad4b31b69673ada807562a983663fd69d3",
+   "fork": false
+  },
+  {
+   "repo": "cyclone-pro/map2poster",
+   "path": ".github/workflows/pr-checks.yml",
+   "sha": "e5497cf78d30a5d5aefacbdd69450e5a31503791",
+   "fork": false
+  },
+  {
+   "repo": "aigeekhub/maptoposter-app",
+   "path": ".github/workflows/pr-checks.yml",
+   "sha": "e5497cf78d30a5d5aefacbdd69450e5a31503791",
+   "fork": false
+  },
+  {
+   "repo": "choksi1/maposters",
+   "path": ".github/workflows/pr-checks.yml",
+   "sha": "e5497cf78d30a5d5aefacbdd69450e5a31503791",
+   "fork": false
+  },
+  {
+   "repo": "catman626/maptoposter",
+   "path": ".github/workflows/pr-checks.yml",
+   "sha": "e5497cf78d30a5d5aefacbdd69450e5a31503791",
+   "fork": false
+  },
+  {
+   "repo": "AnkushGitRepo/MapToPoster",
+   "path": ".github/workflows/pr-checks.yml",
+   "sha": "e5497cf78d30a5d5aefacbdd69450e5a31503791",
+   "fork": false
+  },
+  {
+   "repo": "decogzz/QuantDinger",
+   "path": ".github/workflows/security-ci.yml",
+   "sha": "3553847c6d0e2e9fe8e6b413f757a76d45178126",
+   "fork": false
+  },
+  {
+   "repo": "lippytm/AI-Time-Machines",
+   "path": ".github/workflows/integrations.yml",
+   "sha": "3733c1f35c891feed18ad77c5f26dd4bb62b92e3",
+   "fork": false
+  },
+  {
+   "repo": "nadegelemperiere-aws/it-orchestrator",
+   "path": ".github/workflows/pull-request.yml",
+   "sha": "9cd06956466625e7cb9499cbf9dfcb0979623001",
+   "fork": false
+  },
+  {
+   "repo": "GIcsei/BAB",
+   "path": ".github/workflows/ci.yml",
+   "sha": "644bf211a16b6ec257afde98117e2a860f926931",
+   "fork": false
+  },
+  {
+   "repo": "coralamin1394/Amin_AI_OS",
+   "path": ".github/workflows/ci.yml",
+   "sha": "5f0f2344407b8e5e985f25422a1346eb6b69a426",
+   "fork": false
+  },
+  {
+   "repo": "krish2105/Jal-Rajsthan-Project-",
+   "path": ".github/workflows/ci.yml",
+   "sha": "7f62516b202895e6c12ab4b3bd7ddc0462b42871",
+   "fork": false
+  },
+  {
+   "repo": "asishchowdary711/LOIP",
+   "path": ".github/workflows/ci.yml",
+   "sha": "6fcc2bce6c60fd107ebfa27281aea7160f4a2af8",
+   "fork": false
+  },
+  {
+   "repo": "gladyswambura/Pockiva",
+   "path": ".github/workflows/ci.yml",
+   "sha": "d4d69be530ec969d7c9546dcb36bf144139bf532",
+   "fork": false
+  },
+  {
+   "repo": "latifnjimoluh/nexshieldveil",
+   "path": ".github/workflows/ci.yml",
+   "sha": "e4c55e2093d301a34c844a7982461f98f789df26",
+   "fork": false
+  },
+  {
+   "repo": "boyroywax/sigma-rangeproof",
+   "path": ".github/workflows/ci.yml",
+   "sha": "cd672b5ddd0ccca61f465e0e7aabb14ec186abbc",
+   "fork": false
+  },
+  {
+   "repo": "Kartheek0617/Online-Event-Registration-System",
+   "path": ".github/workflows/ci.yml",
+   "sha": "b76798e5d32956aeb291047fbdd18e91b0358e4d",
+   "fork": false
+  },
+  {
+   "repo": "leewayne451/ssd",
+   "path": ".github/workflows/ci.yml",
+   "sha": "02ddb368e2f8616bfe355578b7f373a6fa3bb0b9",
+   "fork": false
+  },
+  {
+   "repo": "berkcansuner/Humanitaria",
+   "path": ".github/workflows/ci.yml",
+   "sha": "f0b63151c70cb2e7c57b9117176cf2c4620f0d55",
+   "fork": false
+  },
+  {
+   "repo": "tienhai2808/instay-ai",
+   "path": ".github/workflows/ci.yml",
+   "sha": "c69c4e6788700b7708617d622933b1d8314e1fcb",
+   "fork": false
+  },
+  {
+   "repo": "sharp-signals/Tennis",
+   "path": ".github/workflows/ci.yml",
+   "sha": "3835c4690951f71cfdd1ad92539c31d1975187d8",
+   "fork": false
+  },
+  {
+   "repo": "TalhaOmi/enterprise-langgraph-agent",
+   "path": ".github/workflows/ci.yml",
+   "sha": "fbf1437e0af3c2c5e06376ec9319c3b9fa2b7622",
+   "fork": false
+  },
+  {
+   "repo": "rajukanna/LegalEase",
+   "path": ".github/workflows/ci.yml",
+   "sha": "c76ec2ee37ea6f256eadb5ef7eb49a83eb3aca0c",
+   "fork": false
+  },
+  {
+   "repo": "chaezuha/discord-bracket-bot",
+   "path": ".github/workflows/ci.yml",
+   "sha": "0882bd0729d28094072b1b7d3990a156cfba48f6",
+   "fork": false
+  },
+  {
+   "repo": "pnook301-code/Ai-ck",
+   "path": ".github/workflows/ci.yml",
+   "sha": "1e24c6c2b1d87febbb4b490eded7204a39a6de45",
+   "fork": false
+  },
+  {
+   "repo": "JR8705/Revisa",
+   "path": ".github/workflows/ci.yml",
+   "sha": "533140fdd0f7698f4baf6ff10fd9486c2fbd1818",
+   "fork": false
+  },
+  {
+   "repo": "Pranavvvv-09/AI-Based-Phishing-Detection-Tool",
+   "path": ".github/workflows/ci.yml",
+   "sha": "0daeac52a1334900bdb682002a845baff6c2228c",
+   "fork": false
+  },
+  {
+   "repo": "CodeGlitch/RegimeIQ-Core",
+   "path": ".github/workflows/ci.yml",
+   "sha": "47d092e5631ef77505d073d625971f56675c8e01",
+   "fork": false
+  },
+  {
+   "repo": "chaithubk/medtech-edge-analytics",
+   "path": ".github/workflows/ci.yml",
+   "sha": "39f16a971482a649b9c86721d8b85c89a13078af",
+   "fork": false
+  },
+  {
+   "repo": "BlackRoad-Archive/blackroad-os-beacon",
+   "path": ".github/workflows/security.yml",
+   "sha": "588a29a3f1e58d77e7e7e9170486e952ae9de7b9",
+   "fork": false
+  },
+  {
+   "repo": "BlackRoad-Archive/blackroad-os-agents",
+   "path": ".github/workflows/security.yml",
+   "sha": "588a29a3f1e58d77e7e7e9170486e952ae9de7b9",
+   "fork": false
+  },
+  {
+   "repo": "BlackRoad-OS/blackroad-tools",
+   "path": ".github/workflows/security.yml",
+   "sha": "588a29a3f1e58d77e7e7e9170486e952ae9de7b9",
+   "fork": false
+  },
+  {
+   "repo": "iamudesharma/dukaan_ai",
+   "path": ".github/workflows/security.yml",
+   "sha": "bd546ab3e83f3f96b07c38f3a2dd4116c58ecd51",
+   "fork": false
+  },
+  {
+   "repo": "ideathlord/Python",
+   "path": ".github/workflows/security.yml",
+   "sha": "ef8c7ac7f6a7fe47e1e0800cb5cf417618f6e26e",
+   "fork": false
+  },
+  {
+   "repo": "MilaHalko/project-hub",
+   "path": ".github/workflows/ci.yml",
+   "sha": "461f17238c0c9d2d096bedce7f24eb014a0bb03a",
+   "fork": false
+  },
+  {
+   "repo": "fivetran/proxy_agent",
+   "path": ".github/workflows/ci.yml",
+   "sha": "72c6494f5c273c92cf450b74da0283385d5210fb",
+   "fork": false
+  },
+  {
+   "repo": "abdurahim50/medibook",
+   "path": ".github/workflows/ci.yml",
+   "sha": "6b54ac9696c9140246bb189063cf2f93e0fe2e57",
+   "fork": false
+  },
+  {
+   "repo": "VaishnaviChelagola/oop-bank-account",
+   "path": ".github/workflows/ci.yml",
+   "sha": "79d56cf48dd18276510b366ebb7c7173e7b7fb17",
+   "fork": false
+  },
+  {
+   "repo": "Avidiyah/inventory_app_git",
+   "path": ".github/workflows/ci.yml",
+   "sha": "f5626e546e0bf27fe0283778cd54272233fe1755",
+   "fork": false
+  },
+  {
+   "repo": "sophilyn/csec2300_G--ForceX",
+   "path": ".github/workflows/security-gates.yml",
+   "sha": "f4f8d638b64380a73230ad01a0ec053f44d8a226",
+   "fork": false
+  },
+  {
+   "repo": "idevelopAI/llm-eval-control-plane",
+   "path": ".github/workflows/security-gate.yml",
+   "sha": "ba6cc9341a18b520be3e86d204f0ac0d9640a508",
+   "fork": false
+  },
+  {
+   "repo": "m-cahill/foundry-verification",
+   "path": ".github/workflows/ci-research-legacy.yml",
+   "sha": "f21c8e4c338edb3c10e362788b44479cef2edaf0",
+   "fork": false
+  },
+  {
+   "repo": "SteveVitali/Eleutheria",
+   "path": ".github/workflows/nightly.yml",
+   "sha": "286485948f3ac537810a89673107305e3afa8766",
+   "fork": false
+  },
+  {
+   "repo": "shaoccc3/video-factory",
+   "path": ".github/workflows/ci.yml",
+   "sha": "aa404336d0d76e2f3284491642fd7c4453bcb331",
+   "fork": false
+  },
+  {
+   "repo": "Qualified4/roadviewer-ha",
+   "path": ".github/workflows/build.yaml",
+   "sha": "51f6b242bc1bbebfee580de9e4f2fb297b68193e",
+   "fork": false
+  },
+  {
+   "repo": "prataykarali/Archipelago",
+   "path": ".github/workflows/ci.yml",
+   "sha": "12f203d860fac860158a60b87ba8e63971a9c038",
+   "fork": false
+  },
+  {
+   "repo": "backspring-labs/squad-ops",
+   "path": ".github/workflows/ci.yml",
+   "sha": "b2ded6229dab3a61dbb4b8e2e7c41cba700028f6",
+   "fork": false
+  },
+  {
+   "repo": "michelepatella/lstm-cache-eviction-policy",
+   "path": ".github/workflows/ci.yml",
+   "sha": "0d11f9b928a414feab0a71555a396d8b5e2dae23",
+   "fork": false
+  },
+  {
+   "repo": "Coalescent-Emergence/.github",
+   "path": ".github/workflows/reusable-security.yml",
+   "sha": "0d2fcde5ff853a774608289aca92df93ac034c38",
+   "fork": false
+  },
+  {
+   "repo": "tyuanww/fuqing-crm-analytics",
+   "path": ".github/workflows/lint.yml",
+   "sha": "bd6ae33391d31bd58af9b99cbb7d6b1f7bd2f715",
+   "fork": false
+  },
+  {
+   "repo": "JHUB-AFRICA/arda-link-ai",
+   "path": ".github/workflows/monorepo-ci.yml",
+   "sha": "d4224463b1b90ecc4515dfda4575515d3b5d4843",
+   "fork": false
+  },
+  {
+   "repo": "AndreiSavaC/self-healing-demo",
+   "path": ".github/workflows/ci.yml",
+   "sha": "f81612bc1a4196fa26cf9b38cb44666eed04201b",
+   "fork": false
+  },
+  {
+   "repo": "sbairagi/RentSecureBE",
+   "path": ".github/workflows/sbom.yml",
+   "sha": "0b6e141f64684bad765893fc3fc22953475939fc",
+   "fork": false
+  },
+  {
+   "repo": "harvard-ea/inno-platform-ci",
+   "path": ".github/workflows/platform-ci.yml",
+   "sha": "cbc3d854a19201b804ddeed4147adbcfbf525229",
+   "fork": false
+  },
+  {
+   "repo": "po4erk91/thread-keeper",
+   "path": ".github/workflows/test.yml",
+   "sha": "fdd9bddb2ea75c0af03f6f855c6517ddc23ed359",
+   "fork": false
+  },
+  {
+   "repo": "hucker/crcglot",
+   "path": ".github/workflows/tests.yml",
+   "sha": "0e7b9b3c67917c5263b47dcb443d6eaa114f989e",
+   "fork": false
+  },
+  {
+   "repo": "natharuc/datapyn",
+   "path": ".github/workflows/tests.yml",
+   "sha": "e1471d83bdc3af1db81a283ea604e13ddc24e011",
+   "fork": false
+  },
+  {
+   "repo": "FoxOps/kairos",
+   "path": ".github/workflows/tests.yml",
+   "sha": "4d1d5a937434346ce94a77c6a6eb2efed53f4ed7",
+   "fork": false
+  },
+  {
+   "repo": "loqm/tarang",
+   "path": ".github/workflows/tests.yml",
+   "sha": "b9bcd4163366d4a62b38211d48535d91af953761",
+   "fork": false
+  },
+  {
+   "repo": "chodzkos/epubforge",
+   "path": ".github/workflows/test.yml",
+   "sha": "6c707050e0f7089bcc7c1b2c6d7796366849a9e5",
+   "fork": false
+  },
+  {
+   "repo": "JINZIPING/FinGuard_Agent",
+   "path": ".github/workflows/backend-tests.yml",
+   "sha": "ea326e3d3579903c05f6a34b22675854eceb5ed4",
+   "fork": false
+  },
+  {
+   "repo": "ConsciousEnergy/lenr_sim_app",
+   "path": ".github/workflows/test.yml",
+   "sha": "77d2adedb91ada4b79fbfc903c0a6b91ed94197b",
+   "fork": false
+  },
+  {
+   "repo": "OpenVoiceOS/ovos-tts-plugin-omnivoice",
+   "path": ".github/workflows/pip-audit.yml",
+   "sha": "bb3ca4d3198151168c452c36475e546d4952979f",
+   "fork": false
+  },
+  {
+   "repo": "edithatogo/mars",
+   "path": ".github/workflows/security.yml",
+   "sha": "f54a79f6787c2d82f0243bdb7fe3a1edb6f81097",
+   "fork": false
+  },
+  {
+   "repo": "Madhumasa84/cyberdigest_84",
+   "path": ".github/workflows/ci.yml",
+   "sha": "aacaa7103bcbf7b84b3e574e8777c4cc1bffe387",
+   "fork": false
+  },
+  {
+   "repo": "Rajaykumar12/ringo",
+   "path": ".github/workflows/ci.yml",
+   "sha": "b0e52e1b58c6101451c001a72f72cdeebdfe3975",
+   "fork": false
+  },
+  {
+   "repo": "industrial-aiops/industrial-aiops",
+   "path": ".github/workflows/ci.yml",
+   "sha": "e66f07ba3b4c8515c775e8ea6b172f426ae74604",
+   "fork": false
+  },
+  {
+   "repo": "NeoFinSol/neo-fin-ai",
+   "path": ".github/workflows/ci.yml",
+   "sha": "3c6d5908bcb1d2883911461f50f48ad6af2b31f4",
+   "fork": false
+  },
+  {
+   "repo": "cgfixit/CyClaw",
+   "path": ".github/workflows/copilot-setup-steps.yml",
+   "sha": "3f01c7bf1efb8a8b6d901fa2e9aad8cef56316a7",
+   "fork": false
+  },
+  {
+   "repo": "RealMaxPower/StockPredictorWithSentiment",
+   "path": ".github/workflows/ci.yml",
+   "sha": "b025381a105e74d312a06ac318121d4ed1b15248",
+   "fork": false
+  },
+  {
+   "repo": "Akanichi/twitterextractor",
+   "path": ".github/workflows/ci.yml",
+   "sha": "12858235569ce206fa70852e2b084c0ccea1021f",
+   "fork": false
+  },
+  {
+   "repo": "Soham11k/Rollback",
+   "path": ".github/workflows/ci.yml",
+   "sha": "fcc4c588b88c7366d605d9d407e5b9e10e93ea1e",
+   "fork": false
+  },
+  {
+   "repo": "solerpedroo/autoscale",
+   "path": ".github/workflows/ci.yml",
+   "sha": "4263300b620cba17323872470838958fc13deac0",
+   "fork": false
+  },
+  {
+   "repo": "tiroq/pricely",
+   "path": ".github/workflows/ci.yml",
+   "sha": "59d3fd70cdec8f10ab7ef8624bfa9859b44ae25d",
+   "fork": false
+  },
+  {
+   "repo": "csmarshall/netdata-was110-plugin",
+   "path": ".github/workflows/ci.yml",
+   "sha": "dcde66f23c6596761855eb2cf84d0e9256eaebcd",
+   "fork": false
+  },
+  {
+   "repo": "SVstudent/Porchlight",
+   "path": ".github/workflows/ci.yml",
+   "sha": "ad3d618f66791a4d82bbb3da32abbc405f0fe64e",
+   "fork": false
+  },
+  {
+   "repo": "manuelhorvey/EigenCapital",
+   "path": ".github/workflows/ci.yml",
+   "sha": "1383d8426feecd2290e31c5904001deea95069b1",
+   "fork": false
+  },
+  {
+   "repo": "Stan69000/c5-envelope-generator",
+   "path": ".github/workflows/ci.yml",
+   "sha": "d6914ff918fb6ad96b5f04eac2296d1b96777c60",
+   "fork": false
+  },
+  {
+   "repo": "natblog/vuln-AI-chatbot",
+   "path": ".github/workflows/ci.yml",
+   "sha": "2f708cf2be8dcd53f0c28efb76e2d5d6fb20bf32",
+   "fork": false
+  },
+  {
+   "repo": "Rblea97/aegis-flow",
+   "path": ".github/workflows/ci.yml",
+   "sha": "e08beeb5b7f195886d026a543f0047de298fe5d5",
+   "fork": false
+  },
+  {
+   "repo": "tsharan17/The-Green-Computer-Nebius-Nvidia",
+   "path": ".github/workflows/ci.yml",
+   "sha": "b45a510c211251b5c4dda32eecea747c0f7732f2",
+   "fork": false
+  },
+  {
+   "repo": "irfan512/portfolio-ai-backend",
+   "path": ".github/workflows/ci.yml",
+   "sha": "55d48f465d187d5f729400d58e0b640eea4250a8",
+   "fork": false
+  },
+  {
+   "repo": "Pavel1778/rtk-crm",
+   "path": ".github/workflows/ci.yml",
+   "sha": "427cef196985f47eefc0570c580437260ff99be6",
+   "fork": false
+  },
+  {
+   "repo": "janvanh/project-sentinel",
+   "path": ".github/workflows/ci.yml",
+   "sha": "20b8c9d154592204990c0f3a9fa4655dabaad1d0",
+   "fork": false
+  },
+  {
+   "repo": "Arjunrayhod/novapay-ai-devop",
+   "path": ".github/workflows/ci.yml",
+   "sha": "180f1b7430577586f478551b1da2e44cdd4a843e",
+   "fork": false
+  },
+  {
+   "repo": "taitai2661/MIX-agent",
+   "path": ".github/workflows/ci.yml",
+   "sha": "93b44f043040bf5cb8ec3e3141a1a5ae907a4c80",
+   "fork": false
+  },
+  {
+   "repo": "cryptoinsider1/EEIA",
+   "path": ".github/workflows/security-scan.yml",
+   "sha": "f5cc7febf10e84df2fdd71475dde21d7a220a29e",
+   "fork": false
+  },
+  {
+   "repo": "MrBinnacle/skill-harness",
+   "path": ".github/workflows/ci.yml",
+   "sha": "45a586ab52a592fed99a016f4578e9fcab965006",
+   "fork": false
+  },
+  {
+   "repo": "qzq92/Land-Transport-Weather-Dashboard",
+   "path": ".github/workflows/lint.yml",
+   "sha": "c3222aea64ff84f011e54afd0bb385734a627b88",
+   "fork": false
+  },
+  {
+   "repo": "thesamotar/BI-Assistant",
+   "path": ".github/workflows/ci-cd.yml",
+   "sha": "7ce6179c2a0489c4d5f5f5581cbfaaf1d087b4df",
+   "fork": false
+  },
+  {
+   "repo": "Scovant/scovant-core",
+   "path": ".github/workflows/audit.yml",
+   "sha": "fd985a2ebfa1b2a9c0debc3b7538f13cdd75d486",
+   "fork": false
+  },
+  {
+   "repo": "Boswell-Digital-Solutions/forgeimages",
+   "path": ".github/workflows/freeze.yml",
+   "sha": "8116575578c60d4bff90165c8dc94bdb5e9a227d",
+   "fork": false
+  },
+  {
+   "repo": "brujack/math",
+   "path": ".github/workflows/scripts.yml",
+   "sha": "6b8c6b34efcf6682422a82d68924a4440fd2c44f",
+   "fork": false
+  },
+  {
+   "repo": "mohi-devhub/StudyQuest",
+   "path": ".github/workflows/security.yml",
+   "sha": "4893afce4c1b21d5f572f253368a057f6146ca3b",
+   "fork": false
+  },
+  {
+   "repo": "SouzaEu/VisionMoto",
+   "path": ".github/workflows/pr-check.yml",
+   "sha": "973326fcaf5c0f8fc1bf92ecf5acbb4e1dc726e4",
+   "fork": false
+  },
+  {
+   "repo": "trbrewer/puckworks",
+   "path": ".github/workflows/security.yml",
+   "sha": "13862e505d343cc055b52d54452eab8f85736b83",
+   "fork": false
+  },
+  {
+   "repo": "ajayasai/OpenCollate",
+   "path": ".github/workflows/security.yml",
+   "sha": "56cc6369a16e42afef97e47dab4c56f2241ad0cf",
+   "fork": false
+  },
+  {
+   "repo": "guiltykeyboard/isms-bunny",
+   "path": ".github/workflows/ci-issue.yml",
+   "sha": "21789caf6d34051f9802b4a8940ef26e9dc63a64",
+   "fork": false
+  },
+  {
+   "repo": "Java-Mx/bitchat-rustpy",
+   "path": ".github/workflows/security.yml",
+   "sha": "84e41766811a2e35278e337878f60707403de6d7",
+   "fork": false
+  },
+  {
+   "repo": "mohamedmahersaid/Enterprise-AI-and-Intelligent-Systems",
+   "path": ".github/workflows/validate.yml",
+   "sha": "281b56ad4b31b69673ada807562a983663fd69d3",
+   "fork": false
+  },
+  {
+   "repo": "qiyangfan/siku",
+   "path": ".github/workflows/security.yml",
+   "sha": "231cee94a9b1db843d8f85dc4246bb87f01eb8f0",
+   "fork": false
+  },
+  {
+   "repo": "cyclone-pro/map2poster",
+   "path": ".github/workflows/pr-checks.yml",
+   "sha": "e5497cf78d30a5d5aefacbdd69450e5a31503791",
+   "fork": false
+  },
+  {
+   "repo": "aigeekhub/maptoposter-app",
+   "path": ".github/workflows/pr-checks.yml",
+   "sha": "e5497cf78d30a5d5aefacbdd69450e5a31503791",
+   "fork": false
+  },
+  {
+   "repo": "choksi1/maposters",
+   "path": ".github/workflows/pr-checks.yml",
+   "sha": "e5497cf78d30a5d5aefacbdd69450e5a31503791",
+   "fork": false
+  },
+  {
+   "repo": "catman626/maptoposter",
+   "path": ".github/workflows/pr-checks.yml",
+   "sha": "e5497cf78d30a5d5aefacbdd69450e5a31503791",
+   "fork": false
+  },
+  {
+   "repo": "surajkb2005/NADR",
+   "path": ".github/workflows/quality_check.yml",
+   "sha": "225ded0643113255cd35abf1939c0b21181812f0",
+   "fork": false
+  },
+  {
+   "repo": "Nithees15/CyberForge",
+   "path": ".github/workflows/security-scan.yml",
+   "sha": "5698164709bd5ad065853bcee696d52fcb96a395",
+   "fork": false
+  },
+  {
+   "repo": "L1CH7/devops-iu12-lab-6-cicd",
+   "path": ".github/workflows/ci.yml",
+   "sha": "bb8749bf4cd43151dbdc29dcbd21068bb6c56794",
+   "fork": false
+  },
+  {
+   "repo": "zioalex/Agents_unplugged_for_real_no_magic_no_fuss",
+   "path": ".github/workflows/dependency-scan.yml",
+   "sha": "0998c0099e86750387ed3c40d8340074e8021e0d",
+   "fork": false
+  },
+  {
+   "repo": "murilogiacometti/polosanca",
+   "path": ".github/workflows/ci.yml",
+   "sha": "f3d5a395be49e675c0b7cc71131b6402d58f6851",
+   "fork": false
+  },
+  {
+   "repo": "Mozra-the-great/wazuh-ai-analyzer",
+   "path": ".github/workflows/dependency-audit.yml",
+   "sha": "b70d468a2c1fb18c5ca89e6bbd417cd6e852ff07",
+   "fork": false
+  },
+  {
+   "repo": "MDJTalha/VGRS",
+   "path": ".github/workflows/quality.yml",
+   "sha": "83f82bfd7ccd448f2a63e34303d1e15b2f222573",
+   "fork": false
+  },
+  {
+   "repo": "Talchain/Inference-Service-Layer",
+   "path": ".github/workflows/security.yml",
+   "sha": "c064660efa7bb3e7d24229dfc20871303f4c4535",
+   "fork": false
+  },
+  {
+   "repo": "SAYKimlong/FinGuard",
+   "path": ".github/workflows/security.yml",
+   "sha": "1a8c5fc984bef4f5ac9fc7c46b0b5101e03ea583",
+   "fork": false
+  },
+  {
+   "repo": "JoJo275/simple-python-boilerplate",
+   "path": ".github/workflows/nightly-security.yml",
+   "sha": "169c6032cc86ef559d47a7335676e5b2fce81054",
+   "fork": false
+  },
+  {
+   "repo": "divifilter/divifilter-ui",
+   "path": ".github/workflows/full_ci_cd_workflow.yml",
+   "sha": "01c1f30c95420478a5deea6e178653d7b72a7953",
+   "fork": false
+  },
+  {
+   "repo": "snoodleboot-io/phlatline-core",
+   "path": ".github/workflows/ci-cd.yml",
+   "sha": "cbc8869aaea1951df85910248a2574d1a03df6e4",
+   "fork": false
+  },
+  {
+   "repo": "quaternionmedia/qmcp",
+   "path": ".github/workflows/advisories.yml",
+   "sha": "30c7f5008997d7089dba7495dda3f91e15292f20",
+   "fork": false
+  },
+  {
+   "repo": "dolr-ai/yral-rishi-agent",
+   "path": ".github/workflows/weekly-security-drill.yml",
+   "sha": "309b34fa723b9f8a2d8c56e620d2985bb189dfa3",
+   "fork": false
+  },
+  {
+   "repo": "WilliamSmithEdward/pyVBAanalysis",
+   "path": ".github/workflows/publish.yml",
+   "sha": "d500af2e50e136a523a94ee132130fe052852ec8",
+   "fork": false
+  },
+  {
+   "repo": "Shatzii/FamilyLawFirm",
+   "path": ".github/workflows/audit-backend.yml",
+   "sha": "a4382b296c657e2debe047359f1f4324df362dd1",
+   "fork": false
+  },
+  {
+   "repo": "dharunkumar-sh/nyaya-summer-intern",
+   "path": ".github/workflows/backend-audit.yml",
+   "sha": "ac016e13a554b00ddab39d9d235403c78eed5b9e",
+   "fork": false
+  },
+  {
+   "repo": "Fabianooliveirasilva/SENTINELX",
+   "path": ".github/workflows/ci.yml",
+   "sha": "edf338eac58b3398d689a0b6a1a5cb4892533009",
+   "fork": false
+  },
+  {
+   "repo": "CtxOS/CtxOS",
+   "path": ".github/workflows/ci.yml",
+   "sha": "299bbbcbcf1de718af2109ed14689f9ca071381e",
+   "fork": false
+  },
+  {
+   "repo": "Diyorbek-Faxriddinov/yaqin",
+   "path": ".github/workflows/backend.yml",
+   "sha": "1d5d109851aa3f90268730642f717cfe1627f26d",
+   "fork": false
+  },
+  {
+   "repo": "thuhang012/mlops-customer-churn",
+   "path": ".github/workflows/ci.yml",
+   "sha": "0687857ccd2fb0996b628b556be1ed21b07c4337",
+   "fork": false
+  },
+  {
+   "repo": "kevanwee/copycat",
+   "path": ".github/workflows/ci.yml",
+   "sha": "d2fa085d0b9892abbd6df077e4cc4e5b84455636",
+   "fork": false
+  },
+  {
+   "repo": "octolo/python-qualitybase",
+   "path": ".github/workflows/ci.yml",
+   "sha": "1fbcec8557136ee4a4ba4ca2d26d614f70ba4992",
+   "fork": false
+  },
+  {
+   "repo": "juefan-web/agenthu",
+   "path": ".github/workflows/ci.yml",
+   "sha": "d89400abf09c953cede46dbb6e4370b1eab1159c",
+   "fork": false
+  },
+  {
+   "repo": "MilaHalko/project-hub",
+   "path": ".github/workflows/ci.yml",
+   "sha": "461f17238c0c9d2d096bedce7f24eb014a0bb03a",
+   "fork": false
+  },
+  {
+   "repo": "munga21407/Finguard-3.0",
+   "path": ".github/workflows/ci.yml",
+   "sha": "e068a0b8578fab0d97b7f00ece23a2d62eebd1b2",
+   "fork": false
+  },
+  {
+   "repo": "patriciodunstan/myl-advisor",
+   "path": ".github/workflows/ci.yml",
+   "sha": "8b1b00e4904ae5e6b1041289238687800aad42a7",
+   "fork": false
+  },
+  {
+   "repo": "TNDEVIL4U/AGENTIC_AI_MODEL_ADAPTATION_FRAMEWORK_FOR_ORAN",
+   "path": ".github/workflows/ci.yml",
+   "sha": "038de0756d598a44cf4f8da6b71f3d130f9f6b03",
+   "fork": false
+  },
+  {
+   "repo": "shubhamagrawal17/AI-CICD",
+   "path": ".github/workflows/ai.yaml",
+   "sha": "8800c05205641c11a254ea2890804230b1746676",
+   "fork": false
+  },
+  {
+   "repo": "YURDAKULOGLU/YSIS_Dev",
+   "path": ".github/workflows/release.yml",
+   "sha": "049c80b8b2a3ce0ee28e45d84eb1594ffb08643b",
+   "fork": false
+  },
+  {
+   "repo": "idevelopAI/llm-eval-control-plane",
+   "path": ".github/workflows/security-gate.yml",
+   "sha": "ba6cc9341a18b520be3e86d204f0ac0d9640a508",
+   "fork": false
+  },
+  {
+   "repo": "qiyangfan/modou",
+   "path": ".github/workflows/security.yml",
+   "sha": "1b7526621521e299035f03c1bb1adbd60726c579",
+   "fork": false
+  },
+  {
+   "repo": "Jagadeeshck/DataObs",
+   "path": ".github/workflows/team-4-rabbitmq-messaging-collector-v1.yml",
+   "sha": "3db9e1c074b24aa4ef5d025c99626e98a12c359a",
+   "fork": false
+  },
+  {
+   "repo": "bluerey0331/bom_diff_tool",
+   "path": ".github/workflows/windows-download.yml",
+   "sha": "b1e0d966fce29e024dcf2287466efc1cab7c643b",
+   "fork": false
+  },
+  {
+   "repo": "venkatvellapalem/DevSecOps",
+   "path": ".github/workflows/security-gates.yml",
+   "sha": "1228883e30729e3127529802cb87ecc35edb2cab",
+   "fork": false
+  },
+  {
+   "repo": "kevinsinghdeveloper/ToStructuredAI",
+   "path": ".github/workflows/ci.yml",
+   "sha": "aa7046fe36faa14a489f63b00a17559083738938",
+   "fork": false
+  },
+  {
+   "repo": "SteveVitali/Eleutheria",
+   "path": ".github/workflows/nightly.yml",
+   "sha": "286485948f3ac537810a89673107305e3afa8766",
+   "fork": false
+  },
+  {
+   "repo": "brandon-fox/nectR",
+   "path": ".github/workflows/license-and-security-scan.yml",
+   "sha": "ecb72da127edfaace516e55314593c53cd8f9e12",
+   "fork": false
+  },
+  {
+   "repo": "5x5x5x5/marketplace",
+   "path": ".github/workflows/maintenance.yml",
+   "sha": "23a2602cbe8d753c57ca67ca24ebd4e411ac45b8",
+   "fork": false
+  },
+  {
+   "repo": "Jackass4life/Nautobot-maps",
+   "path": ".github/workflows/ci.yml",
+   "sha": "eca013ff1f85a707c7046c668bcbe8aa952b3435",
+   "fork": false
+  },
+  {
+   "repo": "OussemaHarrabi/IndabaX26",
+   "path": ".github/workflows/ci.yml",
+   "sha": "17b5a699be8497a0cf931ad52d7eb773069cfb42",
+   "fork": false
+  },
+  {
+   "repo": "Coalescent-Emergence/.github",
+   "path": ".github/workflows/reusable-security.yml",
+   "sha": "0d2fcde5ff853a774608289aca92df93ac034c38",
+   "fork": false
+  },
+  {
+   "repo": "snavadav/InfoTripReact",
+   "path": ".github/workflows/ci.yml",
+   "sha": "672016e200f85ed8fd441e63659d65c9c5b3e45a",
+   "fork": false
+  },
+  {
+   "repo": "JHUB-AFRICA/arda-link-ai",
+   "path": ".github/workflows/monorepo-ci.yml",
+   "sha": "d4224463b1b90ecc4515dfda4575515d3b5d4843",
+   "fork": false
+  },
+  {
+   "repo": "gaurvit06/RSIACDP",
+   "path": ".github/workflows/ci.yml",
+   "sha": "bb38c9fa7cc3e05f32bb9a313bcbbe77d7ab3799",
+   "fork": false
+  },
+  {
+   "repo": "arookiecoder-ip/youtube-music-alexa-skill",
+   "path": ".github/workflows/alexa-regressions.yml",
+   "sha": "12a392fc7686d178d9725ec4c0eba6bd9523f4d2",
+   "fork": false
+  },
+  {
+   "repo": "sbairagi/RentSecureBE",
+   "path": ".github/workflows/sbom.yml",
+   "sha": "0b6e141f64684bad765893fc3fc22953475939fc",
+   "fork": false
+  },
+  {
+   "repo": "harvard-ea/inno-platform-ci",
+   "path": ".github/workflows/platform-ci.yml",
+   "sha": "cbc3d854a19201b804ddeed4147adbcfbf525229",
+   "fork": false
+  },
+  {
+   "repo": "Pratham-Onkar-Singh/Devops-Class",
+   "path": ".github/workflows/session17.yml",
+   "sha": "cca3bf836d6012ecd60cb807c2572e7490c650b6",
+   "fork": false
+  },
+  {
+   "repo": "Reena1912/Autonomous-Tech-Stack-Auditor",
+   "path": ".github/workflows/stack-audit.yml",
+   "sha": "6cd84509d1c5090a0556df6a97f66a27380d61a7",
+   "fork": false
+  },
+  {
+   "repo": "sidekick-labs/.github",
+   "path": ".github/workflows/reusable-weekly-maintenance.yml",
+   "sha": "47f2dfb3057bc4d41d9e1bb32943a3e928109b2c",
+   "fork": false
+  },
+  {
+   "repo": "yuyalun-allen/j2g-eval3",
+   "path": ".github/workflows/j2g-ShumzZzZz__devour__d57eb769-eval3-imp-repair-counterexample-after-h5.yml",
+   "sha": "61c3e46aeddaec4fc7be09dea874f236d1356a74",
+   "fork": false
+  },
+  {
+   "repo": "EMMC-ASBL/oteapi-plugin-template",
+   "path": ".github/workflows/ci_tests.yml",
+   "sha": "6425851103a3e0ecd4465004ea5fd7bd33cb972b",
+   "fork": false
+  },
+  {
+   "repo": "natharuc/datapyn",
+   "path": ".github/workflows/tests.yml",
+   "sha": "e1471d83bdc3af1db81a283ea604e13ddc24e011",
+   "fork": false
+  },
+  {
+   "repo": "chichi-lyman/agent-instinct",
+   "path": ".github/workflows/test.yml",
+   "sha": "c4559cbfbacb588339a2d4e60105ac3ae240df62",
+   "fork": false
+  },
+  {
+   "repo": "loqm/tarang",
+   "path": ".github/workflows/tests.yml",
+   "sha": "b9bcd4163366d4a62b38211d48535d91af953761",
+   "fork": false
+  },
+  {
+   "repo": "DrakonWolfDev/WolfLauncher",
+   "path": ".github/workflows/tests.yml",
+   "sha": "4e6ba3e4fd158caef101286dcf16808e669eb5fe",
+   "fork": false
+  }
+ ]
+}
