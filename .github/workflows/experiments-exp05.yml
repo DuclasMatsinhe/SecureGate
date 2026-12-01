@@ -108,6 +108,7 @@ jobs:
           fi
 
       - name: Check that no synthetic token is stored, then pack
+        id: guard
         if: always() && steps.harness.outputs.name != ''
         env:
           SHARD_NAME: ${{ steps.harness.outputs.name }}
@@ -115,13 +116,22 @@ jobs:
           set -euo pipefail
           d="shards/$SHARD_NAME"
           mkdir -p "$d" && cp "$RUNNER_TEMP/$SHARD_NAME.log" "$d/harness.log" || true
-          if grep -rEl 'ghp_[A-Za-z0-9]{36}|AKIA[A-Z0-9]{16}' "$d"; then echo "unredacted token found"; exit 1; fi
+          # AWS's two published documentation example keys appear in advisory texts that pip-audit
+          # reports; they are allowed. Anything else fails the job, and only its first 8 characters
+          # and the file are printed.
+          hits=$(grep -rhoE 'ghp_[A-Za-z0-9]{36}|AKIA[A-Z0-9]{16}' "$d" | grep -vxE 'AKIAIOSFODNN7EXAMPLE|AKIAI44QH8DHBEXAMPLE' | sort -u || true)
+          grep -rhoE 'AKIAIOSFODNN7EXAMPLE|AKIAI44QH8DHBEXAMPLE' "$d" | sort | uniq -c | sed 's/^/allowed documentation example key: /' || true
+          if [ -n "$hits" ]; then
+            echo "$hits" | cut -c1-8 | sed 's/$/... (unredacted token pattern)/'
+            grep -rlE "$(echo "$hits" | paste -sd'|')" "$d"
+            exit 1
+          fi
           for sub in runs recordings gate; do
             if [ -d "$d/$sub" ]; then tar -czf "$d/$sub.tar.gz" -C "$d" "$sub" && rm -rf "${d:?}/$sub"; fi
           done
 
-      - name: Upload shard
-        if: always() && steps.harness.outputs.name != ''
+      - name: Upload shard (only if the token check passed)
+        if: always() && steps.harness.outputs.name != '' && steps.guard.outcome == 'success'
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: exp05-shard-${{ steps.harness.outputs.name }}
