@@ -122,9 +122,10 @@ def mutate(text, op, rng):
         if not lists:
             return None
         p, lst = rng.choice(lists)
-        i = rng.randrange(len(lst))
+        n = len(lst)
+        i = rng.randrange(n)
         _get(data, p).pop(i)
-        return json.dumps(data), f"removed element {i} of {'/'.join(map(str, p)) or 'root'} ({len(lst)} elements)"
+        return json.dumps(data), f"removed element {i} of {'/'.join(map(str, p)) or 'root'} ({n} elements before)"
     if op == "empty_container":
         cont = [(p, v) for p, v in nodes if isinstance(v, (list, dict)) and v]
         if not cont:
