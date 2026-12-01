@@ -59,3 +59,16 @@ def test_dry_run_replays_one_recording_under_every_arm(tmp_path, monkeypatch):
                              capture_output=True, text=True, check=True).stdout
     assert "Replayed S3P verdict equals the live S3P verdict in 2/2 scans." in summary
     assert json.loads((tmp_path / "a" / "metrics.json").read_text())["runs"] == len(rows)
+
+
+def test_exp06_mutation_runs_on_recordings(tmp_path, monkeypatch):
+    """EXP-06 corrupts recorded reports and judges each corruption under S0-S3."""
+    test_dry_run_replays_one_recording_under_every_arm(tmp_path, monkeypatch)
+    script = ROOT / "SecureGate_Project" / "experiments" / "EXP-06-random-corruption" / "mutate.py"
+    out = tmp_path / "exp06"
+    subprocess.run([sys.executable, str(script), str(tmp_path / "out" / "recordings"), "--per-report", "5",
+                    "--out", str(out)], capture_output=True, text=True, check=True)
+    rows = list(csv.DictReader(open(out / "mutants.csv")))
+    assert len(rows) == 3 * 5 * 4  # three scanners, five mutants each, four arms
+    assert all(r["outcome"] in ("DETECTED", "ACCEPTED_SAME", "ACCEPTED_CHANGED") for r in rows)
+    assert not any(r["outcome"] == "DETECTED" for r in rows if r["arm"] == "S0")
