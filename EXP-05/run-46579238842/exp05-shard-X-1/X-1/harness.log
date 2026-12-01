@@ -1,0 +1,16 @@
+microblog            r1 S0  -> BLOCK      pip-audit:BLOCKING_FINDING
+microblog            r1 S1  -> BLOCK      pip-audit:BLOCKING_FINDING
+microblog            r1 S2  -> BLOCK      pip-audit:BLOCKING_FINDING
+microblog            r1 S3  -> BLOCK      pip-audit:BLOCKING_FINDING
+microblog            r1 S3P -> BLOCK      pip-audit:BLOCKING_FINDING
+microblog            r2 S0  -> BLOCK      pip-audit:BLOCKING_FINDING
+microblog            r2 S1  -> BLOCK      pip-audit:BLOCKING_FINDING
+microblog            r2 S2  -> BLOCK      pip-audit:BLOCKING_FINDING
+microblog            r2 S3  -> BLOCK      pip-audit:BLOCKING_FINDING
+microblog            r2 S3P -> BLOCK      pip-audit:BLOCKING_FINDING
+microblog            r3 S0  -> BLOCK      pip-audit:BLOCKING_FINDING
+microblog            r3 S1  -> BLOCK      pip-audit:BLOCKING_FINDING
+microblog            r3 S2  -> BLOCK      pip-audit:BLOCKING_FINDING
+microblog            r3 S3  -> BLOCK      pip-audit:BLOCKING_FINDING
+microblog            r3 S3P -> BLOCK      pip-audit:BLOCKING_FINDING
+15 rows written to shards/X-1

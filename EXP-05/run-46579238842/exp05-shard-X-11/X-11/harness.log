@@ -1,0 +1,16 @@
+git-webhook          r1 S0  -> BLOCK      gitleaks:BLOCKING_FINDING;pip-audit:BLOCKING_FINDING
+git-webhook          r1 S1  -> BLOCK      gitleaks:BLOCKING_FINDING;pip-audit:BLOCKING_FINDING
+git-webhook          r1 S2  -> BLOCK      gitleaks:BLOCKING_FINDING;pip-audit:BLOCKING_FINDING
+git-webhook          r1 S3  -> BLOCK      gitleaks:BLOCKING_FINDING;pip-audit:BLOCKING_FINDING
+git-webhook          r1 S3P -> INCOMPLETE gitleaks:BLOCKING_FINDING;pip-audit:BLOCKING_FINDING;semgrep:PARTIAL_COVERAGE
+git-webhook          r2 S0  -> BLOCK      gitleaks:BLOCKING_FINDING;pip-audit:BLOCKING_FINDING
+git-webhook          r2 S1  -> BLOCK      gitleaks:BLOCKING_FINDING;pip-audit:BLOCKING_FINDING
+git-webhook          r2 S2  -> BLOCK      gitleaks:BLOCKING_FINDING;pip-audit:BLOCKING_FINDING
+git-webhook          r2 S3  -> BLOCK      gitleaks:BLOCKING_FINDING;pip-audit:BLOCKING_FINDING
+git-webhook          r2 S3P -> INCOMPLETE gitleaks:BLOCKING_FINDING;pip-audit:BLOCKING_FINDING;semgrep:PARTIAL_COVERAGE
+git-webhook          r3 S0  -> BLOCK      gitleaks:BLOCKING_FINDING;pip-audit:BLOCKING_FINDING
+git-webhook          r3 S1  -> BLOCK      gitleaks:BLOCKING_FINDING;pip-audit:BLOCKING_FINDING
+git-webhook          r3 S2  -> BLOCK      gitleaks:BLOCKING_FINDING;pip-audit:BLOCKING_FINDING
+git-webhook          r3 S3  -> BLOCK      gitleaks:BLOCKING_FINDING;pip-audit:BLOCKING_FINDING
+git-webhook          r3 S3P -> INCOMPLETE gitleaks:BLOCKING_FINDING;pip-audit:BLOCKING_FINDING;semgrep:PARTIAL_COVERAGE
+15 rows written to shards/X-11

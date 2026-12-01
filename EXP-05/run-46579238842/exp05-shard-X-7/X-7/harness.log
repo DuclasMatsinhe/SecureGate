@@ -1,0 +1,16 @@
+nyaa                 r1 S0  -> BLOCK      gitleaks:BLOCKING_FINDING;pip-audit:BLOCKING_FINDING
+nyaa                 r1 S1  -> BLOCK      gitleaks:BLOCKING_FINDING;pip-audit:BLOCKING_FINDING
+nyaa                 r1 S2  -> BLOCK      gitleaks:BLOCKING_FINDING;pip-audit:BLOCKING_FINDING
+nyaa                 r1 S3  -> BLOCK      gitleaks:BLOCKING_FINDING;pip-audit:BLOCKING_FINDING
+nyaa                 r1 S3P -> BLOCK      gitleaks:BLOCKING_FINDING;pip-audit:BLOCKING_FINDING
+nyaa                 r2 S0  -> BLOCK      gitleaks:BLOCKING_FINDING;pip-audit:BLOCKING_FINDING
+nyaa                 r2 S1  -> BLOCK      gitleaks:BLOCKING_FINDING;pip-audit:BLOCKING_FINDING
+nyaa                 r2 S2  -> BLOCK      gitleaks:BLOCKING_FINDING;pip-audit:BLOCKING_FINDING
+nyaa                 r2 S3  -> BLOCK      gitleaks:BLOCKING_FINDING;pip-audit:BLOCKING_FINDING
+nyaa                 r2 S3P -> BLOCK      gitleaks:BLOCKING_FINDING;pip-audit:BLOCKING_FINDING
+nyaa                 r3 S0  -> BLOCK      gitleaks:BLOCKING_FINDING;pip-audit:BLOCKING_FINDING
+nyaa                 r3 S1  -> BLOCK      gitleaks:BLOCKING_FINDING;pip-audit:BLOCKING_FINDING
+nyaa                 r3 S2  -> BLOCK      gitleaks:BLOCKING_FINDING;pip-audit:BLOCKING_FINDING
+nyaa                 r3 S3  -> BLOCK      gitleaks:BLOCKING_FINDING;pip-audit:BLOCKING_FINDING
+nyaa                 r3 S3P -> BLOCK      gitleaks:BLOCKING_FINDING;pip-audit:BLOCKING_FINDING
+15 rows written to shards/X-7

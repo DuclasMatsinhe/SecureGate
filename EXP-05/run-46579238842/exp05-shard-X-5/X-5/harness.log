@@ -1,0 +1,16 @@
+discover-flask       r1 S0  -> BLOCK      pip-audit:BLOCKING_FINDING
+discover-flask       r1 S1  -> BLOCK      pip-audit:BLOCKING_FINDING
+discover-flask       r1 S2  -> BLOCK      pip-audit:BLOCKING_FINDING
+discover-flask       r1 S3  -> BLOCK      pip-audit:BLOCKING_FINDING
+discover-flask       r1 S3P -> INCOMPLETE pip-audit:BLOCKING_FINDING;semgrep:PARTIAL_COVERAGE
+discover-flask       r2 S0  -> BLOCK      pip-audit:BLOCKING_FINDING
+discover-flask       r2 S1  -> BLOCK      pip-audit:BLOCKING_FINDING
+discover-flask       r2 S2  -> BLOCK      pip-audit:BLOCKING_FINDING
+discover-flask       r2 S3  -> BLOCK      pip-audit:BLOCKING_FINDING
+discover-flask       r2 S3P -> INCOMPLETE pip-audit:BLOCKING_FINDING;semgrep:PARTIAL_COVERAGE
+discover-flask       r3 S0  -> BLOCK      pip-audit:BLOCKING_FINDING
+discover-flask       r3 S1  -> BLOCK      pip-audit:BLOCKING_FINDING
+discover-flask       r3 S2  -> BLOCK      pip-audit:BLOCKING_FINDING
+discover-flask       r3 S3  -> BLOCK      pip-audit:BLOCKING_FINDING
+discover-flask       r3 S3P -> INCOMPLETE pip-audit:BLOCKING_FINDING;semgrep:PARTIAL_COVERAGE
+15 rows written to shards/X-5

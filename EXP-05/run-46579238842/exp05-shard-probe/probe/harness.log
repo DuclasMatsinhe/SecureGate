@@ -1,0 +1,149 @@
+{
+  "probe_rules": {
+    "exit_code": 0,
+    "errors_total": 0,
+    "files": {
+      "py3_eval.py": {
+        "in_paths_scanned": true,
+        "findings": [
+          "probe-eval"
+        ],
+        "errors": [],
+        "skipped": []
+      },
+      "py2_print_eval.py": {
+        "in_paths_scanned": true,
+        "findings": [
+          "probe-eval"
+        ],
+        "errors": [],
+        "skipped": []
+      },
+      "py2_except_eval.py": {
+        "in_paths_scanned": true,
+        "findings": [
+          "probe-eval"
+        ],
+        "errors": [],
+        "skipped": []
+      },
+      "py2_exec_eval.py": {
+        "in_paths_scanned": true,
+        "findings": [
+          "probe-eval"
+        ],
+        "errors": [],
+        "skipped": []
+      },
+      "py2_backticks_eval.py": {
+        "in_paths_scanned": true,
+        "findings": [
+          "probe-eval"
+        ],
+        "errors": [],
+        "skipped": []
+      }
+    },
+    "gate_S3": {
+      "verdict": "BLOCK",
+      "semgrep": {
+        "category": "VALID",
+        "findings": 5,
+        "coverage": {
+          "files_scanned": 5,
+          "files_skipped": 0,
+          "files_failed": 0,
+          "errors": 0
+        },
+        "problems": []
+      }
+    },
+    "gate_S3P": {
+      "verdict": "INCOMPLETE",
+      "semgrep": {
+        "category": "PARTIAL_COVERAGE",
+        "findings": 5,
+        "coverage": {
+          "files_scanned": 5,
+          "files_skipped": 0,
+          "files_failed": 0,
+          "errors": 0,
+          "python_files_parse_checked": 5,
+          "python_files_unparsable": 4
+        },
+        "problems": [
+          "4 Python file(s) listed by Semgrep as scanned cannot be parsed (py2_backticks_eval.py, py2_except_eval.py, py2_exec_eval.py, py2_print_eval.py); Semgrep reported no error, so their analysis may be incomplete"
+        ]
+      }
+    }
+  },
+  "p_python": {
+    "exit_code": 0,
+    "errors_total": 0,
+    "files": {
+      "py3_eval.py": {
+        "in_paths_scanned": true,
+        "findings": [],
+        "errors": [],
+        "skipped": []
+      },
+      "py2_print_eval.py": {
+        "in_paths_scanned": true,
+        "findings": [],
+        "errors": [],
+        "skipped": []
+      },
+      "py2_except_eval.py": {
+        "in_paths_scanned": true,
+        "findings": [],
+        "errors": [],
+        "skipped": []
+      },
+      "py2_exec_eval.py": {
+        "in_paths_scanned": true,
+        "findings": [],
+        "errors": [],
+        "skipped": []
+      },
+      "py2_backticks_eval.py": {
+        "in_paths_scanned": true,
+        "findings": [],
+        "errors": [],
+        "skipped": []
+      }
+    },
+    "gate_S3": {
+      "verdict": "PASS",
+      "semgrep": {
+        "category": "VALID",
+        "findings": 0,
+        "coverage": {
+          "files_scanned": 5,
+          "files_skipped": 0,
+          "files_failed": 0,
+          "errors": 0
+        },
+        "problems": []
+      }
+    },
+    "gate_S3P": {
+      "verdict": "INCOMPLETE",
+      "semgrep": {
+        "category": "PARTIAL_COVERAGE",
+        "findings": 0,
+        "coverage": {
+          "files_scanned": 5,
+          "files_skipped": 0,
+          "files_failed": 0,
+          "errors": 0,
+          "python_files_parse_checked": 5,
+          "python_files_unparsable": 4
+        },
+        "problems": [
+          "4 Python file(s) listed by Semgrep as scanned cannot be parsed (py2_backticks_eval.py, py2_except_eval.py, py2_exec_eval.py, py2_print_eval.py); Semgrep reported no error, so their analysis may be incomplete"
+        ]
+      }
+    }
+  },
+  "semgrep_version": "1.180.0"
+}

@@ -1,0 +1,16 @@
+cookiecutter-flask   r1 S0  -> PASS       
+cookiecutter-flask   r1 S1  -> PASS       
+cookiecutter-flask   r1 S2  -> BLOCK      semgrep:PARTIAL_COVERAGE
+cookiecutter-flask   r1 S3  -> INCOMPLETE semgrep:PARTIAL_COVERAGE
+cookiecutter-flask   r1 S3P -> INCOMPLETE semgrep:PARTIAL_COVERAGE
+cookiecutter-flask   r2 S0  -> PASS       
+cookiecutter-flask   r2 S1  -> PASS       
+cookiecutter-flask   r2 S2  -> BLOCK      semgrep:PARTIAL_COVERAGE
+cookiecutter-flask   r2 S3  -> INCOMPLETE semgrep:PARTIAL_COVERAGE
+cookiecutter-flask   r2 S3P -> INCOMPLETE semgrep:PARTIAL_COVERAGE
+cookiecutter-flask   r3 S0  -> PASS       
+cookiecutter-flask   r3 S1  -> PASS       
+cookiecutter-flask   r3 S2  -> BLOCK      semgrep:PARTIAL_COVERAGE
+cookiecutter-flask   r3 S3  -> INCOMPLETE semgrep:PARTIAL_COVERAGE
+cookiecutter-flask   r3 S3P -> INCOMPLETE semgrep:PARTIAL_COVERAGE
+15 rows written to shards/X-6
