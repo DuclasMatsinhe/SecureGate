@@ -1,0 +1,1 @@
+{"exit": 0, "stdout": "", "stderr": "\u001b[90m4:50AM\u001b[0m \u001b[32mINF\u001b[0m \u001b[1m1 commits scanned.\u001b[0m\n\u001b[90m4:50AM\u001b[0m \u001b[32mINF\u001b[0m \u001b[1mscanned ~19654633 bytes (19.65 MB) in 1.74s\u001b[0m\n\u001b[90m4:50AM\u001b[0m \u001b[32mINF\u001b[0m \u001b[1mno leaks found\u001b[0m\n", "report": "[]\n"}

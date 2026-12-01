@@ -1,0 +1,16 @@
+traefik-manager      r1 S0  -> BLOCK      gitleaks:BLOCKING_FINDING
+traefik-manager      r1 S1  -> BLOCK      gitleaks:BLOCKING_FINDING
+traefik-manager      r1 S2  -> BLOCK      gitleaks:BLOCKING_FINDING;semgrep:PARTIAL_COVERAGE
+traefik-manager      r1 S3  -> INCOMPLETE gitleaks:BLOCKING_FINDING;semgrep:PARTIAL_COVERAGE
+traefik-manager      r1 S3P -> INCOMPLETE gitleaks:BLOCKING_FINDING;semgrep:PARTIAL_COVERAGE
+traefik-manager      r2 S0  -> BLOCK      gitleaks:BLOCKING_FINDING
+traefik-manager      r2 S1  -> BLOCK      gitleaks:BLOCKING_FINDING
+traefik-manager      r2 S2  -> BLOCK      gitleaks:BLOCKING_FINDING;semgrep:PARTIAL_COVERAGE
+traefik-manager      r2 S3  -> INCOMPLETE gitleaks:BLOCKING_FINDING;semgrep:PARTIAL_COVERAGE
+traefik-manager      r2 S3P -> INCOMPLETE gitleaks:BLOCKING_FINDING;semgrep:PARTIAL_COVERAGE
+traefik-manager      r3 S0  -> BLOCK      gitleaks:BLOCKING_FINDING
+traefik-manager      r3 S1  -> BLOCK      gitleaks:BLOCKING_FINDING
+traefik-manager      r3 S2  -> BLOCK      gitleaks:BLOCKING_FINDING;semgrep:PARTIAL_COVERAGE
+traefik-manager      r3 S3  -> INCOMPLETE gitleaks:BLOCKING_FINDING;semgrep:PARTIAL_COVERAGE
+traefik-manager      r3 S3P -> INCOMPLETE gitleaks:BLOCKING_FINDING;semgrep:PARTIAL_COVERAGE
+15 rows written to shards/X-9

@@ -1,0 +1,3625 @@
+{
+  "schema_version": "1.2",
+  "run_id": "3bc6792c-7812-4119-b0b2-f25f4528e61e",
+  "engine": {
+    "name": "securegate",
+    "version": "2.0.0.dev1"
+  },
+  "started_at": "2026-12-01T04:50:21+00:00",
+  "finished_at": "2026-12-01T04:50:21+00:00",
+  "duration_s": 0.002,
+  "timings": {
+    "scanning_s": 0.002,
+    "scanner_execution_s": 0.0,
+    "evidence_validation_s": 0.00103,
+    "decision_s": 0.000216
+  },
+  "target": {
+    "name": "flask-by-example",
+    "commit": "532c0ea8ed6fc8add43dd5ad74daa98065f723aa"
+  },
+  "policy": {
+    "source": "inline",
+    "sha256": "9283b4d187e893fe9cd1ae2f62a8baf795876850416bdd2a65b6b92f4bd88fa8",
+    "version": "EXP-05 v1",
+    "strategy": "S3",
+    "on_incomplete": "block",
+    "required_scanners": [
+      "semgrep",
+      "pip-audit",
+      "gitleaks"
+    ],
+    "thresholds": {
+      "default": "HIGH"
+    }
+  },
+  "scanners": [
+    {
+      "scanner": "semgrep",
+      "required": true,
+      "version": "semgrep replayed (EXP-00 recordings)",
+      "config": "~/work/SecureGate/SecureGate/rules/p_python.yml",
+      "rule_sources": [
+        {
+          "kind": "rules_file",
+          "id": "p_python.yml",
+          "sha256": "de5bc79d074c3b4146338a0bf95830406f169bd91ac590a2f1ef111f162e23f5"
+        }
+      ],
+      "checks_applied": [
+        "execution",
+        "exit_code",
+        "presence",
+        "json",
+        "schema",
+        "consistency",
+        "coverage"
+      ],
+      "evidence_status": "VALID",
+      "category": null,
+      "problems": [],
+      "coverage": {
+        "files_scanned": 8,
+        "files_skipped": 0,
+        "files_failed": 0,
+        "errors": 0
+      },
+      "exit_indicates_findings": false,
+      "findings_count": 1,
+      "validation_s": 0.000105,
+      "execution": {
+        "command": [
+          "~/work/_temp/bin/semgrep",
+          "--config",
+          "~/work/SecureGate/SecureGate/rules/p_python.yml",
+          "--json",
+          "--metrics=off",
+          "--disable-version-check",
+          "."
+        ],
+        "started_at": "2026-12-01T04:50:21+00:00",
+        "duration_s": 0.0,
+        "exit_code": 0,
+        "launch_error": null,
+        "launch_detail": null,
+        "stdout_bytes": 3136,
+        "stderr_tail": "               \n               \n\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n\u2502 Scan Status \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n  Scanning 41 files tracked by git with 151 Code rules:\n  Scanning 8 files with 151 python rules.\n                \n                \n\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n\u2502 Scan Summary \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\u2705 Scan completed successfully.\n \u2022 Findings: 1 (1 blocking)\n \u2022 Rules run: 151\n \u2022 Targets scanned: 8\n \u2022 Parsed lines: ~100.0%\n \u2022 Scan skipped: \n   \u25e6 Files larger than  files 1.0 MB: 19\n \u2022 Scan was limited to files tracked by git\n \u2022 For a detailed list of skipped files and lines, run semgrep with the --verbose flag\nRan 151 rules on 8 files: 1 finding.\n"
+      }
+    },
+    {
+      "scanner": "pip-audit",
+      "required": true,
+      "version": "pip-audit replayed (EXP-00 recordings)",
+      "config": "requirements=requirements.txt",
+      "rule_sources": [
+        {
+          "kind": "requirements_file",
+          "id": "requirements.txt",
+          "sha256": "3a9ced6b74249f190eee2532faff04e7b0fe73ce78762c4d25666a3349aa960d"
+        },
+        {
+          "kind": "vulnerability_service",
+          "id": "pypi (default)"
+        }
+      ],
+      "checks_applied": [
+        "execution",
+        "exit_code",
+        "presence",
+        "json",
+        "schema",
+        "consistency",
+        "coverage"
+      ],
+      "evidence_status": "VALID",
+      "category": null,
+      "problems": [],
+      "coverage": {
+        "dependencies": 27,
+        "audited": 27,
+        "skipped": 0
+      },
+      "exit_indicates_findings": true,
+      "findings_count": 189,
+      "validation_s": 0.000887,
+      "execution": {
+        "command": [
+          "~/work/_temp/bin/pip-audit",
+          "-r",
+          "requirements.txt",
+          "--format",
+          "json",
+          "--no-deps",
+          "--disable-pip"
+        ],
+        "started_at": "2026-12-01T04:50:21+00:00",
+        "duration_s": 0.0,
+        "exit_code": 1,
+        "launch_error": null,
+        "launch_detail": null,
+        "stdout_bytes": 433366,
+        "stderr_tail": "WARNING:pip_audit._cli:--no-deps is supported, but users are encouraged to fully hash their pinned dependencies\nWARNING:pip_audit._cli:Consider using a tool like `pip-compile`: https://pip-tools.readthedocs.io/en/latest/#using-hashes\nFound 189 known vulnerabilities in 11 packages\n"
+      }
+    },
+    {
+      "scanner": "gitleaks",
+      "required": true,
+      "version": "gitleaks replayed (EXP-00 recordings)",
+      "config": "default rules",
+      "rule_sources": [
+        {
+          "kind": "builtin",
+          "id": "gitleaks default rules (identified by the Gitleaks version)"
+        }
+      ],
+      "checks_applied": [
+        "execution",
+        "exit_code",
+        "presence",
+        "json",
+        "schema",
+        "consistency",
+        "coverage"
+      ],
+      "evidence_status": "VALID",
+      "category": null,
+      "problems": [],
+      "coverage": {
+        "findings": 0,
+        "commits_scanned": 1
+      },
+      "exit_indicates_findings": false,
+      "findings_count": 0,
+      "validation_s": 3.7e-05,
+      "execution": {
+        "command": [
+          "~/work/_temp/bin/gitleaks",
+          "detect",
+          "--source",
+          ".",
+          "--report-format",
+          "json",
+          "--report-path",
+          "~/work/SecureGate/SecureGate/shards/X-4/runs/flask-by-example/r2-S3/raw/3bc6792c-7812-4119-b0b2-f25f4528e61e/raw/gitleaks-report.json",
+          "--no-banner",
+          "--redact",
+          "--exit-code",
+          "3"
+        ],
+        "started_at": "2026-12-01T04:50:21+00:00",
+        "duration_s": 0.0,
+        "exit_code": 0,
+        "launch_error": null,
+        "launch_detail": null,
+        "stdout_bytes": 0,
+        "stderr_tail": "\u001b[90m4:50AM\u001b[0m \u001b[32mINF\u001b[0m \u001b[1m1 commits scanned.\u001b[0m\n\u001b[90m4:50AM\u001b[0m \u001b[32mINF\u001b[0m \u001b[1mscanned ~19654633 bytes (19.65 MB) in 1.76s\u001b[0m\n\u001b[90m4:50AM\u001b[0m \u001b[32mINF\u001b[0m \u001b[1mno leaks found\u001b[0m\n"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "tool": "Semgrep",
+      "severity": "MEDIUM",
+      "raw_severity": "MEDIUM",
+      "severity_mapped": false,
+      "title": "home.runner.work.SecureGate.SecureGate.rules.python.flask.security.injection.tainted-url-host.tainted-url-host",
+      "file": "app.py",
+      "line": 83,
+      "rule_id": "home.runner.work.SecureGate.SecureGate.rules.python.flask.security.injection.tainted-url-host.tainted-url-host",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2022-42986",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2022-42986",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2022-42986",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2022-42986",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2023-135",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2023-135",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2023-135",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2023-135",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2024-230",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2024-230",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-4320",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-4320",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-4320",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-4320",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2023-62",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2023-62",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2023-62",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2023-62",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-2151",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-2151",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-2151",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-2151",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-1434",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-1434",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-1433",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-1433",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-1434",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-1434",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-1433",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-1433",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2024-60",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2024-60",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2024-60",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2024-60",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-215",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-215",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-215",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-215",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2021-66",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2021-66",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2021-66",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2021-66",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-1473",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-1473",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-1474",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-1474",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-1475",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-1475",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-1471",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-1471",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-1473",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-1473",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-1471",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-1471",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-1474",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-1474",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-1475",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-1475",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2022-260",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2022-260",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2022-260",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2022-260",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-2617",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-2617",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-2617",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-2617",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2021-859",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2021-859",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2021-356",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2021-356",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2022-5",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2022-5",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2021-859",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2021-859",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2022-5",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2022-5",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2021-356",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2021-356",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2024-167",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2024-167",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2024-167",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2024-167",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-96",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-96",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3724",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3724",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-2235",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-2235",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-2236",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-2236",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-97",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-97",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-98",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-98",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-98",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-98",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-97",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-97",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-96",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-96",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-99",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-99",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-597",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-597",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-2085",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-2085",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-2236",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-2236",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-2237",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-2237",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-2235",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-2235",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3583",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3583",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3582",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3582",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3584",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3584",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3583",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3583",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3582",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3582",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3584",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3584",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3657",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3657",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3657",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3657",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-597",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-597",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3723",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3723",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3724",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3724",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3722",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3722",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3728",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3728",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3734",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3734",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3736",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3736",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3739",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3739",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3738",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3738",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3735",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3735",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3737",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3737",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3732",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3732",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3730",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3730",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3741",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3741",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3740",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3740",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3733",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3733",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3731",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3731",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3729",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3729",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3749",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3749",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3748",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3748",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3750",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3750",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3751",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3751",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3749",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3749",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3752",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3752",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3741",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3741",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3739",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3739",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3738",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3738",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3740",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3740",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3723",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3723",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3722",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3722",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3732",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3732",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3729",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3729",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3730",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3730",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3728",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3728",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3733",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3733",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3748",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3748",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3734",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3734",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3737",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3737",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3735",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3735",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3736",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3736",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3752",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3752",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3750",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3750",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3751",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3751",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3868",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3868",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3871",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3871",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3870",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3870",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3869",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3869",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3955",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3955",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3954",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3954",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-4318",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-4318",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "CVE-2026-126303",
+      "file": null,
+      "line": null,
+      "rule_id": "CVE-2026-126303",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "CVE-2026-126300",
+      "file": null,
+      "line": null,
+      "rule_id": "CVE-2026-126300",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "CVE-2026-126298",
+      "file": null,
+      "line": null,
+      "rule_id": "CVE-2026-126298",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "CVE-2026-126299",
+      "file": null,
+      "line": null,
+      "rule_id": "CVE-2026-126299",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "CVE-2026-126297",
+      "file": null,
+      "line": null,
+      "rule_id": "CVE-2026-126297",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "CVE-2026-126296",
+      "file": null,
+      "line": null,
+      "rule_id": "CVE-2026-126296",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "CVE-2026-128134",
+      "file": null,
+      "line": null,
+      "rule_id": "CVE-2026-128134",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "CVE-2026-129231",
+      "file": null,
+      "line": null,
+      "rule_id": "CVE-2026-129231",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "CVE-2026-129222",
+      "file": null,
+      "line": null,
+      "rule_id": "CVE-2026-129222",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "CVE-2026-129227",
+      "file": null,
+      "line": null,
+      "rule_id": "CVE-2026-129227",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "CVE-2026-129230",
+      "file": null,
+      "line": null,
+      "rule_id": "CVE-2026-129230",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "CVE-2026-129221",
+      "file": null,
+      "line": null,
+      "rule_id": "CVE-2026-129221",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "CVE-2026-129232",
+      "file": null,
+      "line": null,
+      "rule_id": "CVE-2026-129232",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "CVE-2026-129224",
+      "file": null,
+      "line": null,
+      "rule_id": "CVE-2026-129224",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "CVE-2026-129234",
+      "file": null,
+      "line": null,
+      "rule_id": "CVE-2026-129234",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "CVE-2026-129223",
+      "file": null,
+      "line": null,
+      "rule_id": "CVE-2026-129223",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "CVE-2026-129226",
+      "file": null,
+      "line": null,
+      "rule_id": "CVE-2026-129226",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "CVE-2026-129225",
+      "file": null,
+      "line": null,
+      "rule_id": "CVE-2026-129225",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "CVE-2026-129228",
+      "file": null,
+      "line": null,
+      "rule_id": "CVE-2026-129228",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2023-74",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2023-74",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2023-74",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2023-74",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-1873",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-1873",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-1872",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-1872",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-2275",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-2275",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-1873",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-1873",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-1872",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-1872",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-2275",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-2275",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3072",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3072",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3071",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3071",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3072",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3072",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-3071",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-3071",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-4170",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-4170",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-4171",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-4171",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "CVE-2026-126192",
+      "file": null,
+      "line": null,
+      "rule_id": "CVE-2026-126192",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "CVE-2026-126190",
+      "file": null,
+      "line": null,
+      "rule_id": "CVE-2026-126190",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "CVE-2026-126193",
+      "file": null,
+      "line": null,
+      "rule_id": "CVE-2026-126193",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "CVE-2026-126191",
+      "file": null,
+      "line": null,
+      "rule_id": "CVE-2026-126191",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2021-108",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2021-108",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2020-148",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2020-148",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2020-148",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2020-148",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2021-108",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2021-108",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-1995",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-1995",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2023-192",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2023-192",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2023-192",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2023-192",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2023-212",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2023-212",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2023-212",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2023-212",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-1999",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-1999",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-1998",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-1998",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-1994",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-1994",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-1996",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-1996",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-141",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-141",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-141",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-141",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-1999",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-1999",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-1998",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-1998",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-1995",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-1995",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-1994",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-1994",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-1996",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-1996",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-4177",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-4177",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2022-203",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2022-203",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2023-57",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2023-57",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2023-58",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2023-58",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2023-58",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2023-58",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2023-57",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2023-57",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2023-221",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2023-221",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-2043",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-2043",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-2045",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-2045",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-2046",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-2046",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-2044",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-2044",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-2320",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-2320",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-2045",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-2045",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-2046",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-2046",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-2044",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-2044",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-2043",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-2043",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-2320",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-2320",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    },
+    {
+      "tool": "pip-audit",
+      "severity": "HIGH",
+      "raw_severity": "HIGH",
+      "severity_mapped": false,
+      "title": "PYSEC-2026-4312",
+      "file": null,
+      "line": null,
+      "rule_id": "PYSEC-2026-4312",
+      "from_incomplete_evidence": false,
+      "suppressed": false,
+      "suppression_reason": null
+    }
+  ],
+  "verdict": {
+    "verdict": "BLOCK",
+    "exit_code": 1,
+    "strategy": "S3",
+    "reasons": [
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: CVE-2026-126190 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: CVE-2026-126191 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: CVE-2026-126192 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: CVE-2026-126193 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: CVE-2026-126296 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: CVE-2026-126297 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: CVE-2026-126298 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: CVE-2026-126299 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: CVE-2026-126300 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: CVE-2026-126303 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: CVE-2026-128134 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: CVE-2026-129221 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: CVE-2026-129222 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: CVE-2026-129223 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: CVE-2026-129224 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: CVE-2026-129225 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: CVE-2026-129226 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: CVE-2026-129227 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: CVE-2026-129228 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: CVE-2026-129230 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: CVE-2026-129231 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: CVE-2026-129232 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: CVE-2026-129234 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2020-148 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2020-148 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2021-108 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2021-108 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2021-356 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2021-356 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2021-66 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2021-66 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2021-859 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2021-859 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2022-203 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2022-260 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2022-260 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2022-42986 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2022-42986 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2022-5 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2022-5 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2023-135 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2023-135 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2023-192 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2023-192 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2023-212 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2023-212 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2023-221 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2023-57 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2023-57 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2023-58 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2023-58 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2023-62 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2023-62 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2023-74 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2023-74 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2024-167 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2024-167 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2024-230 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2024-60 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2024-60 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-141 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-141 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-1433 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-1433 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-1434 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-1434 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-1471 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-1471 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-1473 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-1473 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-1474 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-1474 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-1475 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-1475 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-1872 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-1872 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-1873 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-1873 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-1994 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-1994 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-1995 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-1995 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-1996 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-1996 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-1998 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-1998 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-1999 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-1999 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-2043 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-2043 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-2044 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-2044 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-2045 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-2045 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-2046 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-2046 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-2085 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-215 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-215 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-2151 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-2151 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-2235 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-2235 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-2236 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-2236 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-2237 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-2275 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-2275 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-2320 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-2320 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-2617 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-2617 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3071 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3071 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3072 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3072 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3582 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3582 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3583 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3583 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3584 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3584 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3657 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3657 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3722 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3722 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3723 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3723 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3724 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3724 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3728 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3728 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3729 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3729 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3730 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3730 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3731 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3732 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3732 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3733 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3733 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3734 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3734 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3735 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3735 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3736 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3736 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3737 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3737 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3738 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3738 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3739 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3739 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3740 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3740 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3741 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3741 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3748 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3748 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3749 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3749 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3750 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3750 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3751 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3751 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3752 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3752 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3868 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3869 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3870 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3871 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3954 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-3955 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-4170 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-4171 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-4177 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-4312 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-4318 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-4320 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-4320 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-597 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-597 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-96 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-96 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-97 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-97 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-98 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-98 (dependency)"
+      },
+      {
+        "code": "BLOCKING_FINDING",
+        "scanner": "pip-audit",
+        "message": "pip-audit HIGH: PYSEC-2026-99 (dependency)"
+      }
+    ],
+    "notes": [],
+    "blocking_findings": 189
+  }
+}

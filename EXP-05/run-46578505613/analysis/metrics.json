@@ -1,0 +1,387 @@
+{
+  "runs": 195,
+  "replay_matches_live": [
+    39,
+    39
+  ],
+  "arms": {
+    "S0": {
+      "modal": {
+        "BLOCK": 12,
+        "PASS": 1
+      },
+      "runs": {
+        "BLOCK": 36,
+        "PASS": 3
+      },
+      "stable": [
+        13,
+        13
+      ],
+      "per_project": {
+        "microblog": "BLOCK",
+        "flask-jwt-extended": "BLOCK",
+        "git-webhook": "BLOCK",
+        "rq-dashboard": "BLOCK",
+        "flask-oauthlib": "BLOCK",
+        "microblog-api": "BLOCK",
+        "flasky": "BLOCK",
+        "flask-by-example": "BLOCK",
+        "discover-flask": "BLOCK",
+        "cookiecutter-flask": "PASS",
+        "nyaa": "BLOCK",
+        "flask-ask": "BLOCK",
+        "traefik-manager": "BLOCK"
+      }
+    },
+    "S1": {
+      "modal": {
+        "BLOCK": 12,
+        "PASS": 1
+      },
+      "runs": {
+        "BLOCK": 36,
+        "PASS": 3
+      },
+      "stable": [
+        13,
+        13
+      ],
+      "per_project": {
+        "microblog": "BLOCK",
+        "flask-jwt-extended": "BLOCK",
+        "git-webhook": "BLOCK",
+        "rq-dashboard": "BLOCK",
+        "flask-oauthlib": "BLOCK",
+        "microblog-api": "BLOCK",
+        "flasky": "BLOCK",
+        "flask-by-example": "BLOCK",
+        "discover-flask": "BLOCK",
+        "cookiecutter-flask": "PASS",
+        "nyaa": "BLOCK",
+        "flask-ask": "BLOCK",
+        "traefik-manager": "BLOCK"
+      }
+    },
+    "S2": {
+      "modal": {
+        "BLOCK": 13
+      },
+      "runs": {
+        "BLOCK": 39
+      },
+      "stable": [
+        13,
+        13
+      ],
+      "per_project": {
+        "microblog": "BLOCK",
+        "flask-jwt-extended": "BLOCK",
+        "git-webhook": "BLOCK",
+        "rq-dashboard": "BLOCK",
+        "flask-oauthlib": "BLOCK",
+        "microblog-api": "BLOCK",
+        "flasky": "BLOCK",
+        "flask-by-example": "BLOCK",
+        "discover-flask": "BLOCK",
+        "cookiecutter-flask": "BLOCK",
+        "nyaa": "BLOCK",
+        "flask-ask": "BLOCK",
+        "traefik-manager": "BLOCK"
+      }
+    },
+    "S3": {
+      "modal": {
+        "BLOCK": 10,
+        "INCOMPLETE": 3
+      },
+      "runs": {
+        "BLOCK": 30,
+        "INCOMPLETE": 9
+      },
+      "stable": [
+        13,
+        13
+      ],
+      "per_project": {
+        "microblog": "BLOCK",
+        "flask-jwt-extended": "BLOCK",
+        "git-webhook": "BLOCK",
+        "rq-dashboard": "BLOCK",
+        "flask-oauthlib": "BLOCK",
+        "microblog-api": "BLOCK",
+        "flasky": "INCOMPLETE",
+        "flask-by-example": "BLOCK",
+        "discover-flask": "BLOCK",
+        "cookiecutter-flask": "INCOMPLETE",
+        "nyaa": "BLOCK",
+        "flask-ask": "BLOCK",
+        "traefik-manager": "INCOMPLETE"
+      }
+    },
+    "S3P": {
+      "modal": {
+        "BLOCK": 7,
+        "INCOMPLETE": 6
+      },
+      "runs": {
+        "BLOCK": 21,
+        "INCOMPLETE": 18
+      },
+      "stable": [
+        13,
+        13
+      ],
+      "per_project": {
+        "microblog": "BLOCK",
+        "flask-jwt-extended": "BLOCK",
+        "git-webhook": "INCOMPLETE",
+        "rq-dashboard": "INCOMPLETE",
+        "flask-oauthlib": "BLOCK",
+        "microblog-api": "BLOCK",
+        "flasky": "INCOMPLETE",
+        "flask-by-example": "BLOCK",
+        "discover-flask": "INCOMPLETE",
+        "cookiecutter-flask": "INCOMPLETE",
+        "nyaa": "BLOCK",
+        "flask-ask": "BLOCK",
+        "traefik-manager": "INCOMPLETE"
+      }
+    }
+  },
+  "alarms_first_rep": [
+    [
+      "git-webhook",
+      "S3P",
+      "semgrep",
+      "PARTIAL_COVERAGE",
+      "1 Python file(s) listed by Semgrep as scanned cannot be parsed (manage.py); Semgrep reported no error, so their analysis may be incomplete"
+    ],
+    [
+      "rq-dashboard",
+      "S3P",
+      "semgrep",
+      "PARTIAL_COVERAGE",
+      "1 Python file(s) listed by Semgrep as scanned cannot be parsed (fabfile.py); Semgrep reported no error, so their analysis may be incomplete"
+    ],
+    [
+      "flasky",
+      "S2",
+      "pip-audit",
+      "NO_COVERAGE",
+      "pip-audit audited no dependencies"
+    ],
+    [
+      "flasky",
+      "S3",
+      "pip-audit",
+      "NO_COVERAGE",
+      "pip-audit audited no dependencies"
+    ],
+    [
+      "flasky",
+      "S3P",
+      "pip-audit",
+      "NO_COVERAGE",
+      "pip-audit audited no dependencies"
+    ],
+    [
+      "discover-flask",
+      "S3P",
+      "semgrep",
+      "PARTIAL_COVERAGE",
+      "1 Python file(s) listed by Semgrep as scanned cannot be parsed (manage.py); Semgrep reported no error, so their analysis may be incomplete"
+    ],
+    [
+      "cookiecutter-flask",
+      "S2",
+      "semgrep",
+      "PARTIAL_COVERAGE",
+      "Semgrep reported 5 error(s) during the scan (['PartialParsing', [{'path': '{{cookiecutter.app_name}}/autoapp.py', 'start': {'line': 3, 'col': 1, 'offset': 0}, 'end': {'line': 3, 'col': 35, 'offset': 34}}]], ['PartialParsing', [{'path': '{{c"
+    ],
+    [
+      "cookiecutter-flask",
+      "S3",
+      "semgrep",
+      "PARTIAL_COVERAGE",
+      "Semgrep reported 5 error(s) during the scan (['PartialParsing', [{'path': '{{cookiecutter.app_name}}/autoapp.py', 'start': {'line': 3, 'col': 1, 'offset': 0}, 'end': {'line': 3, 'col': 35, 'offset': 34}}]], ['PartialParsing', [{'path': '{{c"
+    ],
+    [
+      "cookiecutter-flask",
+      "S3P",
+      "semgrep",
+      "PARTIAL_COVERAGE",
+      "Semgrep reported 5 error(s) during the scan (['PartialParsing', [{'path': '{{cookiecutter.app_name}}/autoapp.py', 'start': {'line': 3, 'col': 1, 'offset': 0}, 'end': {'line': 3, 'col': 35, 'offset': 34}}]], ['PartialParsing', [{'path': '{{c"
+    ],
+    [
+      "traefik-manager",
+      "S2",
+      "semgrep",
+      "PARTIAL_COVERAGE",
+      "Semgrep reported 3 error(s) during the scan (Timeout)"
+    ],
+    [
+      "traefik-manager",
+      "S3",
+      "semgrep",
+      "PARTIAL_COVERAGE",
+      "Semgrep reported 3 error(s) during the scan (Timeout)"
+    ],
+    [
+      "traefik-manager",
+      "S3P",
+      "semgrep",
+      "PARTIAL_COVERAGE",
+      "Semgrep reported 3 error(s) during the scan (Timeout)"
+    ]
+  ],
+  "py2_probe": {
+    "probe_rules": {
+      "exit_code": 0,
+      "errors_total": 0,
+      "files": {
+        "py3_eval.py": {
+          "in_paths_scanned": true,
+          "findings": [
+            "probe-eval"
+          ],
+          "errors": [],
+          "skipped": []
+        },
+        "py2_print_eval.py": {
+          "in_paths_scanned": true,
+          "findings": [
+            "probe-eval"
+          ],
+          "errors": [],
+          "skipped": []
+        },
+        "py2_except_eval.py": {
+          "in_paths_scanned": true,
+          "findings": [
+            "probe-eval"
+          ],
+          "errors": [],
+          "skipped": []
+        },
+        "py2_exec_eval.py": {
+          "in_paths_scanned": true,
+          "findings": [
+            "probe-eval"
+          ],
+          "errors": [],
+          "skipped": []
+        },
+        "py2_backticks_eval.py": {
+          "in_paths_scanned": true,
+          "findings": [
+            "probe-eval"
+          ],
+          "errors": [],
+          "skipped": []
+        }
+      },
+      "gate_S3": {
+        "verdict": "BLOCK",
+        "semgrep": {
+          "category": "VALID",
+          "findings": 5,
+          "coverage": {
+            "files_scanned": 5,
+            "files_skipped": 0,
+            "files_failed": 0,
+            "errors": 0
+          },
+          "problems": []
+        }
+      },
+      "gate_S3P": {
+        "verdict": "INCOMPLETE",
+        "semgrep": {
+          "category": "PARTIAL_COVERAGE",
+          "findings": 5,
+          "coverage": {
+            "files_scanned": 5,
+            "files_skipped": 0,
+            "files_failed": 0,
+            "errors": 0,
+            "python_files_parse_checked": 5,
+            "python_files_unparsable": 4
+          },
+          "problems": [
+            "4 Python file(s) listed by Semgrep as scanned cannot be parsed (py2_backticks_eval.py, py2_except_eval.py, py2_exec_eval.py, py2_print_eval.py); Semgrep reported no error, so their analysis may be incomplete"
+          ]
+        }
+      }
+    },
+    "p_python": {
+      "exit_code": 0,
+      "errors_total": 0,
+      "files": {
+        "py3_eval.py": {
+          "in_paths_scanned": true,
+          "findings": [],
+          "errors": [],
+          "skipped": []
+        },
+        "py2_print_eval.py": {
+          "in_paths_scanned": true,
+          "findings": [],
+          "errors": [],
+          "skipped": []
+        },
+        "py2_except_eval.py": {
+          "in_paths_scanned": true,
+          "findings": [],
+          "errors": [],
+          "skipped": []
+        },
+        "py2_exec_eval.py": {
+          "in_paths_scanned": true,
+          "findings": [],
+          "errors": [],
+          "skipped": []
+        },
+        "py2_backticks_eval.py": {
+          "in_paths_scanned": true,
+          "findings": [],
+          "errors": [],
+          "skipped": []
+        }
+      },
+      "gate_S3": {
+        "verdict": "PASS",
+        "semgrep": {
+          "category": "VALID",
+          "findings": 0,
+          "coverage": {
+            "files_scanned": 5,
+            "files_skipped": 0,
+            "files_failed": 0,
+            "errors": 0
+          },
+          "problems": []
+        }
+      },
+      "gate_S3P": {
+        "verdict": "INCOMPLETE",
+        "semgrep": {
+          "category": "PARTIAL_COVERAGE",
+          "findings": 0,
+          "coverage": {
+            "files_scanned": 5,
+            "files_skipped": 0,
+            "files_failed": 0,
+            "errors": 0,
+            "python_files_parse_checked": 5,
+            "python_files_unparsable": 4
+          },
+          "problems": [
+            "4 Python file(s) listed by Semgrep as scanned cannot be parsed (py2_backticks_eval.py, py2_except_eval.py, py2_exec_eval.py, py2_print_eval.py); Semgrep reported no error, so their analysis may be incomplete"
+          ]
+        }
+      }
+    },
+    "semgrep_version": "1.180.0"
+  }
+}
