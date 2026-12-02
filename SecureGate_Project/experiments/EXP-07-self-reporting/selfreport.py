@@ -29,7 +29,7 @@ import time
 import zipfile
 from pathlib import Path
 
-PROTOCOL = "EXP-07 v1 (pilot 2)"
+PROTOCOL = "EXP-07 v1 (final)"
 EVAL_RULE = """rules:
   - id: probe-eval
     languages: [python]
@@ -68,7 +68,9 @@ def command(tool, target, out, fmt, cfg):
         c = ["bandit", "-r", t, "-f", fmt, "-o", out]
         return c + (["-c", cfg["config"]] if cfg.get("config") else [])
     if tool == "pip-audit":
-        return ["pip-audit", "-r", str(Path(t) / "requirements.txt"), "-f", "json", "-o", out, "--progress-spinner", "off"]
+        # a fresh cache per run, as on a fresh CI runner (a shared cache answers even when the database is unreachable)
+        return ["pip-audit", "-r", str(Path(t) / "requirements.txt"), "-f", "json", "-o", out, "--progress-spinner", "off",
+                "--cache-dir", str(Path(out).parent / "pip-audit-cache")]
     if tool == "osv-scanner":
         return ["osv-scanner", "scan", "source", "--format", fmt, "--output", out, "-r", t]
     if tool in ("trivy-vuln", "trivy-secret"):
