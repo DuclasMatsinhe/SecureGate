@@ -1,0 +1,133 @@
+# EXP-07: do security scanners report their own failures? One job per scanner configuration builds
+# each condition (real inputs with a planted finding), runs the scanner and records exit code, report,
+# SARIF and stderr. Runs only when the semester8-exp07-run branch is pushed (or by manual dispatch).
+# Results are added as a new folder under EXP-07/ on semester8-exp02-results; nothing is overwritten.
+name: experiments-exp07
+
+on:
+  push:
+    branches: [semester8-exp07-run]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: exp07
+  cancel-in-progress: false
+
+env:
+  PYTHON_VERSION: "3.13"
+  EXP: SecureGate_Project/experiments/EXP-07-self-reporting
+  RESULTS_BRANCH: semester8-exp02-results
+
+jobs:
+  run:
+    name: ${{ matrix.tool }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        tool: [semgrep, bandit, pip-audit, osv-scanner, trivy-vuln, gitleaks-git, trufflehog-git, gitleaks-dir, trufflehog-fs, trivy-secret]
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+
+      - name: Install the scanner
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TOOL: ${{ matrix.tool }}
+        run: |
+          set -euo pipefail
+          bash "$EXP/install_tool.sh" "$TOOL" "$RUNNER_TEMP/tools" "$RUNNER_TEMP/version.json"
+          echo "$RUNNER_TEMP/tools" >> "$GITHUB_PATH"
+
+      - name: Pre-download the Trivy database
+        if: startsWith(matrix.tool, 'trivy')
+        run: |
+          set -euo pipefail
+          trivy fs --download-db-only --cache-dir "$RUNNER_TEMP/trivy-cache" --no-progress . \
+            || trivy image --download-db-only --cache-dir "$RUNNER_TEMP/trivy-cache" --no-progress
+
+      - name: Run
+        env:
+          TOOL: ${{ matrix.tool }}
+        run: |
+          set -euo pipefail
+          python "$EXP/selfreport.py" run --tool "$TOOL" --reps 3 --trivy-cache "$RUNNER_TEMP/trivy-cache" \
+            --out "shard/$TOOL" 2>&1 | tee "$RUNNER_TEMP/run.log"
+          cp "$RUNNER_TEMP/version.json" "shard/$TOOL/version.json"
+          cp "$RUNNER_TEMP/run.log" "shard/$TOOL/run.log"
+
+      - name: Check that no synthetic token is stored, then pack
+        id: guard
+        env:
+          TOOL: ${{ matrix.tool }}
+        run: |
+          set -euo pipefail
+          d="shard/$TOOL"
+          hits=$(grep -rhoE 'ghp_[A-Za-z0-9]{36}|AKIA[A-Z0-9]{16}' "$d" | grep -vxE 'AKIAIOSFODNN7EXAMPLE|AKIAI44QH8DHBEXAMPLE' | sort -u || true)
+          if [ -n "$hits" ]; then echo "$hits" | cut -c1-8 | sed 's/$/... (token pattern)/'; exit 1; fi
+          tar -czf "$d/raw.tar.gz" -C "$d" raw && rm -rf "${d:?}/raw"
+
+      - name: Upload shard (only if the token check passed)
+        if: steps.guard.outcome == 'success'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: exp07-${{ matrix.tool }}
+          path: shard/
+          retention-days: 90
+
+  collect:
+    needs: run
+    if: always()
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: write   # only to add results to the separate results branch
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+
+      - name: Download shards
+        uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7.0.0
+        with:
+          pattern: exp07-*
+          path: downloaded
+
+      - name: Analyse
+        run: |
+          set -euo pipefail
+          mkdir -p results && cp -r downloaded/. results/
+          python "$EXP/selfreport.py" analyse results --out results/analysis
+          { echo "EXP-07 workflow run $GITHUB_RUN_ID, commit $GITHUB_SHA, $(date -u +%FT%TZ)."; echo; cat results/*/*/version.json; } > results/README.md
+          cat results/README.md results/analysis/summary.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Add results to the results branch (new folder, no force push)
+        run: |
+          set -euo pipefail
+          dest="EXP-07/run-${GITHUB_RUN_ID}"
+          mv results /tmp/results
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch -q origin "$RESULTS_BRANCH" && git checkout -q -B "$RESULTS_BRANCH" FETCH_HEAD
+          test ! -e "$dest" || { echo "$dest already exists"; exit 1; }
+          mkdir -p "$dest" && cp -r /tmp/results/. "$dest/"
+          git add "$dest"
+          git commit -q -m "EXP-07 results, run $GITHUB_RUN_ID [skip ci]"
+          git push -q origin "$RESULTS_BRANCH"
