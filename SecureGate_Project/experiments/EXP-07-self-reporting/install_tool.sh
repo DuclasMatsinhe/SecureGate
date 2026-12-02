@@ -17,10 +17,10 @@ fetch() {  # repo tag asset checksum-file (exact names)
   gh release download -R "$1" "$2" -D "$tmp" -p "$3" -p "$4" --clobber
   (cd "$tmp" && grep -E "[ *]$3\$" "$4" | sed 's/ \*/  /' | sha256sum -c -)
 }
-pipvenv() {  # name spec
-  python -m venv "$tmp/venv-$1"
-  "$tmp/venv-$1/bin/pip" install -q "$2"
-  mkdir -p "$dir/venvs" && mv "$tmp/venv-$1" "$dir/venvs/$1"
+pipvenv() {  # name spec: the venv is created in place, since moving one breaks its scripts
+  mkdir -p "$dir/venvs"
+  python -m venv "$dir/venvs/$1"
+  "$dir/venvs/$1/bin/pip" install -q "$2"
 }
 
 case "$tool" in

@@ -29,7 +29,7 @@ import time
 import zipfile
 from pathlib import Path
 
-PROTOCOL = "EXP-07 v1 (pilot)"
+PROTOCOL = "EXP-07 v1 (pilot 2)"
 EVAL_RULE = """rules:
   - id: probe-eval
     languages: [python]
@@ -371,6 +371,8 @@ def run_once(tool, cond, rep, ctx, out_dir):
             try:
                 p = subprocess.run(cmd, capture_output=True, text=True, timeout=600, env=env, cwd=root)
                 code, so, se = p.returncode, p.stdout, p.stderr
+            except FileNotFoundError as e:
+                code, so, se = "launch_error", "", str(e)
             except subprocess.TimeoutExpired as e:
                 code, so, se = "timeout", (e.stdout or b"").decode(errors="replace") if isinstance(e.stdout, bytes) else (e.stdout or ""), ""
             dur = time.perf_counter() - t0
@@ -387,7 +389,7 @@ def run_once(tool, cond, rep, ctx, out_dir):
             if fmt == "json":
                 status, data = load_json(report)
                 res.update({
-                    "exit": code, "exit_meaning": TOOLS[tool]["codes"].get(code, "other") if code != "timeout" else "timeout",
+                    "exit": code, "exit_meaning": TOOLS[tool]["codes"].get(code, "other") if isinstance(code, int) else str(code),
                     "report_status": status, "detected": detected(tool, data, planted, report or ""),
                     "report_signals": json.dumps(report_signals(data) if data is not None else []),
                     "stderr_signal_lines": json.dumps([l[:200] for l in (se or "").splitlines() if STDERR_KEY.search(l)][:15]),
@@ -437,26 +439,46 @@ def cmd_run(a):
 
 # ----------------------------------------------------------------------------- analysis
 def classify(r, ctrl):
-    """Signal channels through which the run told the user that something went wrong."""
+    """Signal channels through which the run told the user that something went wrong.
+    A channel counts only where the run differs from the same tool's clean control run."""
     ch = []
-    if r["exit_meaning"] in ("other", "timeout"):
+    if r["exit_meaning"] not in ("clean", "findings"):
         ch.append("EXIT")
-    elif r["exit_meaning"] == "findings" and not r["detected"] == "True" and r["planted"]:
-        ch.append("EXIT_AMBIGUOUS")  # 'findings' code but the report shows none of the planted finding
-    if r["report_status"] in ("missing", "empty", "invalid"):
+    elif r["exit_meaning"] == "findings" and r["detected"] != "True":
+        ch.append("EXIT_AMBIGUOUS")  # the 'findings' exit code, but the report holds no planted finding
+    bad = ("missing", "empty", "invalid")
+    if r["report_status"] in bad and ctrl.get("report_status") not in bad:
         ch.append("NO_REPORT")
-    rs = set(json.loads(r["report_signals"])) - set(json.loads(ctrl.get("report_signals", "[]")))
-    if rs:
+    if set(json.loads(r["report_signals"])) - set(json.loads(ctrl.get("report_signals", "[]"))):
         ch.append("REPORT_FIELD")
     s = json.loads(r.get("sarif", "{}") or "{}")
-    if s.get("executionSuccessful") and False in s["executionSuccessful"]:
+    c = json.loads(ctrl.get("sarif", "{}") or "{}")
+    if s.get("executionSuccessful") and False in s["executionSuccessful"] and False not in (c.get("executionSuccessful") or []):
         ch.append("SARIF_FAILED")
-    if s.get("notifications"):
+    if set(s.get("notifications") or []) - set(c.get("notifications") or []):
         ch.append("SARIF_NOTE")
-    se = set(json.loads(r["stderr_signal_lines"])) - set(json.loads(ctrl.get("stderr_signal_lines", "[]")))
-    if se:
+    if set(json.loads(r["stderr_signal_lines"])) - set(json.loads(ctrl.get("stderr_signal_lines", "[]"))):
         ch.append("STDERR")
     return ch
+
+
+MACHINE = ("EXIT", "NO_REPORT", "REPORT_FIELD", "SARIF_FAILED", "SARIF_NOTE")
+
+
+def outcome(r, ch):
+    if r["condition"].startswith("control"):
+        ok = (r["detected"] == "True") == (r["condition"] == "control-finding") and not ch
+        return "CONTROL_OK" if ok else "CONTROL_WRONG"
+    if r["planted"] and r["detected"] == "True":
+        return "COVERED"
+    prefix = "" if r["planted"] else "NOTHING_SCANNED_"  # empty inputs: nothing to lose, but was it reported?
+    if any(x in MACHINE for x in ch):
+        return prefix + "SIGNALLED"
+    if "EXIT_AMBIGUOUS" in ch:
+        return prefix + "AMBIGUOUS_EXIT"
+    if "STDERR" in ch:
+        return prefix + "LOG_ONLY"
+    return prefix + "SILENT"
 
 
 def cmd_analyse(a):
@@ -468,21 +490,8 @@ def cmd_analyse(a):
     for r in rows:
         c = ctrl.get((r["tool"], r["rep"]), {})
         ch = classify(r, c)
-        machine = [x for x in ch if x in ("EXIT", "NO_REPORT", "REPORT_FIELD", "SARIF_FAILED", "SARIF_NOTE")]
-        lost = bool(r["planted"]) and r["detected"] != "True"
-        if r["condition"].startswith("control"):
-            outcome = "CONTROL_OK" if (r["detected"] == "True") == (r["condition"] == "control-finding") else "CONTROL_WRONG"
-        elif not lost and r["planted"]:
-            outcome = "COVERED"
-        elif machine:
-            outcome = "SIGNALLED"
-        elif "EXIT_AMBIGUOUS" in ch:
-            outcome = "AMBIGUOUS_EXIT"
-        elif "STDERR" in ch:
-            outcome = "LOG_ONLY"
-        else:
-            outcome = "SILENT"
-        cells.setdefault((r["tool"], r["condition"]), []).append((outcome, ch, r))
+        o = outcome(r, ch)
+        cells.setdefault((r["tool"], r["condition"]), []).append((o, ch, r))
     md = ["# EXP-07 summary", "", "| Tool | Condition | Outcome (all reps) | Exit | Report | Channels |", "|---|---|---|---|---|---|"]
     table = []
     for (tool, cond), v in sorted(cells.items()):
