@@ -1,0 +1,5 @@
+{
+  "protocol": "EXP-07 v1 (final)",
+  "tool": "trivy-vuln",
+  "reps": 3
+}
