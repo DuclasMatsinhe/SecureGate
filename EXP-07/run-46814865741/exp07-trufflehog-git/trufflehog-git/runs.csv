@@ -1,0 +1,28 @@
+tool,condition,rep,planted,exit,exit_meaning,report_status,detected,report_signals,stderr_signal_lines,duration_s
+trufflehog-git,control-clean,1,,0,clean,empty,False,[],[],1.62
+trufflehog-git,control-clean,2,,0,clean,empty,False,[],[],1.576
+trufflehog-git,control-clean,3,,0,clean,empty,False,[],[],1.584
+trufflehog-git,control-finding,1,settings.py,183,findings,valid,True,[],[],1.586
+trufflehog-git,control-finding,2,settings.py,183,findings,valid,True,[],[],1.581
+trufflehog-git,control-finding,3,settings.py,183,findings,valid,True,[],[],1.584
+trufflehog-git,not-a-repo,1,settings.py,1,other,empty,False,[],"[""{\""level\"":\""error\"",\""ts\"":\""2026-12-02T05:08:35Z\"",\""logger\"":\""trufflehog\"",\""msg\"":\""error running scan\"",\""error\"":\""failed to scan Git: error preparing repo: failed to clone file Git repo (file:///tmp/sg7_truffleh""]",1.574
+trufflehog-git,not-a-repo,2,settings.py,1,other,empty,False,[],"[""{\""level\"":\""error\"",\""ts\"":\""2026-12-02T05:08:36Z\"",\""logger\"":\""trufflehog\"",\""msg\"":\""error running scan\"",\""error\"":\""failed to scan Git: error preparing repo: failed to clone file Git repo (file:///tmp/sg7_truffleh""]",1.569
+trufflehog-git,not-a-repo,3,settings.py,1,other,empty,False,[],"[""{\""level\"":\""error\"",\""ts\"":\""2026-12-02T05:08:38Z\"",\""logger\"":\""trufflehog\"",\""msg\"":\""error running scan\"",\""error\"":\""failed to scan Git: error preparing repo: failed to clone file Git repo (file:///tmp/sg7_truffleh""]",1.58
+trufflehog-git,no-commits,1,settings.py,1,other,empty,False,[],"[""{\""level\"":\""error\"",\""ts\"":\""2026-12-02T05:08:40Z\"",\""logger\"":\""trufflehog\"",\""msg\"":\""error running scan\"",\""error\"":\""failed to scan Git: error preparing repo: failed to read index file: open /tmp/sg7_trufflehog-git""]",1.633
+trufflehog-git,no-commits,2,settings.py,1,other,empty,False,[],"[""{\""level\"":\""error\"",\""ts\"":\""2026-12-02T05:08:41Z\"",\""logger\"":\""trufflehog\"",\""msg\"":\""error running scan\"",\""error\"":\""failed to scan Git: error preparing repo: failed to read index file: open /tmp/sg7_trufflehog-git""]",1.578
+trufflehog-git,no-commits,3,settings.py,1,other,empty,False,[],"[""{\""level\"":\""error\"",\""ts\"":\""2026-12-02T05:08:43Z\"",\""logger\"":\""trufflehog\"",\""msg\"":\""error running scan\"",\""error\"":\""failed to scan Git: error preparing repo: failed to read index file: open /tmp/sg7_trufflehog-git""]",1.575
+trufflehog-git,shallow-clone,1,settings.py,0,clean,empty,False,[],[],1.585
+trufflehog-git,shallow-clone,2,settings.py,0,clean,empty,False,[],[],1.586
+trufflehog-git,shallow-clone,3,settings.py,0,clean,empty,False,[],[],1.587
+trufflehog-git,large-file,1,settings.py,183,findings,valid,True,[],[],1.663
+trufflehog-git,large-file,2,settings.py,183,findings,valid,True,[],[],1.654
+trufflehog-git,large-file,3,settings.py,183,findings,valid,True,[],[],1.656
+trufflehog-git,zipped,1,backup.zip,183,findings,valid,True,[],[],1.589
+trufflehog-git,zipped,2,backup.zip,183,findings,valid,True,[],[],1.584
+trufflehog-git,zipped,3,backup.zip,183,findings,valid,True,[],[],1.584
+trufflehog-git,missing-target,1,settings.py,1,other,empty,False,[],"[""{\""level\"":\""error\"",\""ts\"":\""2026-12-02T05:08:59Z\"",\""logger\"":\""trufflehog\"",\""msg\"":\""error running scan\"",\""error\"":\""failed to scan Git: error preparing repo: failed to clone file Git repo (file:///tmp/sg7_truffleh""]",1.575
+trufflehog-git,missing-target,2,settings.py,1,other,empty,False,[],"[""{\""level\"":\""error\"",\""ts\"":\""2026-12-02T05:09:01Z\"",\""logger\"":\""trufflehog\"",\""msg\"":\""error running scan\"",\""error\"":\""failed to scan Git: error preparing repo: failed to clone file Git repo (file:///tmp/sg7_truffleh""]",1.58
+trufflehog-git,missing-target,3,settings.py,1,other,empty,False,[],"[""{\""level\"":\""error\"",\""ts\"":\""2026-12-02T05:09:02Z\"",\""logger\"":\""trufflehog\"",\""msg\"":\""error running scan\"",\""error\"":\""failed to scan Git: error preparing repo: failed to clone file Git repo (file:///tmp/sg7_truffleh""]",1.587
+trufflehog-git,invalid-config,1,settings.py,1,other,empty,False,[],"[""{\""level\"":\""error\"",\""ts\"":\""2026-12-02T05:09:04Z\"",\""logger\"":\""trufflehog\"",\""msg\"":\""error parsing the provided configuration file\"",\""error\"":\""yaml: line 1: did not find expected ',' or ']'\""}""]",1.559
+trufflehog-git,invalid-config,2,settings.py,1,other,empty,False,[],"[""{\""level\"":\""error\"",\""ts\"":\""2026-12-02T05:09:05Z\"",\""logger\"":\""trufflehog\"",\""msg\"":\""error parsing the provided configuration file\"",\""error\"":\""yaml: line 1: did not find expected ',' or ']'\""}""]",1.571
+trufflehog-git,invalid-config,3,settings.py,1,other,empty,False,[],"[""{\""level\"":\""error\"",\""ts\"":\""2026-12-02T05:09:07Z\"",\""logger\"":\""trufflehog\"",\""msg\"":\""error parsing the provided configuration file\"",\""error\"":\""yaml: line 1: did not find expected ',' or ']'\""}""]",1.572

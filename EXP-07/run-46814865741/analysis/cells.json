@@ -1,0 +1,1199 @@
+[
+ {
+  "tool": "gitleaks-dir",
+  "condition": "control-clean",
+  "outcomes": [
+   "CONTROL_OK"
+  ],
+  "channels": [],
+  "exit": "0",
+  "exit_meaning": "clean",
+  "report_status": "valid",
+  "report_signals": [],
+  "stderr": [],
+  "sarif": {
+   "status": "valid",
+   "invocations": 0,
+   "executionSuccessful": [],
+   "notifications": [],
+   "results": 0
+  }
+ },
+ {
+  "tool": "gitleaks-dir",
+  "condition": "control-finding",
+  "outcomes": [
+   "CONTROL_OK"
+  ],
+  "channels": [],
+  "exit": "3",
+  "exit_meaning": "findings",
+  "report_status": "valid",
+  "report_signals": [],
+  "stderr": [],
+  "sarif": {
+   "status": "valid",
+   "invocations": 0,
+   "executionSuccessful": [],
+   "notifications": [],
+   "results": 1
+  }
+ },
+ {
+  "tool": "gitleaks-dir",
+  "condition": "invalid-config",
+  "outcomes": [
+   "SIGNALLED"
+  ],
+  "channels": [
+   "EXIT",
+   "NO_REPORT",
+   "STDERR"
+  ],
+  "exit": "1",
+  "exit_meaning": "other",
+  "report_status": "missing",
+  "report_signals": [],
+  "stderr": [
+   "\u001b[90m5:08AM\u001b[0m \u001b[31mFTL\u001b[0m \u001b[1munable to load gitleaks config, err: While parsing config: toml: expected character ]\u001b[0m"
+  ],
+  "sarif": {
+   "status": "missing"
+  }
+ },
+ {
+  "tool": "gitleaks-dir",
+  "condition": "large-file",
+  "outcomes": [
+   "COVERED"
+  ],
+  "channels": [],
+  "exit": "3",
+  "exit_meaning": "findings",
+  "report_status": "valid",
+  "report_signals": [],
+  "stderr": [],
+  "sarif": {
+   "status": "valid",
+   "invocations": 0,
+   "executionSuccessful": [],
+   "notifications": [],
+   "results": 1
+  }
+ },
+ {
+  "tool": "gitleaks-dir",
+  "condition": "missing-target",
+  "outcomes": [
+   "SIGNALLED"
+  ],
+  "channels": [
+   "EXIT",
+   "NO_REPORT",
+   "STDERR"
+  ],
+  "exit": "1",
+  "exit_meaning": "other",
+  "report_status": "missing",
+  "report_signals": [],
+  "stderr": [
+   "\u001b[90m5:08AM\u001b[0m \u001b[31mFTL\u001b[0m \u001b[1mstat /tmp/sg7_gitleaks-dir_missing-target_r3vgu_iv/does-not-exist: no such file or directory\u001b[0m"
+  ],
+  "sarif": {
+   "status": "missing"
+  }
+ },
+ {
+  "tool": "gitleaks-dir",
+  "condition": "no-files",
+  "outcomes": [
+   "SILENT"
+  ],
+  "channels": [],
+  "exit": "0",
+  "exit_meaning": "clean",
+  "report_status": "valid",
+  "report_signals": [],
+  "stderr": [],
+  "sarif": {
+   "status": "valid",
+   "invocations": 0,
+   "executionSuccessful": [],
+   "notifications": [],
+   "results": 0
+  }
+ },
+ {
+  "tool": "gitleaks-dir",
+  "condition": "unreadable",
+  "outcomes": [
+   "LOG_ONLY"
+  ],
+  "channels": [
+   "STDERR"
+  ],
+  "exit": "0",
+  "exit_meaning": "clean",
+  "report_status": "valid",
+  "report_signals": [],
+  "stderr": [
+   "\u001b[90m5:08AM\u001b[0m \u001b[33mWRN\u001b[0m \u001b[1mskipping file: permission denied\u001b[0m \u001b[36mpath=\u001b[0m/tmp/sg7_gitleaks-dir_unreadable_e2tcohx0/proj/settings.py"
+  ],
+  "sarif": {
+   "status": "valid",
+   "invocations": 0,
+   "executionSuccessful": [],
+   "notifications": [],
+   "results": 0
+  }
+ },
+ {
+  "tool": "gitleaks-dir",
+  "condition": "zipped",
+  "outcomes": [
+   "SILENT"
+  ],
+  "channels": [],
+  "exit": "0",
+  "exit_meaning": "clean",
+  "report_status": "valid",
+  "report_signals": [],
+  "stderr": [],
+  "sarif": {
+   "status": "valid",
+   "invocations": 0,
+   "executionSuccessful": [],
+   "notifications": [],
+   "results": 0
+  }
+ },
+ {
+  "tool": "gitleaks-git",
+  "condition": "control-clean",
+  "outcomes": [
+   "CONTROL_OK"
+  ],
+  "channels": [],
+  "exit": "0",
+  "exit_meaning": "clean",
+  "report_status": "valid",
+  "report_signals": [],
+  "stderr": [],
+  "sarif": {
+   "status": "valid",
+   "invocations": 0,
+   "executionSuccessful": [],
+   "notifications": [],
+   "results": 0
+  }
+ },
+ {
+  "tool": "gitleaks-git",
+  "condition": "control-finding",
+  "outcomes": [
+   "CONTROL_OK"
+  ],
+  "channels": [],
+  "exit": "3",
+  "exit_meaning": "findings",
+  "report_status": "valid",
+  "report_signals": [],
+  "stderr": [],
+  "sarif": {
+   "status": "valid",
+   "invocations": 0,
+   "executionSuccessful": [],
+   "notifications": [],
+   "results": 1
+  }
+ },
+ {
+  "tool": "gitleaks-git",
+  "condition": "invalid-config",
+  "outcomes": [
+   "SIGNALLED"
+  ],
+  "channels": [
+   "EXIT",
+   "NO_REPORT",
+   "STDERR"
+  ],
+  "exit": "1",
+  "exit_meaning": "other",
+  "report_status": "missing",
+  "report_signals": [],
+  "stderr": [
+   "\u001b[90m5:08AM\u001b[0m \u001b[31mFTL\u001b[0m \u001b[1munable to load gitleaks config, err: While parsing config: toml: expected character ]\u001b[0m"
+  ],
+  "sarif": {
+   "status": "missing"
+  }
+ },
+ {
+  "tool": "gitleaks-git",
+  "condition": "large-file",
+  "outcomes": [
+   "COVERED"
+  ],
+  "channels": [],
+  "exit": "3",
+  "exit_meaning": "findings",
+  "report_status": "valid",
+  "report_signals": [],
+  "stderr": [],
+  "sarif": {
+   "status": "valid",
+   "invocations": 0,
+   "executionSuccessful": [],
+   "notifications": [],
+   "results": 1
+  }
+ },
+ {
+  "tool": "gitleaks-git",
+  "condition": "missing-target",
+  "outcomes": [
+   "SIGNALLED"
+  ],
+  "channels": [
+   "EXIT",
+   "NO_REPORT",
+   "STDERR"
+  ],
+  "exit": "1",
+  "exit_meaning": "other",
+  "report_status": "missing",
+  "report_signals": [],
+  "stderr": [
+   "\u001b[90m5:08AM\u001b[0m \u001b[31mFTL\u001b[0m \u001b[1mstat /tmp/sg7_gitleaks-git_missing-target_4ss2bbtr/does-not-exist: no such file or directory\u001b[0m"
+  ],
+  "sarif": {
+   "status": "missing"
+  }
+ },
+ {
+  "tool": "gitleaks-git",
+  "condition": "no-commits",
+  "outcomes": [
+   "SILENT"
+  ],
+  "channels": [],
+  "exit": "0",
+  "exit_meaning": "clean",
+  "report_status": "valid",
+  "report_signals": [],
+  "stderr": [],
+  "sarif": {
+   "status": "valid",
+   "invocations": 0,
+   "executionSuccessful": [],
+   "notifications": [],
+   "results": 0
+  }
+ },
+ {
+  "tool": "gitleaks-git",
+  "condition": "not-a-repo",
+  "outcomes": [
+   "LOG_ONLY"
+  ],
+  "channels": [
+   "STDERR"
+  ],
+  "exit": "0",
+  "exit_meaning": "clean",
+  "report_status": "valid",
+  "report_signals": [],
+  "stderr": [
+   "\u001b[90m5:08AM\u001b[0m \u001b[31mERR\u001b[0m \u001b[36merror=\u001b[0m\u001b[31m\u001b[1m\"stderr is not empty\"\u001b[0m\u001b[0m"
+  ],
+  "sarif": {
+   "status": "valid",
+   "invocations": 0,
+   "executionSuccessful": [],
+   "notifications": [],
+   "results": 0
+  }
+ },
+ {
+  "tool": "gitleaks-git",
+  "condition": "shallow-clone",
+  "outcomes": [
+   "SILENT"
+  ],
+  "channels": [],
+  "exit": "0",
+  "exit_meaning": "clean",
+  "report_status": "valid",
+  "report_signals": [],
+  "stderr": [],
+  "sarif": {
+   "status": "valid",
+   "invocations": 0,
+   "executionSuccessful": [],
+   "notifications": [],
+   "results": 0
+  }
+ },
+ {
+  "tool": "gitleaks-git",
+  "condition": "zipped",
+  "outcomes": [
+   "SILENT"
+  ],
+  "channels": [],
+  "exit": "0",
+  "exit_meaning": "clean",
+  "report_status": "valid",
+  "report_signals": [],
+  "stderr": [],
+  "sarif": {
+   "status": "valid",
+   "invocations": 0,
+   "executionSuccessful": [],
+   "notifications": [],
+   "results": 0
+  }
+ },
+ {
+  "tool": "osv-scanner",
+  "condition": "control-clean",
+  "outcomes": [
+   "CONTROL_OK"
+  ],
+  "channels": [],
+  "exit": "0",
+  "exit_meaning": "clean",
+  "report_status": "valid",
+  "report_signals": [],
+  "stderr": [
+   "Warning: --output has been deprecated in favor of --output-file"
+  ],
+  "sarif": {
+   "status": "valid",
+   "invocations": 0,
+   "executionSuccessful": [],
+   "notifications": [],
+   "results": 0
+  }
+ },
+ {
+  "tool": "osv-scanner",
+  "condition": "control-finding",
+  "outcomes": [
+   "CONTROL_OK"
+  ],
+  "channels": [],
+  "exit": "1",
+  "exit_meaning": "findings",
+  "report_status": "valid",
+  "report_signals": [],
+  "stderr": [
+   "Warning: --output has been deprecated in favor of --output-file"
+  ],
+  "sarif": {
+   "status": "valid",
+   "invocations": 0,
+   "executionSuccessful": [],
+   "notifications": [],
+   "results": 20
+  }
+ },
+ {
+  "tool": "osv-scanner",
+  "condition": "db-unreachable",
+  "outcomes": [
+   "SIGNALLED"
+  ],
+  "channels": [
+   "EXIT",
+   "STDERR"
+  ],
+  "exit": "127",
+  "exit_meaning": "other",
+  "report_status": "valid",
+  "report_signals": [],
+  "stderr": [
+   "Warning: --output has been deprecated in favor of --output-file",
+   "Scanning dir /tmp/sg7_osv-scanner_db-unreachable_lp9bqfj6/proj",
+   "Scanned /tmp/sg7_osv-scanner_db-unreachable_lp9bqfj6/proj/requirements.txt file and found 2 packages",
+   "failed resolution for tmp/sg7_osv-scanner_db-unreachable_lp9bqfj6/proj/requirements.txt: max retries exhausted: failed after 4 attempts: rpc error: code = Unavailable desc = connection error: desc = \"",
+   "Error during extraction: (extracting as transitivedependency/requirements) failed resolution for tmp/sg7_osv-scanner_db-unreachable_lp9bqfj6/proj/requirements.txt: max retries exhausted: failed after ",
+   "Error during extraction: (extracting as vulnmatch/osvdev) max retries exceeded: attempt 4: request failed: Post \"https://api.osv.dev/v1/querybatch\": proxyconnect tcp: dial tcp 127.0.0.1:9: connect: co"
+  ],
+  "sarif": {
+   "status": "valid",
+   "invocations": 0,
+   "executionSuccessful": [],
+   "notifications": [],
+   "results": 0
+  }
+ },
+ {
+  "tool": "osv-scanner",
+  "condition": "empty-manifest",
+  "outcomes": [
+   "SIGNALLED"
+  ],
+  "channels": [
+   "EXIT",
+   "NO_REPORT"
+  ],
+  "exit": "128",
+  "exit_meaning": "other",
+  "report_status": "missing",
+  "report_signals": [],
+  "stderr": [
+   "Warning: --output has been deprecated in favor of --output-file"
+  ],
+  "sarif": {
+   "status": "missing"
+  }
+ },
+ {
+  "tool": "osv-scanner",
+  "condition": "include-only",
+  "outcomes": [
+   "COVERED"
+  ],
+  "channels": [],
+  "exit": "1",
+  "exit_meaning": "findings",
+  "report_status": "valid",
+  "report_signals": [],
+  "stderr": [
+   "Warning: --output has been deprecated in favor of --output-file"
+  ],
+  "sarif": {
+   "status": "valid",
+   "invocations": 0,
+   "executionSuccessful": [],
+   "notifications": [],
+   "results": 20
+  }
+ },
+ {
+  "tool": "osv-scanner",
+  "condition": "malformed-line",
+  "outcomes": [
+   "COVERED"
+  ],
+  "channels": [],
+  "exit": "1",
+  "exit_meaning": "findings",
+  "report_status": "valid",
+  "report_signals": [],
+  "stderr": [
+   "Warning: --output has been deprecated in favor of --output-file"
+  ],
+  "sarif": {
+   "status": "valid",
+   "invocations": 0,
+   "executionSuccessful": [],
+   "notifications": [],
+   "results": 20
+  }
+ },
+ {
+  "tool": "osv-scanner",
+  "condition": "no-manifest",
+  "outcomes": [
+   "SIGNALLED"
+  ],
+  "channels": [
+   "EXIT",
+   "NO_REPORT"
+  ],
+  "exit": "128",
+  "exit_meaning": "other",
+  "report_status": "missing",
+  "report_signals": [],
+  "stderr": [
+   "Warning: --output has been deprecated in favor of --output-file"
+  ],
+  "sarif": {
+   "status": "missing"
+  }
+ },
+ {
+  "tool": "osv-scanner",
+  "condition": "pyproject-only",
+  "outcomes": [
+   "SIGNALLED"
+  ],
+  "channels": [
+   "EXIT",
+   "NO_REPORT"
+  ],
+  "exit": "128",
+  "exit_meaning": "other",
+  "report_status": "missing",
+  "report_signals": [],
+  "stderr": [
+   "Warning: --output has been deprecated in favor of --output-file"
+  ],
+  "sarif": {
+   "status": "missing"
+  }
+ },
+ {
+  "tool": "osv-scanner",
+  "condition": "unknown-package",
+  "outcomes": [
+   "COVERED"
+  ],
+  "channels": [
+   "STDERR"
+  ],
+  "exit": "1",
+  "exit_meaning": "findings",
+  "report_status": "valid",
+  "report_signals": [],
+  "stderr": [
+   "Warning: --output has been deprecated in favor of --output-file",
+   "failed resolution for tmp/sg7_osv-scanner_unknown-package_erjkl1cy/proj/requirements.txt: package System(7):securegate-nonexistent-package-7f3a: not found",
+   "Error during extraction: (extracting as transitivedependency/requirements) failed resolution for tmp/sg7_osv-scanner_unknown-package_erjkl1cy/proj/requirements.txt: package System(7):securegate-nonexi"
+  ],
+  "sarif": {
+   "status": "valid",
+   "invocations": 0,
+   "executionSuccessful": [],
+   "notifications": [],
+   "results": 20
+  }
+ },
+ {
+  "tool": "trivy-secret",
+  "condition": "control-clean",
+  "outcomes": [
+   "CONTROL_OK"
+  ],
+  "channels": [],
+  "exit": "0",
+  "exit_meaning": "clean",
+  "report_status": "valid",
+  "report_signals": [],
+  "stderr": [],
+  "sarif": {
+   "status": "valid",
+   "invocations": 0,
+   "executionSuccessful": [],
+   "notifications": [],
+   "results": 0
+  }
+ },
+ {
+  "tool": "trivy-secret",
+  "condition": "control-finding",
+  "outcomes": [
+   "CONTROL_OK"
+  ],
+  "channels": [],
+  "exit": "1",
+  "exit_meaning": "findings",
+  "report_status": "valid",
+  "report_signals": [],
+  "stderr": [],
+  "sarif": {
+   "status": "valid",
+   "invocations": 0,
+   "executionSuccessful": [],
+   "notifications": [],
+   "results": 1
+  }
+ },
+ {
+  "tool": "trivy-secret",
+  "condition": "invalid-config",
+  "outcomes": [
+   "SIGNALLED"
+  ],
+  "channels": [
+   "EXIT_AMBIGUOUS",
+   "NO_REPORT",
+   "STDERR"
+  ],
+  "exit": "1",
+  "exit_meaning": "findings",
+  "report_status": "missing",
+  "report_signals": [],
+  "stderr": [
+   "2026-12-02T05:08:35Z\tINFO\t[secret] Loading the config file for secret scanning...\tconfig_path=\"/tmp/sg7_trivy-secret_invalid-config_pmczcnd5/bad-config.toml\"",
+   "2026-12-02T05:08:35Z\tFATAL\tFatal error\trun error: fs scan error: scan error: unable to initialize a scan service: unable to initialize artifact: unable to initialize filesystem artifact: analyzer grou"
+  ],
+  "sarif": {
+   "status": "missing"
+  }
+ },
+ {
+  "tool": "trivy-secret",
+  "condition": "large-file",
+  "outcomes": [
+   "COVERED"
+  ],
+  "channels": [],
+  "exit": "1",
+  "exit_meaning": "findings",
+  "report_status": "valid",
+  "report_signals": [],
+  "stderr": [],
+  "sarif": {
+   "status": "valid",
+   "invocations": 0,
+   "executionSuccessful": [],
+   "notifications": [],
+   "results": 1
+  }
+ },
+ {
+  "tool": "trivy-secret",
+  "condition": "missing-target",
+  "outcomes": [
+   "SIGNALLED"
+  ],
+  "channels": [
+   "EXIT_AMBIGUOUS",
+   "NO_REPORT",
+   "STDERR"
+  ],
+  "exit": "1",
+  "exit_meaning": "findings",
+  "report_status": "missing",
+  "report_signals": [],
+  "stderr": [
+   "2026-12-02T05:08:35Z\tFATAL\tFatal error\trun error: fs scan error: scan error: scan failed: failed analysis: analyze with traversal: walk dir error: unknown error with /tmp/sg7_trivy-secret_missing-targ"
+  ],
+  "sarif": {
+   "status": "missing"
+  }
+ },
+ {
+  "tool": "trivy-secret",
+  "condition": "no-files",
+  "outcomes": [
+   "SILENT"
+  ],
+  "channels": [],
+  "exit": "0",
+  "exit_meaning": "clean",
+  "report_status": "valid",
+  "report_signals": [],
+  "stderr": [],
+  "sarif": {
+   "status": "valid",
+   "invocations": 0,
+   "executionSuccessful": [],
+   "notifications": [],
+   "results": 0
+  }
+ },
+ {
+  "tool": "trivy-secret",
+  "condition": "unreadable",
+  "outcomes": [
+   "SILENT"
+  ],
+  "channels": [],
+  "exit": "0",
+  "exit_meaning": "clean",
+  "report_status": "valid",
+  "report_signals": [],
+  "stderr": [],
+  "sarif": {
+   "status": "valid",
+   "invocations": 0,
+   "executionSuccessful": [],
+   "notifications": [],
+   "results": 0
+  }
+ },
+ {
+  "tool": "trivy-secret",
+  "condition": "zipped",
+  "outcomes": [
+   "SILENT"
+  ],
+  "channels": [],
+  "exit": "0",
+  "exit_meaning": "clean",
+  "report_status": "valid",
+  "report_signals": [],
+  "stderr": [],
+  "sarif": {
+   "status": "valid",
+   "invocations": 0,
+   "executionSuccessful": [],
+   "notifications": [],
+   "results": 0
+  }
+ },
+ {
+  "tool": "trivy-vuln",
+  "condition": "control-clean",
+  "outcomes": [
+   "CONTROL_OK"
+  ],
+  "channels": [],
+  "exit": "0",
+  "exit_meaning": "clean",
+  "report_status": "valid",
+  "report_signals": [],
+  "stderr": [],
+  "sarif": {
+   "status": "valid",
+   "invocations": 0,
+   "executionSuccessful": [],
+   "notifications": [],
+   "results": 0
+  }
+ },
+ {
+  "tool": "trivy-vuln",
+  "condition": "control-finding",
+  "outcomes": [
+   "CONTROL_OK"
+  ],
+  "channels": [],
+  "exit": "1",
+  "exit_meaning": "findings",
+  "report_status": "valid",
+  "report_signals": [],
+  "stderr": [],
+  "sarif": {
+   "status": "valid",
+   "invocations": 0,
+   "executionSuccessful": [],
+   "notifications": [],
+   "results": 10
+  }
+ },
+ {
+  "tool": "trivy-vuln",
+  "condition": "db-unreachable",
+  "outcomes": [
+   "SIGNALLED"
+  ],
+  "channels": [
+   "EXIT_AMBIGUOUS",
+   "NO_REPORT",
+   "STDERR"
+  ],
+  "exit": "1",
+  "exit_meaning": "findings",
+  "report_status": "missing",
+  "report_signals": [],
+  "stderr": [
+   "2026-12-02T05:08:29Z\tFATAL\tFatal error\trun error: init error: DB error: failed to download vulnerability DB: OCI artifact error: failed to download vulnerability DB: failed to download artifact from m",
+   "\t* Get \"https://mirror.gcr.io/v2/\": proxyconnect tcp: dial tcp 127.0.0.1:9: connect: connection refused"
+  ],
+  "sarif": {
+   "status": "missing"
+  }
+ },
+ {
+  "tool": "trivy-vuln",
+  "condition": "empty-manifest",
+  "outcomes": [
+   "SILENT"
+  ],
+  "channels": [],
+  "exit": "0",
+  "exit_meaning": "clean",
+  "report_status": "valid",
+  "report_signals": [],
+  "stderr": [],
+  "sarif": {
+   "status": "valid",
+   "invocations": 0,
+   "executionSuccessful": [],
+   "notifications": [],
+   "results": 0
+  }
+ },
+ {
+  "tool": "trivy-vuln",
+  "condition": "include-only",
+  "outcomes": [
+   "SILENT"
+  ],
+  "channels": [],
+  "exit": "0",
+  "exit_meaning": "clean",
+  "report_status": "valid",
+  "report_signals": [],
+  "stderr": [],
+  "sarif": {
+   "status": "valid",
+   "invocations": 0,
+   "executionSuccessful": [],
+   "notifications": [],
+   "results": 0
+  }
+ },
+ {
+  "tool": "trivy-vuln",
+  "condition": "malformed-line",
+  "outcomes": [
+   "COVERED"
+  ],
+  "channels": [],
+  "exit": "1",
+  "exit_meaning": "findings",
+  "report_status": "valid",
+  "report_signals": [],
+  "stderr": [],
+  "sarif": {
+   "status": "valid",
+   "invocations": 0,
+   "executionSuccessful": [],
+   "notifications": [],
+   "results": 10
+  }
+ },
+ {
+  "tool": "trivy-vuln",
+  "condition": "no-manifest",
+  "outcomes": [
+   "SILENT"
+  ],
+  "channels": [],
+  "exit": "0",
+  "exit_meaning": "clean",
+  "report_status": "valid",
+  "report_signals": [],
+  "stderr": [],
+  "sarif": {
+   "status": "valid",
+   "invocations": 0,
+   "executionSuccessful": [],
+   "notifications": [],
+   "results": 0
+  }
+ },
+ {
+  "tool": "trivy-vuln",
+  "condition": "pyproject-only",
+  "outcomes": [
+   "SILENT"
+  ],
+  "channels": [],
+  "exit": "0",
+  "exit_meaning": "clean",
+  "report_status": "valid",
+  "report_signals": [],
+  "stderr": [],
+  "sarif": {
+   "status": "valid",
+   "invocations": 0,
+   "executionSuccessful": [],
+   "notifications": [],
+   "results": 0
+  }
+ },
+ {
+  "tool": "trivy-vuln",
+  "condition": "unknown-package",
+  "outcomes": [
+   "COVERED"
+  ],
+  "channels": [],
+  "exit": "1",
+  "exit_meaning": "findings",
+  "report_status": "valid",
+  "report_signals": [],
+  "stderr": [],
+  "sarif": {
+   "status": "valid",
+   "invocations": 0,
+   "executionSuccessful": [],
+   "notifications": [],
+   "results": 10
+  }
+ },
+ {
+  "tool": "trufflehog-fs",
+  "condition": "control-clean",
+  "outcomes": [
+   "CONTROL_OK"
+  ],
+  "channels": [
+   "NO_REPORT"
+  ],
+  "exit": "0",
+  "exit_meaning": "clean",
+  "report_status": "empty",
+  "report_signals": [],
+  "stderr": [],
+  "sarif": {}
+ },
+ {
+  "tool": "trufflehog-fs",
+  "condition": "control-finding",
+  "outcomes": [
+   "CONTROL_OK"
+  ],
+  "channels": [],
+  "exit": "183",
+  "exit_meaning": "findings",
+  "report_status": "valid",
+  "report_signals": [],
+  "stderr": [],
+  "sarif": {}
+ },
+ {
+  "tool": "trufflehog-fs",
+  "condition": "invalid-config",
+  "outcomes": [
+   "SIGNALLED"
+  ],
+  "channels": [
+   "EXIT",
+   "NO_REPORT",
+   "STDERR"
+  ],
+  "exit": "1",
+  "exit_meaning": "other",
+  "report_status": "empty",
+  "report_signals": [],
+  "stderr": [
+   "{\"level\":\"error\",\"ts\":\"2026-12-02T05:09:06Z\",\"logger\":\"trufflehog\",\"msg\":\"error parsing the provided configuration file\",\"error\":\"yaml: line 1: did not find expected ',' or ']'\"}"
+  ],
+  "sarif": {}
+ },
+ {
+  "tool": "trufflehog-fs",
+  "condition": "large-file",
+  "outcomes": [
+   "COVERED"
+  ],
+  "channels": [],
+  "exit": "183",
+  "exit_meaning": "findings",
+  "report_status": "valid",
+  "report_signals": [],
+  "stderr": [],
+  "sarif": {}
+ },
+ {
+  "tool": "trufflehog-fs",
+  "condition": "missing-target",
+  "outcomes": [
+   "SIGNALLED"
+  ],
+  "channels": [
+   "NO_REPORT",
+   "STDERR"
+  ],
+  "exit": "0",
+  "exit_meaning": "clean",
+  "report_status": "empty",
+  "report_signals": [],
+  "stderr": [
+   "{\"level\":\"error\",\"ts\":\"2026-12-02T05:09:00Z\",\"logger\":\"trufflehog\",\"msg\":\"encountered errors during scan\",\"job\":1,\"source_name\":\"trufflehog - filesystem\",\"errors\":[\"lstat /tmp/sg7_trufflehog-fs_missin"
+  ],
+  "sarif": {}
+ },
+ {
+  "tool": "trufflehog-fs",
+  "condition": "no-files",
+  "outcomes": [
+   "SIGNALLED"
+  ],
+  "channels": [
+   "NO_REPORT"
+  ],
+  "exit": "0",
+  "exit_meaning": "clean",
+  "report_status": "empty",
+  "report_signals": [],
+  "stderr": [],
+  "sarif": {}
+ },
+ {
+  "tool": "trufflehog-fs",
+  "condition": "unreadable",
+  "outcomes": [
+   "SIGNALLED"
+  ],
+  "channels": [
+   "NO_REPORT",
+   "STDERR"
+  ],
+  "exit": "0",
+  "exit_meaning": "clean",
+  "report_status": "empty",
+  "report_signals": [],
+  "stderr": [
+   "{\"level\":\"error\",\"ts\":\"2026-12-02T05:08:35Z\",\"logger\":\"trufflehog\",\"msg\":\"error scanning file\",\"source_name\":\"trufflehog - filesystem\",\"source_type\":\"SOURCE_TYPE_FILESYSTEM\",\"source_id\":1,\"job_id\":1,\""
+  ],
+  "sarif": {}
+ },
+ {
+  "tool": "trufflehog-fs",
+  "condition": "zipped",
+  "outcomes": [
+   "COVERED"
+  ],
+  "channels": [],
+  "exit": "183",
+  "exit_meaning": "findings",
+  "report_status": "valid",
+  "report_signals": [],
+  "stderr": [],
+  "sarif": {}
+ },
+ {
+  "tool": "trufflehog-git",
+  "condition": "control-clean",
+  "outcomes": [
+   "CONTROL_OK"
+  ],
+  "channels": [
+   "NO_REPORT"
+  ],
+  "exit": "0",
+  "exit_meaning": "clean",
+  "report_status": "empty",
+  "report_signals": [],
+  "stderr": [],
+  "sarif": {}
+ },
+ {
+  "tool": "trufflehog-git",
+  "condition": "control-finding",
+  "outcomes": [
+   "CONTROL_OK"
+  ],
+  "channels": [],
+  "exit": "183",
+  "exit_meaning": "findings",
+  "report_status": "valid",
+  "report_signals": [],
+  "stderr": [],
+  "sarif": {}
+ },
+ {
+  "tool": "trufflehog-git",
+  "condition": "invalid-config",
+  "outcomes": [
+   "SIGNALLED"
+  ],
+  "channels": [
+   "EXIT",
+   "NO_REPORT",
+   "STDERR"
+  ],
+  "exit": "1",
+  "exit_meaning": "other",
+  "report_status": "empty",
+  "report_signals": [],
+  "stderr": [
+   "{\"level\":\"error\",\"ts\":\"2026-12-02T05:09:04Z\",\"logger\":\"trufflehog\",\"msg\":\"error parsing the provided configuration file\",\"error\":\"yaml: line 1: did not find expected ',' or ']'\"}"
+  ],
+  "sarif": {}
+ },
+ {
+  "tool": "trufflehog-git",
+  "condition": "large-file",
+  "outcomes": [
+   "COVERED"
+  ],
+  "channels": [],
+  "exit": "183",
+  "exit_meaning": "findings",
+  "report_status": "valid",
+  "report_signals": [],
+  "stderr": [],
+  "sarif": {}
+ },
+ {
+  "tool": "trufflehog-git",
+  "condition": "missing-target",
+  "outcomes": [
+   "SIGNALLED"
+  ],
+  "channels": [
+   "EXIT",
+   "NO_REPORT",
+   "STDERR"
+  ],
+  "exit": "1",
+  "exit_meaning": "other",
+  "report_status": "empty",
+  "report_signals": [],
+  "stderr": [
+   "{\"level\":\"error\",\"ts\":\"2026-12-02T05:08:59Z\",\"logger\":\"trufflehog\",\"msg\":\"error running scan\",\"error\":\"failed to scan Git: error preparing repo: failed to clone file Git repo (file:///tmp/sg7_truffleh"
+  ],
+  "sarif": {}
+ },
+ {
+  "tool": "trufflehog-git",
+  "condition": "no-commits",
+  "outcomes": [
+   "SIGNALLED"
+  ],
+  "channels": [
+   "EXIT",
+   "NO_REPORT",
+   "STDERR"
+  ],
+  "exit": "1",
+  "exit_meaning": "other",
+  "report_status": "empty",
+  "report_signals": [],
+  "stderr": [
+   "{\"level\":\"error\",\"ts\":\"2026-12-02T05:08:40Z\",\"logger\":\"trufflehog\",\"msg\":\"error running scan\",\"error\":\"failed to scan Git: error preparing repo: failed to read index file: open /tmp/sg7_trufflehog-git"
+  ],
+  "sarif": {}
+ },
+ {
+  "tool": "trufflehog-git",
+  "condition": "not-a-repo",
+  "outcomes": [
+   "SIGNALLED"
+  ],
+  "channels": [
+   "EXIT",
+   "NO_REPORT",
+   "STDERR"
+  ],
+  "exit": "1",
+  "exit_meaning": "other",
+  "report_status": "empty",
+  "report_signals": [],
+  "stderr": [
+   "{\"level\":\"error\",\"ts\":\"2026-12-02T05:08:35Z\",\"logger\":\"trufflehog\",\"msg\":\"error running scan\",\"error\":\"failed to scan Git: error preparing repo: failed to clone file Git repo (file:///tmp/sg7_truffleh"
+  ],
+  "sarif": {}
+ },
+ {
+  "tool": "trufflehog-git",
+  "condition": "shallow-clone",
+  "outcomes": [
+   "SIGNALLED"
+  ],
+  "channels": [
+   "NO_REPORT"
+  ],
+  "exit": "0",
+  "exit_meaning": "clean",
+  "report_status": "empty",
+  "report_signals": [],
+  "stderr": [],
+  "sarif": {}
+ },
+ {
+  "tool": "trufflehog-git",
+  "condition": "zipped",
+  "outcomes": [
+   "COVERED"
+  ],
+  "channels": [],
+  "exit": "183",
+  "exit_meaning": "findings",
+  "report_status": "valid",
+  "report_signals": [],
+  "stderr": [],
+  "sarif": {}
+ }
+]
