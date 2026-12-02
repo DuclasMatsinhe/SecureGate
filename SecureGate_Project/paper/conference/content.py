@@ -252,7 +252,7 @@ SECTIONS = [
         "gates that read reports and check scope close part of them, and the rest needs changes in the tools themselves."),
   ("p", "**Data availability.** The harness, protocol, pinned versions and workflow are in github.com/DuclasMatsinhe/SecureGate "
         "(SecureGate_Project/experiments/EXP-07-self-reporting); raw outputs of the final run are on branch "
-        "semester8-exp02-results under EXP-07/run-46815947923. [AUTHORS: add the Zenodo DOI once archived.]"),
+        "semester8-exp02-results under EXP-07/run-46815947923, and archived at doi:10.5281/zenodo.24739170."),
   ("p", "**Use of AI tools.** [DRAFT – to be confirmed by the authors.] An AI assistant (Claude, Anthropic) was used to write "
         "and test the harness and to draft the text. The authors defined the study, reviewed every result and the text, "
         "and take full responsibility for the paper."),
