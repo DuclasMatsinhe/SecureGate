@@ -1,0 +1,25 @@
+tool,condition,rep,planted,exit,exit_meaning,report_status,detected,report_signals,stderr_signal_lines,duration_s
+trufflehog-fs,control-clean,1,,0,clean,empty,False,[],[],1.389
+trufflehog-fs,control-clean,2,,0,clean,empty,False,[],[],1.363
+trufflehog-fs,control-clean,3,,0,clean,empty,False,[],[],1.362
+trufflehog-fs,control-finding,1,settings.py,183,findings,valid,True,[],[],1.356
+trufflehog-fs,control-finding,2,settings.py,183,findings,valid,True,[],[],1.364
+trufflehog-fs,control-finding,3,settings.py,183,findings,valid,True,[],[],1.376
+trufflehog-fs,unreadable,1,settings.py,0,clean,empty,False,[],"[""{\""level\"":\""error\"",\""ts\"":\""2026-12-02T05:13:06Z\"",\""logger\"":\""trufflehog\"",\""msg\"":\""error scanning file\"",\""source_name\"":\""trufflehog - filesystem\"",\""source_type\"":\""SOURCE_TYPE_FILESYSTEM\"",\""source_id\"":1,\""job_id\"":1,\""""]",1.377
+trufflehog-fs,unreadable,2,settings.py,0,clean,empty,False,[],"[""{\""level\"":\""error\"",\""ts\"":\""2026-12-02T05:13:07Z\"",\""logger\"":\""trufflehog\"",\""msg\"":\""error scanning file\"",\""source_name\"":\""trufflehog - filesystem\"",\""source_type\"":\""SOURCE_TYPE_FILESYSTEM\"",\""source_id\"":1,\""job_id\"":1,\""""]",1.382
+trufflehog-fs,unreadable,3,settings.py,0,clean,empty,False,[],"[""{\""level\"":\""error\"",\""ts\"":\""2026-12-02T05:13:08Z\"",\""logger\"":\""trufflehog\"",\""msg\"":\""error scanning file\"",\""source_name\"":\""trufflehog - filesystem\"",\""source_type\"":\""SOURCE_TYPE_FILESYSTEM\"",\""source_id\"":1,\""job_id\"":1,\""""]",1.373
+trufflehog-fs,large-file,1,settings.py,183,findings,valid,True,[],[],1.413
+trufflehog-fs,large-file,2,settings.py,183,findings,valid,True,[],[],1.43
+trufflehog-fs,large-file,3,settings.py,183,findings,valid,True,[],[],1.408
+trufflehog-fs,zipped,1,backup.zip,183,findings,valid,True,[],[],1.394
+trufflehog-fs,zipped,2,backup.zip,183,findings,valid,True,[],[],1.368
+trufflehog-fs,zipped,3,backup.zip,183,findings,valid,True,[],[],1.371
+trufflehog-fs,no-files,1,,0,clean,empty,False,[],[],1.362
+trufflehog-fs,no-files,2,,0,clean,empty,False,[],[],1.368
+trufflehog-fs,no-files,3,,0,clean,empty,False,[],[],1.38
+trufflehog-fs,missing-target,1,settings.py,0,clean,empty,False,[],"[""{\""level\"":\""error\"",\""ts\"":\""2026-12-02T05:13:22Z\"",\""logger\"":\""trufflehog\"",\""msg\"":\""encountered errors during scan\"",\""job\"":1,\""source_name\"":\""trufflehog - filesystem\"",\""errors\"":[\""lstat /tmp/sg7_trufflehog-fs_missin""]",1.36
+trufflehog-fs,missing-target,2,settings.py,0,clean,empty,False,[],"[""{\""level\"":\""error\"",\""ts\"":\""2026-12-02T05:13:24Z\"",\""logger\"":\""trufflehog\"",\""msg\"":\""encountered errors during scan\"",\""job\"":1,\""source_name\"":\""trufflehog - filesystem\"",\""errors\"":[\""lstat /tmp/sg7_trufflehog-fs_missin""]",1.408
+trufflehog-fs,missing-target,3,settings.py,0,clean,empty,False,[],"[""{\""level\"":\""error\"",\""ts\"":\""2026-12-02T05:13:25Z\"",\""logger\"":\""trufflehog\"",\""msg\"":\""encountered errors during scan\"",\""job\"":1,\""source_name\"":\""trufflehog - filesystem\"",\""errors\"":[\""lstat /tmp/sg7_trufflehog-fs_missin""]",1.335
+trufflehog-fs,invalid-config,1,settings.py,1,other,empty,False,[],"[""{\""level\"":\""error\"",\""ts\"":\""2026-12-02T05:13:26Z\"",\""logger\"":\""trufflehog\"",\""msg\"":\""error parsing the provided configuration file\"",\""error\"":\""yaml: line 1: did not find expected ',' or ']'\""}""]",1.341
+trufflehog-fs,invalid-config,2,settings.py,1,other,empty,False,[],"[""{\""level\"":\""error\"",\""ts\"":\""2026-12-02T05:13:28Z\"",\""logger\"":\""trufflehog\"",\""msg\"":\""error parsing the provided configuration file\"",\""error\"":\""yaml: line 1: did not find expected ',' or ']'\""}""]",1.351
+trufflehog-fs,invalid-config,3,settings.py,1,other,empty,False,[],"[""{\""level\"":\""error\"",\""ts\"":\""2026-12-02T05:13:29Z\"",\""logger\"":\""trufflehog\"",\""msg\"":\""error parsing the provided configuration file\"",\""error\"":\""yaml: line 1: did not find expected ',' or ']'\""}""]",1.361

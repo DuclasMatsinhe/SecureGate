@@ -1,0 +1,5 @@
+{
+  "protocol": "EXP-07 v1 (pilot 2)",
+  "tool": "trufflehog-fs",
+  "reps": 3
+}

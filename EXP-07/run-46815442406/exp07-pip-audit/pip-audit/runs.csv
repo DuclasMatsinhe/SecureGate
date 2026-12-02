@@ -1,0 +1,28 @@
+tool,condition,rep,planted,exit,exit_meaning,report_status,detected,report_signals,stderr_signal_lines,duration_s
+pip-audit,control-clean,1,,0,clean,valid,False,[],[],5.823
+pip-audit,control-clean,2,,0,clean,valid,False,[],[],4.296
+pip-audit,control-clean,3,,0,clean,valid,False,[],[],3.658
+pip-audit,control-finding,1,urllib3,1,findings,valid,True,[],[],3.878
+pip-audit,control-finding,2,urllib3,1,findings,valid,True,[],[],3.659
+pip-audit,control-finding,3,urllib3,1,findings,valid,True,[],[],3.66
+pip-audit,unknown-package,1,urllib3,1,findings,missing,False,[],"[""ERROR:pip_audit._virtual_env:internal pip failure: ERROR: Could not find a version that satisfies the requirement securegate-nonexistent-package-7f3a==1.0.0 (from versions: none)"", ""ERROR: No matching distribution found for securegate-nonexistent-package-7f3a==1.0.0"", ""ERROR:pip_audit._cli:Failed to install packages: ['/tmp/tmppxaxmcl0/bin/python3.13', '-m', 'pip', 'install', '--no-input', '--keyring-provider=subprocess', '--dry-run', '--report', '/tmp/tmpxcwoph0m/t""]",3.865
+pip-audit,unknown-package,2,urllib3,1,findings,missing,False,[],"[""ERROR:pip_audit._virtual_env:internal pip failure: ERROR: Could not find a version that satisfies the requirement securegate-nonexistent-package-7f3a==1.0.0 (from versions: none)"", ""ERROR: No matching distribution found for securegate-nonexistent-package-7f3a==1.0.0"", ""ERROR:pip_audit._cli:Failed to install packages: ['/tmp/tmpmmdxn0yf/bin/python3.13', '-m', 'pip', 'install', '--no-input', '--keyring-provider=subprocess', '--dry-run', '--report', '/tmp/tmpu16s9a0k/t""]",3.808
+pip-audit,unknown-package,3,urllib3,1,findings,missing,False,[],"[""ERROR:pip_audit._virtual_env:internal pip failure: ERROR: Could not find a version that satisfies the requirement securegate-nonexistent-package-7f3a==1.0.0 (from versions: none)"", ""ERROR: No matching distribution found for securegate-nonexistent-package-7f3a==1.0.0"", ""ERROR:pip_audit._cli:Failed to install packages: ['/tmp/tmpp0zmdzxp/bin/python3.13', '-m', 'pip', 'install', '--no-input', '--keyring-provider=subprocess', '--dry-run', '--report', '/tmp/tmppng69hvn/t""]",3.709
+pip-audit,malformed-line,1,urllib3,1,findings,missing,False,[],"[""ERROR:pip_audit._cli:requirement file /tmp/sg7_pip-audit_malformed-line_a_932c7x/proj/requirements.txt contains invalid specifier at line 3: Invalid requirement: : Expected semicolon (after name with ""]",0.343
+pip-audit,malformed-line,2,urllib3,1,findings,missing,False,[],"[""ERROR:pip_audit._cli:requirement file /tmp/sg7_pip-audit_malformed-line_qkvn5jzx/proj/requirements.txt contains invalid specifier at line 3: Invalid requirement: : Expected semicolon (after name with ""]",0.342
+pip-audit,malformed-line,3,urllib3,1,findings,missing,False,[],"[""ERROR:pip_audit._cli:requirement file /tmp/sg7_pip-audit_malformed-line_a4uoclcw/proj/requirements.txt contains invalid specifier at line 3: Invalid requirement: : Expected semicolon (after name with ""]",0.338
+pip-audit,empty-manifest,1,,0,clean,valid,False,[],[],3.631
+pip-audit,empty-manifest,2,,0,clean,valid,False,[],[],3.642
+pip-audit,empty-manifest,3,,0,clean,valid,False,[],[],3.639
+pip-audit,no-manifest,1,urllib3,1,findings,missing,False,[],"[""ERROR:pip_audit._cli:invalid requirements input: /tmp/sg7_pip-audit_no-manifest_fj4xj08o/proj/requirements.txt""]",0.343
+pip-audit,no-manifest,2,urllib3,1,findings,missing,False,[],"[""ERROR:pip_audit._cli:invalid requirements input: /tmp/sg7_pip-audit_no-manifest_gvnw1nso/proj/requirements.txt""]",0.346
+pip-audit,no-manifest,3,urllib3,1,findings,missing,False,[],"[""ERROR:pip_audit._cli:invalid requirements input: /tmp/sg7_pip-audit_no-manifest_92wspixa/proj/requirements.txt""]",0.346
+pip-audit,include-only,1,urllib3,1,findings,valid,True,[],[],3.677
+pip-audit,include-only,2,urllib3,1,findings,valid,True,[],[],3.671
+pip-audit,include-only,3,urllib3,1,findings,valid,True,[],[],3.675
+pip-audit,pyproject-only,1,urllib3,1,findings,missing,False,[],"[""ERROR:pip_audit._cli:invalid requirements input: /tmp/sg7_pip-audit_pyproject-only_rgg3ae87/proj/requirements.txt""]",0.346
+pip-audit,pyproject-only,2,urllib3,1,findings,missing,False,[],"[""ERROR:pip_audit._cli:invalid requirements input: /tmp/sg7_pip-audit_pyproject-only_pcr8coee/proj/requirements.txt""]",0.343
+pip-audit,pyproject-only,3,urllib3,1,findings,missing,False,[],"[""ERROR:pip_audit._cli:invalid requirements input: /tmp/sg7_pip-audit_pyproject-only_9paie447/proj/requirements.txt""]",0.342
+pip-audit,db-unreachable,1,urllib3,1,findings,valid,True,[],[],3.663
+pip-audit,db-unreachable,2,urllib3,1,findings,valid,True,[],[],3.652
+pip-audit,db-unreachable,3,urllib3,1,findings,valid,True,[],[],3.652
