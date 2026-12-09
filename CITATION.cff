@@ -10,11 +10,17 @@ authors:
     given-names: Dharmendrasinh
     affiliation: "Marwadi University, Rajkot, India"
 license: MIT
-doi: "10.5281/zenodo.24454543"
+doi: "10.5281/zenodo.24454542"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.24454543"
+    value: "10.5281/zenodo.24454542"
     description: "SecureGate software, all versions (Zenodo concept DOI)"
+  - type: doi
+    value: "10.5281/zenodo.24999268"
+    description: "SecureGate software, version 1.1.0"
+  - type: doi
+    value: "10.5281/zenodo.24454543"
+    description: "SecureGate software, version 1.0.0-exp02"
   - type: doi
     value: "10.5281/zenodo.24454737"
     description: "Experiment results dataset, EXP-01 pilot and EXP-02 final study (version exp02-final)"
