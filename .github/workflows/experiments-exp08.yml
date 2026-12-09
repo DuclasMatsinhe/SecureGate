@@ -1,0 +1,145 @@
+# EXP-08: a hardened exit-code baseline (S0+: scanners' native strict options) paired with S0 on the
+# EXP-02 L2/R and EXP-03 H cells, plus two sanity checks (pip-audit on flasky without --no-deps/--disable-pip;
+# Semgrep syntax-error probe). Runs only when semester8-exp08-run is pushed (or by manual dispatch).
+# Results are added as a new folder under EXP-08/ on semester8-exp02-results; nothing is overwritten.
+name: experiments-exp08
+
+on:
+  push:
+    branches: [semester8-exp08-run]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: exp08
+  cancel-in-progress: false
+
+env:
+  PYTHON_VERSION: "3.13"
+  SEMGREP_VERSION: "1.180.0"
+  PIP_AUDIT_VERSION: "2.10.1"
+  GITLEAKS_VERSION: "8.30.1"
+  GITLEAKS_SHA256: "551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb"
+  EXP: SecureGate_Project/experiments/EXP-08-hardened-baseline
+  EXP02: SecureGate_Project/experiments/EXP-02
+  RESULTS_BRANCH: semester8-exp02-results
+
+jobs:
+  run:
+    name: ${{ matrix.shard == 'sanity' && 'sanity checks' || format('shard {0}', matrix.shard) }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: ["sanity", "1/14", "2/14", "3/14", "4/14", "5/14", "6/14", "7/14", "8/14", "9/14", "10/14", "11/14", "12/14", "13/14", "14/14"]
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+
+      - name: Install pinned scanners and test dependencies
+        run: |
+          set -euo pipefail
+          python -m pip install --quiet -r requirements-dev.txt
+          python -m venv "$RUNNER_TEMP/scanners"
+          "$RUNNER_TEMP/scanners/bin/pip" install --quiet "semgrep==${SEMGREP_VERSION}" "pip-audit==${PIP_AUDIT_VERSION}"
+          curl -sSfL -o "$RUNNER_TEMP/gitleaks.tgz" \
+            "https://github.com/gitleaks/gitleaks/releases/download/v${GITLEAKS_VERSION}/gitleaks_${GITLEAKS_VERSION}_linux_x64.tar.gz"
+          echo "${GITLEAKS_SHA256}  $RUNNER_TEMP/gitleaks.tgz" | sha256sum -c -
+          mkdir -p "$RUNNER_TEMP/bin" && tar -xzf "$RUNNER_TEMP/gitleaks.tgz" -C "$RUNNER_TEMP/bin" gitleaks
+          for t in semgrep pysemgrep pip-audit; do
+            if [ -e "$RUNNER_TEMP/scanners/bin/$t" ]; then ln -s "$RUNNER_TEMP/scanners/bin/$t" "$RUNNER_TEMP/bin/$t"; fi
+          done
+          echo "$RUNNER_TEMP/bin" >> "$GITHUB_PATH"
+
+      - name: Run
+        id: harness
+        env:
+          SHARD: ${{ matrix.shard }}
+        run: |
+          set -euo pipefail
+          if [ "$SHARD" = "sanity" ]; then name=sanity; else name="X-$(echo "$SHARD" | cut -d/ -f1)"; fi
+          echo "name=$name" >> "$GITHUB_OUTPUT"
+          if [ "$SHARD" = "sanity" ]; then
+            python "$EXP/hardened.py" sanity --out "shards/$name" 2>&1 | tee "$RUNNER_TEMP/$name.log"
+          else
+            python "$EXP/hardened.py" run --shard "$SHARD" --reps 3 --out "shards/$name" 2>&1 | tee "$RUNNER_TEMP/$name.log"
+          fi
+
+      - name: Check that no synthetic token is stored, then pack
+        id: guard
+        if: always() && steps.harness.outputs.name != ''
+        env:
+          SHARD_NAME: ${{ steps.harness.outputs.name }}
+        run: |
+          set -euo pipefail
+          d="shards/$SHARD_NAME"
+          mkdir -p "$d" && cp "$RUNNER_TEMP/$SHARD_NAME.log" "$d/harness.log" || true
+          hits=$(grep -rhoE 'ghp_[A-Za-z0-9]{36}|AKIA[A-Z0-9]{16}' "$d" | grep -vxE 'AKIAIOSFODNN7EXAMPLE|AKIAI44QH8DHBEXAMPLE' | sort -u || true)
+          if [ -n "$hits" ]; then echo "$hits" | cut -c1-8 | sed 's/$/... (token pattern)/'; exit 1; fi
+          if [ -d "$d/runs" ]; then tar -czf "$d/runs.tar.gz" -C "$d" runs && rm -rf "${d:?}/runs"; fi
+
+      - name: Upload shard (only if the token check passed)
+        if: always() && steps.harness.outputs.name != '' && steps.guard.outcome == 'success'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: exp08-${{ steps.harness.outputs.name }}
+          path: shards/
+          retention-days: 90
+
+  collect:
+    needs: run
+    if: always()
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: write   # only to add results to the separate results branch
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+
+      - name: Download shards
+        uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7.0.0
+        with:
+          pattern: exp08-*
+          path: downloaded
+          merge-multiple: true
+
+      - name: Analyse
+        run: |
+          set -euo pipefail
+          python -m pip install --quiet -r requirements-dev.txt
+          mkdir -p results && cp -r downloaded/. results/
+          python "$EXP/hardened.py" analyse results --out results/analysis
+          echo "EXP-08 workflow run $GITHUB_RUN_ID, commit $GITHUB_SHA, $(date -u +%FT%TZ)." > results/README.md
+          cat results/analysis/summary.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Add results to the results branch (new folder, no force push)
+        run: |
+          set -euo pipefail
+          dest="EXP-08/run-${GITHUB_RUN_ID}"
+          mv results /tmp/results
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch -q origin "$RESULTS_BRANCH" && git checkout -q -B "$RESULTS_BRANCH" FETCH_HEAD
+          test ! -e "$dest" || { echo "$dest already exists"; exit 1; }
+          mkdir -p "$dest" && cp -r /tmp/results/. "$dest/"
+          git add "$dest"
+          git commit -q -m "EXP-08 results, run $GITHUB_RUN_ID [skip ci]"
+          git push -q origin "$RESULTS_BRANCH"
