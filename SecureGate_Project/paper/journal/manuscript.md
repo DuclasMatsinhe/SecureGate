@@ -309,7 +309,7 @@ Next, we will extend SecureGate to other ecosystems (JavaScript, containers) and
 
 **Author contributions (CRediT).** Duclas Argentina Francisco Matsinhe: Conceptualization, Methodology, Software, Investigation, Data curation, Formal analysis, Visualization, Writing – original draft. Dharmendrasinh Zala: Supervision, Methodology, Validation, Writing – review and editing.
 
-**Corresponding author.** Dharmendrasinh Zala, {{ZALA_EMAIL}}
+**Corresponding author.** Dharmendrasinh Zala, dharmendrasinh.zala@marwadieducation.edu.in
 
 **ORCID.** Duclas Argentina Francisco Matsinhe: 0009-0005-2339-7148; Dharmendrasinh Zala: 0000-0002-6247-9091.
 

@@ -36,7 +36,7 @@ Yours sincerely,
 
 Dharmendrasinh Zala (corresponding author)
 
-[CONFIRM: Dr. Zala's e-mail]
+dharmendrasinh.zala@marwadieducation.edu.in
 
 ORCID 0000-0002-6247-9091
 

@@ -172,7 +172,7 @@ doc = r"""%% SecureGate manuscript for Software Quality Journal (Springer Nature
 
 \author[1]{\fnm{Duclas Argentina Francisco} \sur{Matsinhe}}
 
-\author*[1]{\fnm{Dharmendrasinh} \sur{Zala}}\email{\textcolor{red}{[Dr. Zala's e-mail]}}
+\author*[1]{\fnm{Dharmendrasinh} \sur{Zala}}\email{dharmendrasinh.zala@marwadieducation.edu.in}
 
 \affil*[1]{\orgdiv{Department of Information and Communication Technology, Faculty of Engineering and Technology}, \orgname{Marwadi University}, \orgaddress{\city{Rajkot}, \state{Gujarat}, \country{India}}}
 
