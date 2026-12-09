@@ -1,0 +1,1516 @@
+\begin{thebibliography}{}
+\renewcommand{\doi}[1]{\url{https://doi.org/#1}}
+\bibcommenthead
+
+\bibitem [\protect \citeauthoryear {%
+A{\"i}dasso%
+, Bordeleau%
+\BCBL {}\ \BBA {} Tizghadam%
+}{%
+A{\"i}dasso%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2025}}%
+}]{%
+aidasso2025illusion}
+\APACinsertmetastar {%
+aidasso2025illusion}%
+\begin{APACrefauthors}%
+A{\"i}dasso, H.%
+, Bordeleau, F.%
+\BCBL {} Tizghadam, A.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2025}{}{}.
+\newblock
+\APACrefbtitle {On the Illusion of Success: An Empirical Study of Build Reruns
+  and Silent Failures in Industrial {CI}.} {On the illusion of success: An
+  empirical study of build reruns and silent failures in industrial {CI}.}
+\newblock
+\APAChowpublished {arXiv preprint arXiv:2509.14347}.
+\newblock
+\APACrefnote{\url{https://doi.org/10.48550/arXiv.2509.14347}}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+{AWS Labs}%
+}{%
+{AWS Labs}%
+}{%
+{\protect \APACyear {2026}}%
+}]{%
+aws2026ash}
+\APACinsertmetastar {%
+aws2026ash}%
+\begin{APACrefauthors}%
+{AWS Labs}%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2026}{}{}.
+\newblock
+\APACrefbtitle {Set the gate.} {Set the gate.}
+\newblock
+\APAChowpublished {ASH -- Automated Security Helper documentation}.
+\newblock
+\begin{APACrefURL}
+  {\url{https://awslabs.github.io/automated-security-helper/main/how-to/set-the-gate/}}
+  \end{APACrefURL}
+\newblock
+\APACrefnote{Accessed 9 December 2026}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Barr%
+, Harman%
+, McMinn%
+, Shahbaz%
+\BCBL {}\ \BBA {} Yoo%
+}{%
+Barr%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2015}}%
+}]{%
+barr2015oracle}
+\APACinsertmetastar {%
+barr2015oracle}%
+\begin{APACrefauthors}%
+Barr, E.T.%
+, Harman, M.%
+, McMinn, P.%
+, Shahbaz, M.%
+\BCBL {} Yoo, S.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2015}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {The Oracle Problem in Software Testing: A Survey} {The
+  oracle problem in software testing: A survey}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{{IEEE Transactions on Software
+  Engineering}}{41}{5}{507--525,}
+\newblock
+\begin{APACrefDOI} \doi{10.1109/TSE.2014.2372785} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Barrak%
+, Ksontini%
+, Atike%
+\BCBL {}\ \BBA {} Jaafar%
+}{%
+Barrak%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2025}}%
+}]{%
+barrak2025faasguard}
+\APACinsertmetastar {%
+barrak2025faasguard}%
+\begin{APACrefauthors}%
+Barrak, A.%
+, Ksontini, E.%
+, Atike, R.%
+\BCBL {} Jaafar, F.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2025}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {{FaaSGuard}: Secure {CI/CD} for Serverless Applications
+  -- An {OpenFaaS} Case Study} {{FaaSGuard}: Secure {CI/CD} for serverless
+  applications -- an {OpenFaaS} case study}.{\BBCQ}
+\newblock
+ \APACrefbtitle {{Proceedings of the 2025 IEEE International Conference on
+  Source Code Analysis and Manipulation (SCAM)}} {{Proceedings of the 2025 IEEE
+  International Conference on Source Code Analysis and Manipulation (SCAM)}}\
+  (\BPGS\ 110--115).
+\newblock
+\APACrefnote{\url{https://doi.org/10.1109/SCAM67354.2025.00018}}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Basak%
+, Cox%
+, Reaves%
+\BCBL {}\ \BBA {} Williams%
+}{%
+Basak%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2023}}%
+}]{%
+basak2023secrets}
+\APACinsertmetastar {%
+basak2023secrets}%
+\begin{APACrefauthors}%
+Basak, S.K.%
+, Cox, J.%
+, Reaves, B.%
+\BCBL {} Williams, L.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2023}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {A Comparative Study of Software Secrets Reporting by
+  Secret Detection Tools} {A comparative study of software secrets reporting by
+  secret detection tools}.{\BBCQ}
+\newblock
+ \APACrefbtitle {{Proceedings of the ACM/IEEE International Symposium on
+  Empirical Software Engineering and Measurement (ESEM)}.} {{Proceedings of the
+  ACM/IEEE International Symposium on Empirical Software Engineering and
+  Measurement (ESEM)}.}
+\newblock
+\APACrefnote{\url{https://doi.org/10.1109/ESEM56168.2023.10304853}}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Bedjaoui%
+, Kazi~Tani%
+\BCBL {}\ \BBA {} Benslimane%
+}{%
+Bedjaoui%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2026}}%
+}]{%
+bedjaoui2026gates}
+\APACinsertmetastar {%
+bedjaoui2026gates}%
+\begin{APACrefauthors}%
+Bedjaoui, M.%
+, Kazi~Tani, M.Y.%
+\BCBL {} Benslimane, S.M.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2026}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Evaluating Static Security Gates and Learned Detectors
+  on {LLM}-Generated Code in {CI/CD} Pipelines} {Evaluating static security
+  gates and learned detectors on {LLM}-generated code in {CI/CD}
+  pipelines}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{{IEEE Access}}{14}{}{161159--161182,}
+\newblock
+\begin{APACrefDOI} \doi{10.1109/ACCESS.2026.3743230} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Chandramouli%
+, Kautz%
+\BCBL {}\ \BBA {} Torres-Arias%
+}{%
+Chandramouli%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2024}}%
+}]{%
+chandramouli2024nist}
+\APACinsertmetastar {%
+chandramouli2024nist}%
+\begin{APACrefauthors}%
+Chandramouli, R.%
+, Kautz, F.%
+\BCBL {} Torres-Arias, S.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2024}{}{}.
+\newblock
+\APACrefbtitle {Strategies for the Integration of Software Supply Chain
+  Security in {DevSecOps} {CI/CD} Pipelines} {Strategies for the integration of
+  software supply chain security in {DevSecOps} {CI/CD} pipelines}\
+  \APACbVolEdTR {}{NIST Special Publication\ \BNUM\ 800-204D}.
+\newblock
+\APACaddressInstitution{Gaithersburg, MD}{National Institute of Standards and
+  Technology}.
+\newblock
+\APACrefnote{\url{https://doi.org/10.6028/NIST.SP.800-204D}}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Durieux%
+, Le~Goues%
+, Hilton%
+\BCBL {}\ \BBA {} Abreu%
+}{%
+Durieux%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2020}}%
+}]{%
+durieux2020restarted}
+\APACinsertmetastar {%
+durieux2020restarted}%
+\begin{APACrefauthors}%
+Durieux, T.%
+, Le~Goues, C.%
+, Hilton, M.%
+\BCBL {} Abreu, R.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2020}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Empirical Study of Restarted and Flaky Builds on {Travis
+  CI}} {Empirical study of restarted and flaky builds on {Travis CI}}.{\BBCQ}
+\newblock
+ \APACrefbtitle {{Proceedings of the 17th International Conference on Mining
+  Software Repositories (MSR '20)}} {{Proceedings of the 17th International
+  Conference on Mining Software Repositories (MSR '20)}}\ (\BPGS\ 254--264).
+\newblock
+\APACrefnote{\url{https://doi.org/10.1145/3379597.3387460}}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Fanning%
+\ \BBA {} Golding%
+}{%
+Fanning%
+\ \BBA {} Golding%
+}{%
+{\protect \APACyear {2020}}%
+}]{%
+sarif2020}
+\APACinsertmetastar {%
+sarif2020}%
+\begin{APACrefauthors}%
+Fanning, M.C.%
+\BCBT {}\ \BBA {} Golding, L.J.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2020}{}{}.
+\newblock
+\APACrefbtitle {Static Analysis Results Interchange Format ({SARIF}) Version
+  2.1.0.} {Static analysis results interchange format ({SARIF}) version 2.1.0.}
+\newblock
+\APAChowpublished {OASIS Standard}.
+\newblock
+\begin{APACrefURL}
+  {\url{https://docs.oasis-open.org/sarif/sarif/v2.1.0/os/sarif-v2.1.0-os.html}}
+  \end{APACrefURL}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Gangaiah%
+, Pappu%
+\BCBL {}\ \BBA {} Thanvi%
+}{%
+Gangaiah%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2026}}%
+}]{%
+gangaiah2026erp}
+\APACinsertmetastar {%
+gangaiah2026erp}%
+\begin{APACrefauthors}%
+Gangaiah, Y.K.%
+, Pappu, K.%
+\BCBL {} Thanvi, Y.S.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2026}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {{DevSecOps}-Driven Security Controls for {ERP} Release
+  Pipelines} {{DevSecOps}-driven security controls for {ERP} release
+  pipelines}.{\BBCQ}
+\newblock
+ \APACrefbtitle {{Proceedings of the 14th International Symposium on Digital
+  Forensics and Security (ISDFS)}} {{Proceedings of the 14th International
+  Symposium on Digital Forensics and Security (ISDFS)}}\ (\BPGS\ 1--6).
+\newblock
+\APACrefnote{\url{https://doi.org/10.1109/ISDFS69419.2026.11459076}}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+{GitLab}%
+}{%
+{GitLab}%
+}{%
+{\protect \APACyear {2026}}%
+{\protect \APACexlab {{\protect \BCnt {1}}}}}]{%
+gitlab2026policies}
+\APACinsertmetastar {%
+gitlab2026policies}%
+\begin{APACrefauthors}%
+{GitLab}%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2026{\protect \BCnt {1}}}{}{}.
+\newblock
+\APACrefbtitle {Merge request approval policies.} {Merge request approval
+  policies.}
+\newblock
+\APAChowpublished {GitLab documentation}.
+\newblock
+\begin{APACrefURL}
+  {\url{https://docs.gitlab.com/ee/user/application_security/policies/scan-result-policies}}
+  \end{APACrefURL}
+\newblock
+\APACrefnote{Accessed 9 December 2026}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+{GitLab}%
+}{%
+{GitLab}%
+}{%
+{\protect \APACyear {2026}}%
+{\protect \APACexlab {{\protect \BCnt {2}}}}}]{%
+gitlab2026issue}
+\APACinsertmetastar {%
+gitlab2026issue}%
+\begin{APACrefauthors}%
+{GitLab}%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2026{\protect \BCnt {2}}}{}{}.
+\newblock
+\APACrefbtitle {Security gap: failed dependency scanner with
+  allow\_failure:true bypasses approval policy (issue \#604648).} {Security
+  gap: failed dependency scanner with allow\_failure:true bypasses approval
+  policy (issue \#604648).}
+\newblock
+\APAChowpublished {GitLab issue tracker, gitlab-org/gitlab}.
+\newblock
+\begin{APACrefURL} {\url{https://gitlab.com/gitlab-org/gitlab/-/issues/604648}}
+  \end{APACrefURL}
+\newblock
+\APACrefnote{Accessed 9 December 2026}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+{Gitleaks}%
+}{%
+{Gitleaks}%
+}{%
+{\protect \APACyear {2026}}%
+}]{%
+gitleaks2026readme}
+\APACinsertmetastar {%
+gitleaks2026readme}%
+\begin{APACrefauthors}%
+{Gitleaks}%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2026}{}{}.
+\newblock
+\APACrefbtitle {Gitleaks: README, section ``Exit codes''.} {Gitleaks: Readme,
+  section ``exit codes''.}
+\newblock
+\APAChowpublished {GitHub repository gitleaks/gitleaks}.
+\newblock
+\begin{APACrefURL} {\url{https://github.com/gitleaks/gitleaks}}
+  \end{APACrefURL}
+\newblock
+\APACrefnote{Accessed 9 December 2026}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Hashmat%
+, Aljaali%
+, Shen%
+\BCBL {}\ \BBA {} Machiry%
+}{%
+Hashmat%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2024}}%
+}]{%
+hashmat2024insights}
+\APACinsertmetastar {%
+hashmat2024insights}%
+\begin{APACrefauthors}%
+Hashmat, F.%
+, Aljaali, Z.A.%
+, Shen, M.%
+\BCBL {} Machiry, A.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2024}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Insights from Running 24 Static Analysis Tools on Open
+  Source Software Repositories} {Insights from running 24 static analysis tools
+  on open source software repositories}.{\BBCQ}
+\newblock
+ \APACrefbtitle {{Information Systems Security (ICISS 2024)}} {{Information
+  Systems Security (ICISS 2024)}}\ (\BVOL\ 15416, \BPGS\ 225--245).
+\newblock
+\APACaddressPublisher{Cham}{Springer}.
+\newblock
+\APACrefnote{\url{https://doi.org/10.1007/978-3-031-80020-7_13}}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Hsueh%
+, Tsai%
+\BCBL {}\ \BBA {} Iyer%
+}{%
+Hsueh%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {1997}}%
+}]{%
+hsueh1997fault}
+\APACinsertmetastar {%
+hsueh1997fault}%
+\begin{APACrefauthors}%
+Hsueh, M\BHBI C.%
+, Tsai, T.K.%
+\BCBL {} Iyer, R.K.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{1997}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Fault Injection Techniques and Tools} {Fault injection
+  techniques and tools}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{{Computer}}{30}{4}{75--82,}
+\newblock
+\begin{APACrefDOI} \doi{10.1109/2.585157} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Jia%
+\ \BBA {} Harman%
+}{%
+Jia%
+\ \BBA {} Harman%
+}{%
+{\protect \APACyear {2011}}%
+}]{%
+jia2011mutation}
+\APACinsertmetastar {%
+jia2011mutation}%
+\begin{APACrefauthors}%
+Jia, Y.%
+\BCBT {}\ \BBA {} Harman, M.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2011}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {An Analysis and Survey of the Development of Mutation
+  Testing} {An analysis and survey of the development of mutation
+  testing}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{{IEEE Transactions on Software
+  Engineering}}{37}{5}{649--678,}
+\newblock
+\begin{APACrefDOI} \doi{10.1109/TSE.2010.62} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Kropp%
+, Koopman%
+\BCBL {}\ \BBA {} Siewiorek%
+}{%
+Kropp%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {1998}}%
+}]{%
+kropp1998robustness}
+\APACinsertmetastar {%
+kropp1998robustness}%
+\begin{APACrefauthors}%
+Kropp, N.P.%
+, Koopman, P.J.%
+\BCBL {} Siewiorek, D.P.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{1998}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Automated Robustness Testing of Off-the-Shelf Software
+  Components} {Automated robustness testing of off-the-shelf software
+  components}.{\BBCQ}
+\newblock
+ \APACrefbtitle {{Digest of Papers, 28th Annual International Symposium on
+  Fault-Tolerant Computing (FTCS-28)}} {{Digest of Papers, 28th Annual
+  International Symposium on Fault-Tolerant Computing (FTCS-28)}}\ (\BPGS\
+  230--239).
+\newblock
+\APACrefnote{\url{https://doi.org/10.1109/FTCS.1998.689474}}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Leotta%
+, Paparella%
+\BCBL {}\ \BBA {} Ricca%
+}{%
+Leotta%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2024}}%
+}]{%
+leotta2024mutta}
+\APACinsertmetastar {%
+leotta2024mutta}%
+\begin{APACrefauthors}%
+Leotta, M.%
+, Paparella, D.%
+\BCBL {} Ricca, F.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2024}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Mutta: A Novel Tool for {E2E} Web Mutation Testing}
+  {Mutta: A novel tool for {E2E} web mutation testing}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{{Software Quality Journal}}{32}{1}{5--26,}
+\newblock
+\begin{APACrefDOI} \doi{10.1007/s11219-023-09616-6} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Li%
+\ \protect \BOthers {.}}{%
+Li%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2023}}%
+}]{%
+li2023sast}
+\APACinsertmetastar {%
+li2023sast}%
+\begin{APACrefauthors}%
+Li, K.%
+, Chen, S.%
+, Fan, L.%
+, Feng, R.%
+, Liu, H.%
+, Liu, C.%
+\BDBL {}Chen, Y.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2023}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Comparison and Evaluation on Static Application Security
+  Testing ({SAST}) Tools for {Java}} {Comparison and evaluation on static
+  application security testing ({SAST}) tools for {Java}}.{\BBCQ}
+\newblock
+ \APACrefbtitle {{Proceedings of the 31st ACM Joint European Software
+  Engineering Conference and Symposium on the Foundations of Software
+  Engineering (ESEC/FSE 2023)}} {{Proceedings of the 31st ACM Joint European
+  Software Engineering Conference and Symposium on the Foundations of Software
+  Engineering (ESEC/FSE 2023)}}\ (\BPGS\ 921--933).
+\newblock
+\APACrefnote{\url{https://doi.org/10.1145/3611643.3616262}}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Lipp%
+, Banescu%
+\BCBL {}\ \BBA {} Pretschner%
+}{%
+Lipp%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2022}}%
+}]{%
+lipp2022static}
+\APACinsertmetastar {%
+lipp2022static}%
+\begin{APACrefauthors}%
+Lipp, S.%
+, Banescu, S.%
+\BCBL {} Pretschner, A.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2022}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {An Empirical Study on the Effectiveness of Static {C}
+  Code Analyzers for Vulnerability Detection} {An empirical study on the
+  effectiveness of static {C} code analyzers for vulnerability
+  detection}.{\BBCQ}
+\newblock
+ \APACrefbtitle {{Proceedings of the 31st ACM SIGSOFT International Symposium
+  on Software Testing and Analysis (ISSTA '22)}} {{Proceedings of the 31st ACM
+  SIGSOFT International Symposium on Software Testing and Analysis (ISSTA
+  '22)}}\ (\BPGS\ 544--555).
+\newblock
+\APACrefnote{\url{https://doi.org/10.1145/3533767.3534380}}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Liu%
+, Wang%
+, Liu%
+\BCBL {}\ \BBA {} Li%
+}{%
+Liu%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2026}}%
+}]{%
+liu2026python}
+\APACinsertmetastar {%
+liu2026python}%
+\begin{APACrefauthors}%
+Liu, Z.%
+, Wang, Z.%
+, Liu, H.%
+\BCBL {} Li, W.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2026}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {An Empirical Study on Static Application Security
+  Testing ({SAST}) Tools for {Python}} {An empirical study on static
+  application security testing ({SAST}) tools for {Python}}.{\BBCQ}
+\newblock
+ \APACrefbtitle {{Proceedings of the IEEE/ACM 48th International Conference on
+  Software Engineering (ICSE 2026)}.} {{Proceedings of the IEEE/ACM 48th
+  International Conference on Software Engineering (ICSE 2026)}.}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Lombardi%
+\ \BBA {} Fanton%
+}{%
+Lombardi%
+\ \BBA {} Fanton%
+}{%
+{\protect \APACyear {2023}}%
+}]{%
+lombardi2023cyberdevops}
+\APACinsertmetastar {%
+lombardi2023cyberdevops}%
+\begin{APACrefauthors}%
+Lombardi, F.%
+\BCBT {}\ \BBA {} Fanton, A.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2023}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {From {DevOps} to {DevSecOps} Is Not Enough.
+  {CyberDevOps}: An Extreme Shifting-Left Architecture to Bring Cybersecurity
+  within Software Security Lifecycle Pipeline} {From {DevOps} to {DevSecOps} is
+  not enough. {CyberDevOps}: An extreme shifting-left architecture to bring
+  cybersecurity within software security lifecycle pipeline}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{{Software Quality Journal}}{31}{2}{619--654,}
+\newblock
+\begin{APACrefDOI} \doi{10.1007/s11219-023-09619-3} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Luo%
+, Hariri%
+, Eloussi%
+\BCBL {}\ \BBA {} Marinov%
+}{%
+Luo%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2014}}%
+}]{%
+luo2014flaky}
+\APACinsertmetastar {%
+luo2014flaky}%
+\begin{APACrefauthors}%
+Luo, Q.%
+, Hariri, F.%
+, Eloussi, L.%
+\BCBL {} Marinov, D.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2014}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {An Empirical Analysis of Flaky Tests} {An empirical
+  analysis of flaky tests}.{\BBCQ}
+\newblock
+ \APACrefbtitle {{Proceedings of the 22nd ACM SIGSOFT International Symposium
+  on Foundations of Software Engineering (FSE 2014)}} {{Proceedings of the 22nd
+  ACM SIGSOFT International Symposium on Foundations of Software Engineering
+  (FSE 2014)}}\ (\BPGS\ 643--653).
+\newblock
+\APACrefnote{\url{https://doi.org/10.1145/2635868.2635920}}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Mandl%
+, Mandl%
+, H{\"a}usl%
+\BCBL {}\ \BBA {} Auch%
+}{%
+Mandl%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2026}}%
+}]{%
+mandl2026groundtruth}
+\APACinsertmetastar {%
+mandl2026groundtruth}%
+\begin{APACrefauthors}%
+Mandl, P.%
+, Mandl, P.%
+, H{\"a}usl, M.%
+\BCBL {} Auch, M.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2026}{}{}.
+\newblock
+\APACrefbtitle {A Ground-Truth-Based Evaluation of Vulnerability Detection
+  Across Multiple Ecosystems.} {A ground-truth-based evaluation of
+  vulnerability detection across multiple ecosystems.}
+\newblock
+\APAChowpublished {arXiv preprint arXiv:2604.21111}.
+\newblock
+\APACrefnote{\url{https://doi.org/10.48550/arXiv.2604.21111}}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Marijan%
+}{%
+Marijan%
+}{%
+{\protect \APACyear {2023}}%
+}]{%
+marijan2023prioritization}
+\APACinsertmetastar {%
+marijan2023prioritization}%
+\begin{APACrefauthors}%
+Marijan, D.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2023}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Comparative Study of Machine Learning Test Case
+  Prioritization for Continuous Integration Testing} {Comparative study of
+  machine learning test case prioritization for continuous integration
+  testing}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{{Software Quality Journal}}{31}{4}{1415--1438,}
+\newblock
+\begin{APACrefDOI} \doi{10.1007/s11219-023-09646-0} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Mendon{\c{c}}a%
+\ \BBA {} Kalinowski%
+}{%
+Mendon{\c{c}}a%
+\ \BBA {} Kalinowski%
+}{%
+{\protect \APACyear {2022}}%
+}]{%
+mendonca2022rules}
+\APACinsertmetastar {%
+mendonca2022rules}%
+\begin{APACrefauthors}%
+Mendon{\c{c}}a, D.S.%
+\BCBT {}\ \BBA {} Kalinowski, M.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2022}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {An Empirical Investigation on the Challenges of Creating
+  Custom Static Analysis Rules for Defect Localization} {An empirical
+  investigation on the challenges of creating custom static analysis rules for
+  defect localization}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{{Software Quality Journal}}{30}{3}{781--808,}
+\newblock
+\begin{APACrefDOI} \doi{10.1007/s11219-021-09580-z} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Miao%
+, Mordahl%
+, Soles%
+, Beideck%
+\BCBL {}\ \BBA {} Wei%
+}{%
+Miao%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2025}}%
+}]{%
+miao2025nondeterminism}
+\APACinsertmetastar {%
+miao2025nondeterminism}%
+\begin{APACrefauthors}%
+Miao, M.%
+, Mordahl, A.%
+, Soles, D.%
+, Beideck, A.%
+\BCBL {} Wei, S.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2025}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {An Extensive Empirical Study of Nondeterministic
+  Behavior in Static Analysis Tools} {An extensive empirical study of
+  nondeterministic behavior in static analysis tools}.{\BBCQ}
+\newblock
+ \APACrefbtitle {{Proceedings of the IEEE/ACM 47th International Conference on
+  Software Engineering (ICSE)}} {{Proceedings of the IEEE/ACM 47th
+  International Conference on Software Engineering (ICSE)}}\ (\BPGS\
+  1064--1076).
+\newblock
+\APACrefnote{\url{https://doi.org/10.1109/ICSE55347.2025.00125}}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Nguyen%
+}{%
+Nguyen%
+}{%
+{\protect \APACyear {2026}}%
+}]{%
+nguyen2026cost}
+\APACinsertmetastar {%
+nguyen2026cost}%
+\begin{APACrefauthors}%
+Nguyen, T\BHBI V.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2026}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Cost-Sensitive Security Controls for Continuous
+  Integration Pipelines} {Cost-sensitive security controls for continuous
+  integration pipelines}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{{Computers \& Security}}{171}{}{105124,}
+\newblock
+\begin{APACrefDOI} \doi{10.1016/j.cose.2026.105124} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Nogueira%
+\ \BBA {} Resende%
+}{%
+Nogueira%
+\ \BBA {} Resende%
+}{%
+{\protect \APACyear {2026}}%
+}]{%
+nogueira2026policy}
+\APACinsertmetastar {%
+nogueira2026policy}%
+\begin{APACrefauthors}%
+Nogueira, L.%
+\BCBT {}\ \BBA {} Resende, A.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2026}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Reusing Policy-as-Code Across {CI/CD} and {Kubernetes}
+  Admission Control: An Empirical Assessment of Governance Consistency}
+  {Reusing policy-as-code across {CI/CD} and {Kubernetes} admission control: An
+  empirical assessment of governance consistency}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{{Computers}}{15}{7}{453,}
+\newblock
+\begin{APACrefDOI} \doi{10.3390/computers15070453} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+{Open Source Security Foundation}%
+}{%
+{Open Source Security Foundation}%
+}{%
+{\protect \APACyear {2023}}%
+}]{%
+slsa2023}
+\APACinsertmetastar {%
+slsa2023}%
+\begin{APACrefauthors}%
+{Open Source Security Foundation}%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2023}{}{}.
+\newblock
+\APACrefbtitle {Supply-chain Levels for Software Artifacts ({SLSA})
+  Specification, Version 1.0.} {Supply-chain levels for software artifacts
+  ({SLSA}) specification, version 1.0.}
+\newblock
+\APAChowpublished {OpenSSF}.
+\newblock
+\begin{APACrefURL} {\url{https://slsa.dev/spec/v1.0}} \end{APACrefURL}
+\newblock
+\APACrefnote{Accessed 9 December 2026}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+{OWASP Foundation}%
+}{%
+{OWASP Foundation}%
+}{%
+{\protect \APACyear {2026}}%
+}]{%
+owasp2026gates}
+\APACinsertmetastar {%
+owasp2026gates}%
+\begin{APACrefauthors}%
+{OWASP Foundation}%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2026}{}{}.
+\newblock
+\APACrefbtitle {Security gates.} {Security gates.}
+\newblock
+\APAChowpublished {OWASP DevSecOps Guideline, Section 2-3-5}.
+\newblock
+\begin{APACrefURL}
+  {\url{https://owasp.github.io/DevSecOpsGuideline/2-Process/2-3-Build/2-3-5-Security-Gates/}}
+  \end{APACrefURL}
+\newblock
+\APACrefnote{Accessed 9 December 2026}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Parry%
+, Kapfhammer%
+, Hilton%
+\BCBL {}\ \BBA {} McMinn%
+}{%
+Parry%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2022}}%
+}]{%
+parry2022flaky}
+\APACinsertmetastar {%
+parry2022flaky}%
+\begin{APACrefauthors}%
+Parry, O.%
+, Kapfhammer, G.M.%
+, Hilton, M.%
+\BCBL {} McMinn, P.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2022}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {A Survey of Flaky Tests} {A survey of flaky
+  tests}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{{ACM Transactions on Software Engineering and
+  Methodology}}{31}{1}{1--74,}
+\newblock
+\begin{APACrefDOI} \doi{10.1145/3476105} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+{PyPA}%
+}{%
+{PyPA}%
+}{%
+{\protect \APACyear {2026}}%
+}]{%
+pipaudit2026}
+\APACinsertmetastar {%
+pipaudit2026}%
+\begin{APACrefauthors}%
+{PyPA}%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2026}{}{}.
+\newblock
+\APACrefbtitle {pip-audit 2.10.1: project description and documentation.}
+  {pip-audit 2.10.1: project description and documentation.}
+\newblock
+\APAChowpublished {Python Package Index (PyPI)}.
+\newblock
+\begin{APACrefURL} {\url{https://pypi.org/project/pip-audit/}} \end{APACrefURL}
+\newblock
+\APACrefnote{Accessed 9 December 2026}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+{Semgrep}%
+}{%
+{Semgrep}%
+}{%
+{\protect \APACyear {2026}}%
+{\protect \APACexlab {{\protect \BCnt {1}}}}}]{%
+semgrep2026cli}
+\APACinsertmetastar {%
+semgrep2026cli}%
+\begin{APACrefauthors}%
+{Semgrep}%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2026{\protect \BCnt {1}}}{}{}.
+\newblock
+\APACrefbtitle {{CLI} reference.} {{CLI} reference.}
+\newblock
+\APAChowpublished {Semgrep documentation}.
+\newblock
+\begin{APACrefURL} {\url{https://docs.semgrep.dev/cli-reference}}
+  \end{APACrefURL}
+\newblock
+\APACrefnote{Accessed 9 December 2026}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+{Semgrep}%
+}{%
+{Semgrep}%
+}{%
+{\protect \APACyear {2026}}%
+{\protect \APACexlab {{\protect \BCnt {2}}}}}]{%
+semgrep2026blocking}
+\APACinsertmetastar {%
+semgrep2026blocking}%
+\begin{APACrefauthors}%
+{Semgrep}%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2026{\protect \BCnt {2}}}{}{}.
+\newblock
+\APACrefbtitle {Handling blocking findings and errors.} {Handling blocking
+  findings and errors.}
+\newblock
+\APAChowpublished {Semgrep documentation}.
+\newblock
+\begin{APACrefURL}
+  {\url{https://semgrep.dev/docs/semgrep-ci/configuring-blocking-and-errors-in-ci}}
+  \end{APACrefURL}
+\newblock
+\APACrefnote{Accessed 9 December 2026}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Tan%
+, Singer%
+\BCBL {}\ \BBA {} Anagnostopoulos%
+}{%
+Tan%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2026}}%
+}]{%
+tan2026attesting}
+\APACinsertmetastar {%
+tan2026attesting}%
+\begin{APACrefauthors}%
+Tan, Z.%
+, Singer, J.%
+\BCBL {} Anagnostopoulos, C.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2026}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Attesting {LLM} Pipelines: Enforcing Verifiable Training
+  and Release Claims} {Attesting {LLM} pipelines: Enforcing verifiable training
+  and release claims}.{\BBCQ}
+\newblock
+ \APACrefbtitle {{Companion Proceedings of the 34th ACM International
+  Conference on the Foundations of Software Engineering (FSE Companion '26)}.}
+  {{Companion Proceedings of the 34th ACM International Conference on the
+  Foundations of Software Engineering (FSE Companion '26)}.}
+\newblock
+\APACrefnote{Preprint arXiv:2603.28988.
+  \url{https://doi.org/10.48550/arXiv.2603.28988}}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Torres-Arias%
+, Afzali%
+, Kuppusamy%
+, Curtmola%
+\BCBL {}\ \BBA {} Cappos%
+}{%
+Torres-Arias%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2019}}%
+}]{%
+torresarias2019intoto}
+\APACinsertmetastar {%
+torresarias2019intoto}%
+\begin{APACrefauthors}%
+Torres-Arias, S.%
+, Afzali, H.%
+, Kuppusamy, T.K.%
+, Curtmola, R.%
+\BCBL {} Cappos, J.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2019}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {in-toto: Providing Farm-to-Table Guarantees for Bits and
+  Bytes} {in-toto: Providing farm-to-table guarantees for bits and
+  bytes}.{\BBCQ}
+\newblock
+ \APACrefbtitle {{Proceedings of the 28th USENIX Security Symposium}}
+  {{Proceedings of the 28th USENIX Security Symposium}}\ (\BPGS\ 1393--1410).
+\newblock
+\begin{APACrefURL}
+  {\url{https://www.usenix.org/conference/usenixsecurity19/presentation/torres-arias}}
+  \end{APACrefURL}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Tran%
+, bin Ali%
+, Unterkalmsteiner%
+, B{\"o}rstler%
+\BCBL {}\ \BBA {} Chatzipetrou%
+}{%
+Tran%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2025}}%
+}]{%
+tran2025quality}
+\APACinsertmetastar {%
+tran2025quality}%
+\begin{APACrefauthors}%
+Tran, H.K.V.%
+, bin Ali, N.%
+, Unterkalmsteiner, M.%
+, B{\"o}rstler, J.%
+\BCBL {} Chatzipetrou, P.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2025}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Quality Attributes of Test Cases and Test Suites --
+  Importance \& Challenges from Practitioners' Perspectives} {Quality
+  attributes of test cases and test suites -- importance \& challenges from
+  practitioners' perspectives}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{{Software Quality Journal}}{33}{1}{9,}
+\newblock
+\begin{APACrefDOI} \doi{10.1007/s11219-024-09698-w} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+{United Nations, Department of Economic and Social Affairs}%
+}{%
+{United Nations, Department of Economic and Social Affairs}%
+}{%
+{\protect \APACyear {2026}}%
+}]{%
+un2026sdg9}
+\APACinsertmetastar {%
+un2026sdg9}%
+\begin{APACrefauthors}%
+{United Nations, Department of Economic and Social Affairs}%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2026}{}{}.
+\newblock
+\APACrefbtitle {Goal 9: Build resilient infrastructure, promote inclusive and
+  sustainable industrialization and foster innovation.} {Goal 9: Build
+  resilient infrastructure, promote inclusive and sustainable industrialization
+  and foster innovation.}
+\newblock
+\APAChowpublished {Sustainable Development Goals}.
+\newblock
+\begin{APACrefURL} {\url{https://sdgs.un.org/goals/goal9}} \end{APACrefURL}
+\newblock
+\APACrefnote{Accessed 9 December 2026}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Voggenreiter%
+, Angermeir%
+, Moy{\'o}n%
+, Sch{\"o}pp%
+\BCBL {}\ \BBA {} Bonvin%
+}{%
+Voggenreiter%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2024}}%
+}]{%
+voggenreiter2024findings}
+\APACinsertmetastar {%
+voggenreiter2024findings}%
+\begin{APACrefauthors}%
+Voggenreiter, M.%
+, Angermeir, F.%
+, Moy{\'o}n, F.%
+, Sch{\"o}pp, U.%
+\BCBL {} Bonvin, P.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2024}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Automated Security Findings Management: A Case Study in
+  Industrial {DevOps}} {Automated security findings management: A case study in
+  industrial {DevOps}}.{\BBCQ}
+\newblock
+ \APACrefbtitle {{Proceedings of the 46th International Conference on Software
+  Engineering: Software Engineering in Practice (ICSE-SEIP '24)}.}
+  {{Proceedings of the 46th International Conference on Software Engineering:
+  Software Engineering in Practice (ICSE-SEIP '24)}.}
+\newblock
+\APACrefnote{\url{https://doi.org/10.1145/3639477.3639744}}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Wilson%
+}{%
+Wilson%
+}{%
+{\protect \APACyear {1927}}%
+}]{%
+wilson1927probable}
+\APACinsertmetastar {%
+wilson1927probable}%
+\begin{APACrefauthors}%
+Wilson, E.B.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{1927}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Probable Inference, the Law of Succession, and
+  Statistical Inference} {Probable inference, the law of succession, and
+  statistical inference}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{{Journal of the American Statistical
+  Association}}{22}{158}{209--212,}
+\newblock
+\begin{APACrefDOI} \doi{10.1080/01621459.1927.10502953} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Zampetti%
+, Scalabrino%
+, Oliveto%
+, Canfora%
+\BCBL {}\ \BBA {} Di~Penta%
+}{%
+Zampetti%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2017}}%
+}]{%
+zampetti2017static}
+\APACinsertmetastar {%
+zampetti2017static}%
+\begin{APACrefauthors}%
+Zampetti, F.%
+, Scalabrino, S.%
+, Oliveto, R.%
+, Canfora, G.%
+\BCBL {} Di~Penta, M.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2017}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {How Open Source Projects Use Static Code Analysis Tools
+  in Continuous Integration Pipelines} {How open source projects use static
+  code analysis tools in continuous integration pipelines}.{\BBCQ}
+\newblock
+ \APACrefbtitle {{Proceedings of the 14th International Conference on Mining
+  Software Repositories (MSR)}} {{Proceedings of the 14th International
+  Conference on Mining Software Repositories (MSR)}}\ (\BPGS\ 334--344).
+\newblock
+\APACrefnote{\url{https://doi.org/10.1109/MSR.2017.2}}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Zampetti%
+\ \protect \BOthers {.}}{%
+Zampetti%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2020}}%
+}]{%
+zampetti2020bad}
+\APACinsertmetastar {%
+zampetti2020bad}%
+\begin{APACrefauthors}%
+Zampetti, F.%
+, Vassallo, C.%
+, Panichella, S.%
+, Canfora, G.%
+, Gall, H.%
+\BCBL {} Di~Penta, M.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2020}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {An Empirical Characterization of Bad Practices in
+  Continuous Integration} {An empirical characterization of bad practices in
+  continuous integration}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{{Empirical Software Engineering}}{25}{2}{1095--1135,}
+\newblock
+\begin{APACrefDOI} \doi{10.1007/s10664-019-09785-8} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Zhao%
+\ \protect \BOthers {.}}{%
+Zhao%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2023}}%
+}]{%
+zhao2023sca}
+\APACinsertmetastar {%
+zhao2023sca}%
+\begin{APACrefauthors}%
+Zhao, L.%
+, Chen, S.%
+, Xu, Z.%
+, Liu, C.%
+, Zhang, L.%
+, Wu, J.%
+\BDBL {}Liu, Y.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2023}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Software Composition Analysis for Vulnerability
+  Detection: An Empirical Study on {Java} Projects} {Software composition
+  analysis for vulnerability detection: An empirical study on {Java}
+  projects}.{\BBCQ}
+\newblock
+ \APACrefbtitle {{Proceedings of the 31st ACM Joint European Software
+  Engineering Conference and Symposium on the Foundations of Software
+  Engineering (ESEC/FSE 2023)}} {{Proceedings of the 31st ACM Joint European
+  Software Engineering Conference and Symposium on the Foundations of Software
+  Engineering (ESEC/FSE 2023)}}\ (\BPGS\ 960--972).
+\newblock
+\APACrefnote{\url{https://doi.org/10.1145/3611643.3616299}}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Zheng%
+\ \protect \BOthers {.}}{%
+Zheng%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2026}}%
+}]{%
+zheng2026gha}
+\APACinsertmetastar {%
+zheng2026gha}%
+\begin{APACrefauthors}%
+Zheng, L.%
+, Li, S.%
+, Huang, X.%
+, Huang, J.%
+, Lin, B.%
+, Chen, J.%
+\BCBL {} Xuan, J.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2026}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Why Do {GitHub Actions} Workflows Fail? {An} Empirical
+  Study} {Why do {GitHub Actions} workflows fail? {An} empirical study}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{{ACM Transactions on Software Engineering and
+  Methodology}}{35}{5}{1--29,}
+\newblock
+\begin{APACrefDOI} \doi{10.1145/3749371} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Zhu%
+, Hall%
+\BCBL {}\ \BBA {} May%
+}{%
+Zhu%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {1997}}%
+}]{%
+zhu1997adequacy}
+\APACinsertmetastar {%
+zhu1997adequacy}%
+\begin{APACrefauthors}%
+Zhu, H.%
+, Hall, P.A.V.%
+\BCBL {} May, J.H.R.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{1997}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Software Unit Test Coverage and Adequacy} {Software unit
+  test coverage and adequacy}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{{ACM Computing Surveys}}{29}{4}{366--427,}
+\newblock
+\begin{APACrefDOI} \doi{10.1145/267580.267590} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\end{thebibliography}
