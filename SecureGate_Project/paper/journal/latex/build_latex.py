@@ -170,9 +170,9 @@ doc = r"""%% SecureGate manuscript for Software Quality Journal (Springer Nature
 
 \title[Evidence-Aware Security Gating for CI/CD Pipelines]{""" + tex(title) + r"""}
 
-\author*[1]{\fnm{Duclas Argentina Francisco} \sur{Matsinhe}}\email{\textcolor{red}{[corresponding author e-mail to confirm]}}
+\author[1]{\fnm{Duclas Argentina Francisco} \sur{Matsinhe}}
 
-\author[1]{\fnm{Dharmendrasinh} \sur{Zala}}
+\author*[1]{\fnm{Dharmendrasinh} \sur{Zala}}\email{\textcolor{red}{[Dr. Zala's e-mail]}}
 
 \affil*[1]{\orgdiv{Department of Information and Communication Technology, Faculty of Engineering and Technology}, \orgname{Marwadi University}, \orgaddress{\city{Rajkot}, \state{Gujarat}, \country{India}}}
 
