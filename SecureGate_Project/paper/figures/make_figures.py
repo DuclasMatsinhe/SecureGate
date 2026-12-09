@@ -18,14 +18,15 @@ from matplotlib.patches import FancyBboxPatch
 
 for f in Path("/usr/share/texmf/fonts/opentype/public/tex-gyre").glob("texgyretermes-*.otf"):
     font_manager.fontManager.addfont(str(f))
-plt.rcParams.update({"font.family": "TeX Gyre Termes", "font.size": 9, "pdf.fonttype": 42,
+plt.rcParams.update({"font.family": "TeX Gyre Termes", "font.size": 9, "pdf.fonttype": 42, "ps.fonttype": 42,
+                     "hatch.linewidth": 0.8,
                      "axes.spines.top": False, "axes.spines.right": False})
 INK, QUIET, AXIS, GRID = "#1a1a1a", "#555555", "#8c8c8c", "#e3e3e3"
 BLUE, ORANGE, AQUA = "#257de0", "#f47230", "#00b894"   # validated categorical slots 1-3
 
 
 def save(fig, out, name):
-    for ext, kw in (("pdf", {}), ("png", {"dpi": 600})):
+    for ext, kw in (("pdf", {}), ("png", {"dpi": 600}), ("eps", {})):
         fig.savefig(out / f"{name}.{ext}", bbox_inches="tight", pad_inches=0.03, **kw)
     plt.close(fig)
 
@@ -61,18 +62,19 @@ def figure1(out):
 def figure2(metrics, out):
     m = json.load(open(metrics))
     arms = ["S0", "S1", "S2", "S3", "S3P"]
-    series = [("L2", "Real scanners, synthetic projects (L2, 37 cells)", BLUE),
-              ("R", "Real scanners, public projects (R, 45 cells)", ORANGE),
-              ("L1", "Simulated outputs (L1, 55 cells)", AQUA)]
+    # colour plus a distinct fill pattern per series, so the figure also reads in greyscale
+    series = [("L2", "Real scanners, synthetic projects (L2, 37 cells)", BLUE, ""),
+              ("R", "Real scanners, public projects (R, 45 cells)", ORANGE, "////"),
+              ("L1", "Simulated outputs (L1, 55 cells)", AQUA, "...")]
     fig, ax = plt.subplots(figsize=(6.4, 2.9))
     bw, gap = 0.24, 0.02
-    for i, (lvl, label, color) in enumerate(series):
+    for i, (lvl, label, color, hatch) in enumerate(series):
         per = m["levels"][lvl]["per_arm"]
         xs, ys = [], []
         for j, a in enumerate(arms):
             if a in per:
                 xs.append(j + (i - 1) * (bw + gap)); spr = per[a]["SPR_cells"]; ys.append(100 * spr["k"] / spr["n"])  # from counts: the stored rate is rounded
-        ax.bar(xs, ys, width=bw, color=color, label=label, zorder=3)
+        ax.bar(xs, ys, width=bw, color=color, label=label, zorder=3, hatch=hatch, edgecolor="white", linewidth=0)
         for x, y in zip(xs, ys):
             ax.text(x, y + 1.2, f"{y:.1f}" if y else "0", ha="center", va="bottom", fontsize=7.5, color=INK)
         if lvl == "L1":   # L1 has no S3P arm
