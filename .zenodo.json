@@ -1,5 +1,5 @@
 {
-  "title": "SecureGate: Evidence-Aware Security Gating for CI/CD Pipelines Using SAST, SCA and Secret Scanning (EXP-02 final)",
+  "title": "SecureGate: Evidence-Aware Security Gating for CI/CD Pipelines Using SAST, SCA and Secret Scanning (v1.1.0)",
   "upload_type": "software",
   "creators": [
     {
@@ -11,7 +11,7 @@
       "affiliation": "Marwadi University"
     }
   ],
-  "description": "Evidence-aware security gate for GitHub Actions (Semgrep, pip-audit, Gitleaks) with the EXP-02 controlled fault-injection study: frozen protocol (SHA-256 4716bbba6a3899cb2680b8455da6c171ae7e2f1c38ba97ff2f20cef4b2d30fed), harness, analysis script and reproduction script. Final run: GitHub Actions run 44892918564, 7,160 runs. Raw per-run results are on the branch semester8-exp02-results; see SecureGate_Project/experiments/EXP-02/VERIFY.md.",
+  "description": "Evidence-aware security gate for GitHub Actions (Semgrep, pip-audit, Gitleaks) and the harnesses of its evaluation: EXP-02 controlled fault injection (frozen protocol SHA-256 4716bbba6a3899cb2680b8455da6c171ae7e2f1c38ba97ff2f20cef4b2d30fed), EXP-03 pre-registered transfer to unseen projects, EXP-04 workflow survey, EXP-05 realistic rules, EXP-06 random corruption of real reports, EXP-07 scanner self-reporting and EXP-08 hardened exit-code baseline. Results: EXP-02 in doi:10.5281/zenodo.24454737; EXP-03 to EXP-08 in the results record (version 2: doi:10.5281/zenodo.24739170; version 3 adds EXP-08). Each experiment's README explains how to reproduce its numbers.",
   "keywords": [
     "DevSecOps",
     "CI/CD",
@@ -24,11 +24,22 @@
   ],
   "related_identifiers": [
     {
+      "identifier": "10.5281/zenodo.24454737",
+      "relation": "isSupplementedBy",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24739170",
+      "relation": "isSupplementedBy",
+      "scheme": "doi"
+    },
+    {
       "identifier": "https://github.com/DuclasMatsinhe/SecureGate/tree/semester8-exp02-results",
       "relation": "isSupplementedBy",
       "scheme": "url"
     }
   ],
   "license": "mit",
-  "notes": "Code: MIT licence. Experiment results, documentation and figures: CC BY 4.0 (see LICENSE-DATA.md)."
+  "notes": "Code: MIT licence. Experiment results, documentation and figures: CC BY 4.0 (see LICENSE-DATA.md).",
+  "version": "1.1.0"
 }
