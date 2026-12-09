@@ -1,0 +1,239 @@
+{
+  "files": {
+    "control.py": "def run(x):\n    return eval(x)\n",
+    "eval_before_error.py": "def run(x):\n    return eval(x)\n\ndef broken(:\n    pass\n",
+    "eval_after_error.py": "def broken(:\n    pass\n\ndef run(x):\n    return eval(x)\n",
+    "eval_inside_broken_function.py": "def run(x:\n    return eval(x)\n",
+    "eval_after_unclosed_string.py": "s = 'unterminated\n\ndef run(x):\n    return eval(x)\n",
+    "eval_after_bad_indent.py": "def run(x):\n  y = 1\n    return eval(x)\n"
+  },
+  "default": {
+    "exit": 0,
+    "errors": [
+      {
+        "type": [
+          "PartialParsing",
+          [
+            {
+              "path": "eval_after_unclosed_string.py",
+              "start": {
+                "line": 1,
+                "col": 5,
+                "offset": 0
+              },
+              "end": {
+                "line": 1,
+                "col": 6,
+                "offset": 1
+              }
+            }
+          ]
+        ],
+        "path": "eval_after_unclosed_string.py",
+        "message": "Syntax error at line eval_after_unclosed_string.py:1:\n `'` was unexpected"
+      },
+      {
+        "type": [
+          "PartialParsing",
+          [
+            {
+              "path": "eval_inside_broken_function.py",
+              "start": {
+                "line": 1,
+                "col": 1,
+                "offset": 0
+              },
+              "end": {
+                "line": 2,
+                "col": 19,
+                "offset": 29
+              }
+            }
+          ]
+        ],
+        "path": "eval_inside_broken_function.py",
+        "message": "Syntax error at line eval_inside_broken_function.py:1:\n `def run(x:\n    return eval(x)` was unexpected"
+      }
+    ],
+    "per_file": {
+      "control.py": {
+        "scanned": true,
+        "eval_found": true
+      },
+      "eval_before_error.py": {
+        "scanned": true,
+        "eval_found": true
+      },
+      "eval_after_error.py": {
+        "scanned": true,
+        "eval_found": true
+      },
+      "eval_inside_broken_function.py": {
+        "scanned": true,
+        "eval_found": false
+      },
+      "eval_after_unclosed_string.py": {
+        "scanned": true,
+        "eval_found": true
+      },
+      "eval_after_bad_indent.py": {
+        "scanned": true,
+        "eval_found": true
+      }
+    },
+    "stderr_tail": "               \n               \n\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n\u2502 Scan Status \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n  Scanning 6 files tracked by git with 2 Code rules:\n  Scanning 6 files with 2 python rules.\n                \n                \n\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n\u2502 Scan Summary \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\u2705 Scan completed successfully.\n \u2022 Findings: 5 (5 blocking)\n \u2022 Rules run: 2\n \u2022 Targets scanned: 6\n \u2022 Parsed lines: ~85.7%\n \u2022 No ignore information available\n \u2022 For a detailed list of skipped files and lines, run semgrep with the --verbose flag\nRan 2 rules on 6 files: 5 findings.\n"
+  },
+  "strict": {
+    "exit": 3,
+    "errors": [
+      {
+        "type": [
+          "PartialParsing",
+          [
+            {
+              "path": "eval_after_unclosed_string.py",
+              "start": {
+                "line": 1,
+                "col": 5,
+                "offset": 0
+              },
+              "end": {
+                "line": 1,
+                "col": 6,
+                "offset": 1
+              }
+            }
+          ]
+        ],
+        "path": "eval_after_unclosed_string.py",
+        "message": "Syntax error at line eval_after_unclosed_string.py:1:\n `'` was unexpected"
+      },
+      {
+        "type": [
+          "PartialParsing",
+          [
+            {
+              "path": "eval_inside_broken_function.py",
+              "start": {
+                "line": 1,
+                "col": 1,
+                "offset": 0
+              },
+              "end": {
+                "line": 2,
+                "col": 19,
+                "offset": 29
+              }
+            }
+          ]
+        ],
+        "path": "eval_inside_broken_function.py",
+        "message": "Syntax error at line eval_inside_broken_function.py:1:\n `def run(x:\n    return eval(x)` was unexpected"
+      }
+    ],
+    "per_file": {
+      "control.py": {
+        "scanned": true,
+        "eval_found": true
+      },
+      "eval_before_error.py": {
+        "scanned": true,
+        "eval_found": true
+      },
+      "eval_after_error.py": {
+        "scanned": true,
+        "eval_found": true
+      },
+      "eval_inside_broken_function.py": {
+        "scanned": true,
+        "eval_found": false
+      },
+      "eval_after_unclosed_string.py": {
+        "scanned": true,
+        "eval_found": true
+      },
+      "eval_after_bad_indent.py": {
+        "scanned": true,
+        "eval_found": true
+      }
+    },
+    "stderr_tail": "               \n               \n\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n\u2502 Scan Status \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n  Scanning 6 files tracked by git with 2 Code rules:\n  Scanning 6 files with 2 python rules.\n                \n                \n\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n\u2502 Scan Summary \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\u2705 Scan completed successfully.\n \u2022 Findings: 5 (5 blocking)\n \u2022 Rules run: 2\n \u2022 Targets scanned: 6\n \u2022 Parsed lines: ~85.7%\n \u2022 No ignore information available\n \u2022 For a detailed list of skipped files and lines, run semgrep with the --verbose flag\nRan 2 rules on 6 files: 5 findings.\n"
+  },
+  "strict_verbose": {
+    "exit": 3,
+    "errors": [
+      {
+        "type": [
+          "PartialParsing",
+          [
+            {
+              "path": "eval_after_unclosed_string.py",
+              "start": {
+                "line": 1,
+                "col": 5,
+                "offset": 0
+              },
+              "end": {
+                "line": 1,
+                "col": 6,
+                "offset": 1
+              }
+            }
+          ]
+        ],
+        "path": "eval_after_unclosed_string.py",
+        "message": "Syntax error at line eval_after_unclosed_string.py:1:\n `'` was unexpected"
+      },
+      {
+        "type": [
+          "PartialParsing",
+          [
+            {
+              "path": "eval_inside_broken_function.py",
+              "start": {
+                "line": 1,
+                "col": 1,
+                "offset": 0
+              },
+              "end": {
+                "line": 2,
+                "col": 19,
+                "offset": 29
+              }
+            }
+          ]
+        ],
+        "path": "eval_inside_broken_function.py",
+        "message": "Syntax error at line eval_inside_broken_function.py:1:\n `def run(x:\n    return eval(x)` was unexpected"
+      }
+    ],
+    "per_file": {
+      "control.py": {
+        "scanned": true,
+        "eval_found": true
+      },
+      "eval_before_error.py": {
+        "scanned": true,
+        "eval_found": true
+      },
+      "eval_after_error.py": {
+        "scanned": true,
+        "eval_found": true
+      },
+      "eval_inside_broken_function.py": {
+        "scanned": true,
+        "eval_found": false
+      },
+      "eval_after_unclosed_string.py": {
+        "scanned": true,
+        "eval_found": true
+      },
+      "eval_after_bad_indent.py": {
+        "scanned": true,
+        "eval_found": true
+      }
+    },
+    "stderr_tail": "  \u2022 eval_inside_broken_function.py (~100.0% of lines always skipped)\n\n     The following lines were skipped for all analysis:\n\n     \u2022 lines 1-2 due to exception \"PartialParsing\" raised during analysis\n\n                \n                \n\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n\u2502 Scan Summary \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\u2705 Scan completed successfully.\n \u2022 Findings: 5 (5 blocking)\n \u2022 Rules run: 2\n \u2022 Targets scanned: 6\n \u2022 Parsed lines: ~85.7%\n \u2022 No ignore information available\nRan 2 rules on 6 files: 5 findings.\nNot sending pseudonymous metrics since metrics are configured to OFF, registry usage is False, and login status is False\n"
+  },
+  "semgrep_version": "1.180.0"
+}

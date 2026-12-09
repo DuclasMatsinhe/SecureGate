@@ -1,0 +1,103 @@
+{
+  "L2/S0": {
+    "faulted": 37,
+    "silent_passes": [
+      "L2-F4-gitleaks",
+      "L2-F4-pip-audit",
+      "L2-F4-semgrep",
+      "L2-F5-gitleaks",
+      "L2-F5-pip-audit",
+      "L2-F5-semgrep",
+      "L2-F6-gitleaks",
+      "L2-F6-pip-audit",
+      "L2-F6-semgrep",
+      "L2-F7-gitleaks",
+      "L2-F7-pip-audit",
+      "L2-F7-semgrep",
+      "L2-F8-gitleaks",
+      "L2-F8-pip-audit",
+      "L2-F8-semgrep",
+      "L2-F9-pip-audit",
+      "L2-F9-semgrep"
+    ]
+  },
+  "L2/S0+": {
+    "faulted": 37,
+    "silent_passes": [
+      "L2-F4-gitleaks",
+      "L2-F4-pip-audit",
+      "L2-F4-semgrep",
+      "L2-F5-gitleaks",
+      "L2-F5-pip-audit",
+      "L2-F5-semgrep",
+      "L2-F6-gitleaks",
+      "L2-F6-pip-audit",
+      "L2-F6-semgrep",
+      "L2-F7-gitleaks",
+      "L2-F7-pip-audit",
+      "L2-F7-semgrep",
+      "L2-F8-gitleaks",
+      "L2-F8-pip-audit",
+      "L2-F8-semgrep",
+      "L2-F9-semgrep"
+    ]
+  },
+  "R/S0": {
+    "faulted": 45,
+    "silent_passes": [
+      "R-discover-flask-F4-pip-audit",
+      "R-flask-by-example-F4-pip-audit",
+      "R-flasky-F4-gitleaks",
+      "R-flasky-F4-pip-audit",
+      "R-flasky-F4-semgrep",
+      "R-flasky-F7-gitleaks",
+      "R-flasky-F7-pip-audit",
+      "R-flasky-F7-semgrep",
+      "R-microblog-F4-pip-audit",
+      "R-microblog-api-F4-pip-audit"
+    ]
+  },
+  "R/S0+": {
+    "faulted": 45,
+    "silent_passes": [
+      "R-discover-flask-F4-pip-audit",
+      "R-flask-by-example-F4-pip-audit",
+      "R-flasky-F4-gitleaks",
+      "R-flasky-F4-pip-audit",
+      "R-flasky-F4-semgrep",
+      "R-flasky-F7-gitleaks",
+      "R-flasky-F7-pip-audit",
+      "R-flasky-F7-semgrep",
+      "R-microblog-F4-pip-audit",
+      "R-microblog-api-F4-pip-audit"
+    ]
+  },
+  "H/S0": {
+    "faulted": 72,
+    "silent_passes": [
+      "H-cookiecutter-flask-F4-gitleaks",
+      "H-cookiecutter-flask-F4-pip-audit",
+      "H-cookiecutter-flask-F4-semgrep",
+      "H-cookiecutter-flask-F7-gitleaks",
+      "H-cookiecutter-flask-F7-pip-audit",
+      "H-cookiecutter-flask-F7-semgrep",
+      "H-flask-ask-F4-pip-audit",
+      "H-rq-dashboard-F4-pip-audit",
+      "H-traefik-manager-F4-gitleaks"
+    ]
+  },
+  "H/S0+": {
+    "faulted": 72,
+    "silent_passes": [
+      "H-cookiecutter-flask-F4-gitleaks",
+      "H-cookiecutter-flask-F4-pip-audit",
+      "H-cookiecutter-flask-F4-semgrep",
+      "H-cookiecutter-flask-F7-gitleaks",
+      "H-cookiecutter-flask-F7-pip-audit",
+      "H-cookiecutter-flask-F7-semgrep",
+      "H-flask-ask-F4-pip-audit",
+      "H-rq-dashboard-F4-pip-audit",
+      "H-traefik-manager-F4-gitleaks"
+    ]
+  }
+}

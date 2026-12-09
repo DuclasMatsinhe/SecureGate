@@ -1,0 +1,48 @@
+{
+  "level": "X",
+  "protocol": "EXP-08 v1",
+  "protocol_sha256": "9646ccdf4ff4cc7e75222b0e2be1da3f8f1b4be22e2588e5708410eda55c70e4",
+  "engine_version": "2.0.0.dev1",
+  "python": "3.13.18",
+  "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.39",
+  "runner": "GitHub Actions 1000000394",
+  "image": "ubuntu24",
+  "image_version": "20261129.29.1",
+  "github_run_id": "48241224410",
+  "github_sha": "3b8abc004fbc3078e2f03fef1699406d6a73a79c",
+  "started_utc": "2026-12-09T06:12:10+00:00",
+  "pip_audit_service": "pypi (live; audit date = started_utc)",
+  "git_commit": "3b8abc004fbc3078e2f03fef1699406d6a73a79c",
+  "semgrep_version": "1.180.0",
+  "pip-audit_version": "pip-audit 2.10.1",
+  "gitleaks_version": "8.30.1",
+  "hardening": {
+    "semgrep": [
+      "--strict",
+      "--error"
+    ],
+    "pip-audit": [
+      "--no-deps",
+      "--disable-pip",
+      "--strict"
+    ]
+  },
+  "shard": "3/14",
+  "reps": 3,
+  "cells": [
+    "L2-C-clean-history",
+    "L2-F4-pip-audit",
+    "L2-F1-semgrep",
+    "L2-F6-gitleaks+K-pip-audit",
+    "R-microblog-api-F2-pip-audit",
+    "R-flasky-F4-gitleaks",
+    "R-discover-flask-base",
+    "H-cookiecutter-flask-F4-semgrep",
+    "H-nyaa-F7-pip-audit",
+    "H-traefik-manager-F2-pip-audit",
+    "H-flask-jwt-extended-F4-gitleaks",
+    "H-rq-dashboard-base",
+    "H-flask-oauthlib-F4-semgrep"
+  ],
+  "finished_utc": "2026-12-09T06:12:11+00:00"
+}

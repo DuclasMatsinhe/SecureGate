@@ -1,0 +1,73 @@
+{
+  "repo": "flasky",
+  "commit": "3beedd640b9146b0bd65c8c2ecf402b01798bc33",
+  "requirements_txt": "# this requirements file is used by Heroku\n# requirements for other configurations are located in the requirements subdirectory\n-r requirements/heroku.txt\n",
+  "included_files": [
+    "requirements/common.txt",
+    "requirements/dev.txt",
+    "requirements/docker.txt",
+    "requirements/heroku.txt",
+    "requirements/prod.txt"
+  ],
+  "paper_options": {
+    "args": [
+      "-r",
+      "requirements.txt",
+      "--no-deps",
+      "--disable-pip"
+    ],
+    "exit": 0,
+    "dependencies": 0,
+    "with_vulns": 0,
+    "skipped": [],
+    "stderr_tail": "WARNING:pip_audit._cli:--no-deps is supported, but users are encouraged to fully hash their pinned dependencies\nWARNING:pip_audit._cli:Consider using a tool like `pip-compile`: https://pip-tools.readthedocs.io/en/latest/#using-hashes\nNo known vulnerabilities found\n"
+  },
+  "paper_options_strict": {
+    "args": [
+      "-r",
+      "requirements.txt",
+      "--no-deps",
+      "--disable-pip",
+      "--strict"
+    ],
+    "exit": 0,
+    "dependencies": 0,
+    "with_vulns": 0,
+    "skipped": [],
+    "stderr_tail": "WARNING:pip_audit._cli:--no-deps is supported, but users are encouraged to fully hash their pinned dependencies\nWARNING:pip_audit._cli:Consider using a tool like `pip-compile`: https://pip-tools.readthedocs.io/en/latest/#using-hashes\nNo known vulnerabilities found\n"
+  },
+  "default_options": {
+    "args": [
+      "-r",
+      "requirements.txt"
+    ],
+    "exit": 1,
+    "dependencies": null,
+    "stdout_head": "",
+    "stderr_tail": " ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        File \"/tmp/pip-build-env-r7g89izc/overlay/lib/python3.13/site-packages/setuptools/build_meta.py\", line 317, in run_setup\n          exec(code, locals())  # noqa: S102 # exec is intentional here\n          ~~~~^^^^^^^^^^^^^^^^\n        File \"<string>\", line 22, in <module>\n      ModuleNotFoundError: No module named 'imp'\n      [end of output]\n  \n  note: This error originates from a subprocess, and is likely not a problem with pip.\nERROR: Failed to build 'dominate' when getting requirements to build wheel\n\nERROR:pip_audit._cli:Failed to install packages: ['/tmp/tmp6qab_d7r/bin/python3.13', '-m', 'pip', 'install', '--no-input', '--keyring-provider=subprocess', '--dry-run', '--report', '/tmp/tmpqld4fznf/tmpxxj0f_0b', '-r', 'requirements.txt']\n"
+  },
+  "default_options_strict": {
+    "args": [
+      "-r",
+      "requirements.txt",
+      "--strict"
+    ],
+    "exit": 1,
+    "dependencies": null,
+    "stdout_head": "",
+    "stderr_tail": " ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        File \"/tmp/pip-build-env-zxeyw7dg/overlay/lib/python3.13/site-packages/setuptools/build_meta.py\", line 317, in run_setup\n          exec(code, locals())  # noqa: S102 # exec is intentional here\n          ~~~~^^^^^^^^^^^^^^^^\n        File \"<string>\", line 22, in <module>\n      ModuleNotFoundError: No module named 'imp'\n      [end of output]\n  \n  note: This error originates from a subprocess, and is likely not a problem with pip.\nERROR: Failed to build 'dominate' when getting requirements to build wheel\n\nERROR:pip_audit._cli:Failed to install packages: ['/tmp/tmp4ak4axei/bin/python3.13', '-m', 'pip', 'install', '--no-input', '--keyring-provider=subprocess', '--dry-run', '--report', '/tmp/tmpy2pmtluz/tmpnj5kaoz9', '-r', 'requirements.txt']\n"
+  },
+  "included_file_paper_options": {
+    "args": [
+      "-r",
+      "requirements/heroku.txt",
+      "--no-deps",
+      "--disable-pip"
+    ],
+    "exit": 1,
+    "dependencies": 3,
+    "with_vulns": 1,
+    "skipped": [],
+    "stderr_tail": "WARNING:pip_audit._cli:--no-deps is supported, but users are encouraged to fully hash their pinned dependencies\nWARNING:pip_audit._cli:Consider using a tool like `pip-compile`: https://pip-tools.readthedocs.io/en/latest/#using-hashes\nFound 4 known vulnerabilities in 1 package\n"
+  }
+}
