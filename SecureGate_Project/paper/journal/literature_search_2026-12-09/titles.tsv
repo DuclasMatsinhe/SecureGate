@@ -1,0 +1,179 @@
+query	title
+IX1a	FaaSGuard: Secure CI/CD for Serverless Applications – An OpenFaaS Case Study
+IX1b	Machine Learning-Based Vulnerability Detection in Source Code and Its Integration into CI/CD Pipelines
+IX1b	Assessing Static Analysis Tools for Security Vulnerability Detection: An Empirical Study
+IX1b	Hybrid Analyzer Based on the Integration of Static Analysis and Machine Learning
+IX1b	Evaluating Static Security Gates and Learned Detectors on LLM-Generated Code in CI/CD Pipelines
+IX1b	A Large-Scale Security-Oriented Static Analysis of Python Packages in PyPI
+IX1b	Static Analysis Warnings and Automatic Fixing: A Replication for C# Projects
+IX1b	Enterprise-Driven Open Source Software: A Case Study on Security Automation
+IX1b	Deep Learning-Based Malware Detection and Family Classification Using Byteplot Image Encoding
+IX1b	Mastering DevSecOps for Web Application Penetration Testing
+IX1b	Automated Code Review and Quality Assurance System Using Static Analysis and Complexity Evaluation in Flask-Based Web Application
+IX1b	PrivacyCAT: Privacy-Aware Code Analysis at Scale
+IX1b	Large Language Models Versus Static Code Analysis Tools: A Systematic Benchmark for Vulnerability Detection
+IX1b	Reducing Software Vulnerabilities Using Machine Learning Static Application Security Testing
+IX1b	AI-Augmented risk mitigation framework for legacy healthcare applications lacking SAST compatibility
+IX1b	They're not that hard to mitigate: What Cryptographic Library Developers Think About Timing Attacks
+IX2	Evaluating Static Security Gates and Learned Detectors on LLM-Generated Code in CI/CD Pipelines
+IX2	Adaptive Pipeline Stage Sequencing for Salesforce CI/CD Using Reinforcement Learning
+IX2	ARISE: Adaptive Reinforcement-Driven Intent-Synthesized Enforcement for Intelligent Security Gate Evolution in Kubernetes CI/CD Pipelines
+IX2	Integration Test CodeCoverage Report generator
+IX2	AI-Based Discovery of Silent Failures in Financial Software: Representation Learning for Semantic Data Integrity in CI Pipelines
+IX2	Efficient VLSI Architectures of LILLIPUT Block Cipher for Resource-constrained RFID Devices
+IX2	Deep Learning-Based Malware Detection and Family Classification Using Byteplot Image Encoding
+IX2	Towards Continuous Software Reliability Testing in DevOps
+IX2	Beyond the Gate: An Explainable, Retrieval-Grounded Generative AI Framework for Release Risk Scoring
+IX2	Dealing with SonarQube Cloud: Initial Results from a Mining Software Repository Study
+IX2	Self-Supervised and Topological Signal-Quality Assessment for Any PPG Device
+IX2	LLM-powered Smart Contract Vulnerability Detection with RAG-based Knowledge Base and Corrective Quality Gating
+IX2	Reference machine based energy-margin indicator for dynamic security assessment in multi-machine power systems
+IX2	Enhancing Rare Medical Image Datasets Using Deep Conditional Generative Networks
+SC1	Tri-Color Guard: Securing Large-Scale Network Infrastructures via Semantics-Enhanced Incremental Vulnerability Detection
+SC1	ETL-Compiler: Detecting Silent Semantic Defects in ETL Pipelines Before Execution
+SC1	Enhancing Code Quality with LLM in Software Static Analysis
+SC1	AI-Based Discovery of Silent Failures in Financial Software: Representation Learning for Semantic Data Integrity in CI Pipelines
+SC1	AI-Assisted Detection of Malicious Changes in Infrastructure-as-Code for Secure DevOps
+SC1	Machine Learning-Based Vulnerability Detection in Source Code and Its Integration into CI/CD Pipelines
+SC1	Benchmarking DevSecOps Pipelines: A Performance and Security Analysis of Laravel and CodeIgniter
+SC1	Integrating Self-Protection into DevSecOps Framework for Defense Against Threat
+SC1	From Heuristics to Intelligence: Evolving Black-Box Scanners for Modern Web Applications
+SC1	Evaluating C/C++ Vulnerability Detectability of Query-Based Static Application Security Testing Tools
+SC2	Qualifying AI software quality evaluators: a measurement systems analysis protocol for LLM code review and automated quality gates
+SC2	Integrated visual perception for green-pepper pre-harvest screening using instance segmentation and three-view 3D assessment
+SC2	Which quality gates actually improve agentic software maintenance? A model-in-the-loop gate-feedback study
+SC2	Configurable Industrial AI Agent Families: A Case Study of Manufacturing Root Cause Analysis Agents
+SC2	Janus: Coordinating Vulnerability Prevention and Exploit-Chain Mitigation for Containerized CI/CD Pipelines
+SC2	From Slides to Exams: A Multi-agent Human-AI System for Collaborative Assessment Design
+SC2	Real-Time Face-Based Attendance System with Adaptive Recognition and Temporal Stabilization on Edge Computing Devices
+SC2	Quality gate framework for auditing narrative rendering of evacuation simulation logs by multimodal retrieval augmented generation
+SC2	Silent-failure detection in RAG pipelines: A controlled fault-injection study of multi-layer quality gates
+SC2	QualiGuard: An AI-driven risk-based quality gate for defect prediction and code smell detection in DevOps pipelines
+SC2	Cost-sensitive security controls for continuous integration pipelines
+SC2	From DevOps to XOps: an agent-driven reference architecture for autonomous enterprise operations
+SC2	Operationalizing responsible AI through gated governance: a quality-centric framework for the software development lifecycle
+SC2	Agri-CPJ: A training-free explainable framework for agricultural pest diagnosis using Caption-Prompt-Judge and LLM-as-a-Judge
+SC2	Optimizing radiance field networks through structured layer fusion: theory and empirical evaluation for NeRF and CeRF inference
+SC2	Semantic Topology Graph-Based Integrity and Maturity Evaluation of Power Engineering Documents with Large Language Models
+SC2	A Nightly Feedback-Driven Strategy for Quality Control in Safety-Critical Software Development
+SC2	Quality-Gated CycleGAN with Frequency-Split Composition for Structure-Constrained Contrast-Like Enhancement of Non-DICOM Chest CT
+SC2	Governed Configuration for AI-Enabled Systems: Maintaining Tuned Variables in CI/CD
+SC2	uavews 0.1.0-Rehearsal: A Synthetic Multisource, Multimodal Spatiotemporal Dataset and Executable Validation Pipeline for Small-UAV Early Warning
+SC2	GADM-Oracle: A Domain-Adaptive Oracle for Detecting Data Bugs in Enterprise Data Stacks
+SC2	Automated Software Test Generation at Industry Scale Using a Multi-Agent Architecture and Workflow Integration
+SC2	A quality-gated hybrid Viola–Jones pipeline for efficient face detection under computational constraints
+SC2	BIM2BI: An ETL Architecture Based on openBIM Standards for Integrating BIM Data into Business Intelligence Environments
+SC2	Equitable Ranking in Heterogeneous Marketplace Ecosystems: A Foundation Model Framework for Quality-Aware Fairness
+SC2	Fuzzy Membership-Guided Adaptive Compression and Reinforcement-Ready Cloud Tier Assignment for Brain Tumour MRI Archival Systems
+SC2	Framework Evaluation for Energy-Efficient Resource Allocation in Industrial IoT Using Hybrid Swarm Optimization
+SC2	DQ-SAM: Data-Quality-Aware Optimization for Robust G. V. Black Class I-III Caries Classification on Clinical Intraoral Periapical Radiographs
+SC2	GAMED.AI: A Hierarchical Multi-Agent Framework for Automated Educational Game Generation
+SC2	MLOps 2.0: A Reference Architecture for CI/CD with Always-On Data Quality Gates
+SC2	An Industrial Evaluation of Automated CI/CD Pipeline Generation Framework
+SC2	DevOps and CI/CD Maturity in Large-Scale Organizations: A SonarQube and Jenkins Approach
+SC2	AI-Based Discovery of Silent Failures in Financial Software: Representation Learning for Semantic Data Integrity in CI Pipelines
+SC2	Tiny transformers: multimodal digital biometric authentication model using tiny enhanced dual transformers with quality-gated fusion network
+SC2	Adaptive Pipeline Stage Sequencing for Salesforce CI/CD Using Reinforcement Learning
+SC2	GRU-Based Pseudorange Error Modeling for LEO Satellites
+SC2	Evaluating Static Security Gates and Learned Detectors on LLM-Generated Code in CI/CD Pipelines
+SC2	InputGuard: Lightweight Input Validation Framework for Robust Edge AI Vision Pipelines - Evaluation in Mobile Thermal Imaging
+SC2	FuelAgent: A Multi-Agent LLM Framework for Automated Decision Making in the Refined Oil Market
+SC2	LLM-powered Smart Contract Vulnerability Detection with RAG-based Knowledge Base and Corrective Quality Gating
+SC2	Beyond Final Answers: CRYSTAL Benchmark for Transparent Multimodal Reasoning Evaluation
+SC2	Securing Containerised Applications Using Kubernetes-Based Orchestration in Software Development
+SC2	An Integrated Enterprise Framework for Governance Orchestration, CI/CD Automation, and Database Lifecycle Management
+SC2	SATHOS: Self-Adaptive Trust-Hierarchical Orchestration for Zero-Trust DevSecOps Pipelines
+SC2	Cost-Pragmatic Quality Gating and Selection-Fusion Multi-Model Combiners for BioASQ Phase A+/B
+SC2	Judge, Jury, and SFX-Maker: A Two-Step Pipeline for Generating and Evaluating Fighting Game Audio
+SC2	ADRAG: Avionics Diagnostic Retrieval-Augmented Generation by Fusing Hierarchical Semantic Trees and Knowledge Graphs
+SC2	Cloud-Edge Collaborative Architecture for Automated Wound Triage in Resource-Constrained Network Environments
+SC2	Teaching Feature-Based 2D-to-3D Reconstruction for Metaverse-Oriented Content Generation
+SC2	Implementation of DevSecOps practices with artificial intelligence to strengthen security and efficiency in software development in a software factory company
+SC2	A Real-Time Perception System for Negative-Obstacle Detection and Depth Quantification on Unpaved Roads
+SC2	RIPPLE: Differential Testing of Exact-Value Restoration Boundaries in Privacy-Preserving LLM Pipelines
+SC2	27th International Conference on Engineering Applications of Neural Networks, EANN 2026
+SC2	Mathematical Model of the Software Development Process with Hybrid Management Elements
+SC2	Bring Your Own Bug: Enabling User-Generated Content in Serious Games for Industrial Cybersecurity and AppSec Education
+SC2	Integration Test CodeCoverage Report generator
+SC2	Enhancing Rare Medical Image Datasets Using Deep Conditional Generative Networks
+SC2	Erosion of Soil, Schedule, and Property Negotiations-How All Were Mitigated for Austin Pipelines
+SC2	A Quality Gate Role in a Software Delivery Pipeline
+SC2	Software Product System Model: A Customer-Value Oriented, Adaptable, DevOps-Based Product Model
+SC2	Automated trainability evaluation for smart software functions
+SC2	Towards Continuous Software Reliability Testing in DevOps
+SC2	Continuous refactoring in CI: A preliminary study on the perceived advantages and barriers
+SC2	Integrating continuous security assessments in microservices and cloud native applications
+SC3	FaultRISC-V: Detecting Fault Injection Vulnerabilities in RISC-V Assembly
+SC3	Leveraging Open-Source Bitstream Documentation for FPGA Soft-Error Robustness Analysis
+SC3	Characterizing Soft-Error Resiliency in Arm's Ethos-U55 Embedded Machine Learning Accelerator
+SC3	Post-Radiation Fault Analysis of a High Reliability FPGA Linux SoC
+SC3	Adversarial Reachability for Program-level Security Analysis
+SC3	Proceedings - 2023 IEEE 34th International Symposium on Software Reliability Engineering Workshop, ISSREW 2023
+SC3	Bits, Flips and RISCs
+SC3	SCFI: State Machine Control-Flow Hardening Against Fault Attacks
+SC3	Combining static analysis error traces with dynamic symbolic execution (experience paper)
+SC3	Automatic Failure Modes and Effects Analysis of an Electronic Fuel Injection Model
+SC3	Automated Identification of Application-Dependent Safe Faults in Automotive Systems-on-a-Chips
+SC3	FIDGET: Deep Learning-Based Fault Injection Framework for Safety Analysis and Intelligent Generation of Labeled Training Data
+SC3	EISec: Exhaustive Information Flow Security of Hardware Intellectual Property Utilizing Symbolic Execution
+SC3	A common manipulation framework for transistor-level languages
+SC3	Continuous auditing and threat detection in multi-cloud infrastructure
+SC3	Chaos Duck: A Tool for Automatic IoT Software Fault-Tolerance Analysis
+SC3	How effective are smart contract analysis tools? evaluating smart contract static analysis tools using bug injection
+SC3	Error Modeling for Image Processing Filters accelerated onto SRAM-based FPGAs
+SC3	Introduction to Side Channel Attacks and Investigation of Power Analysis and Fault Injection Attack Techniques
+SC3	Combining Fault Analysis Technologies for ISO26262 Functional Safety Verification
+SC3	FaultSight: A fault analysis tool for HPC researchers
+SC3	Proceedings - 2018 14th European Dependable Computing Conference, EDCC 2018
+SC3	Modeling and analysis of single-event transient sensitivity of a 65 nm clock tree
+SC3	An Approach to Analyzing Erroneous Program Behavior Based on Exception Control Flow
+SC3	Proceedings - 2017 13th European Dependable Computing Conference, EDCC 2017
+SC4	SyzFSPattern: Static-Analysis-Based Seed Generation for Directed File System Fuzzing
+SC4	ETL-Compiler: Detecting Silent Semantic Defects in ETL Pipelines Before Execution
+SC4	ICodeReviewer: Improving Secure Code Review with Mixture of Prompts
+SC4	Fuzzing API Error Handling Behaviors using Coverage Guided Fault Injection
+SC4	Efficient static checking of library updates
+GS1	DevSecOps-driven security controls for ERP release pipelines
+GS1	Cyber security of OT networks: A tutorial, survey of attacks and overview of current state of defense tools, protocols, & challenges
+GS1	Embedded DevOps: A survey on the application of DevOps practices in embedded software and firmware development
+GS1	EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability
+GS1	Automated Testing and Quality Assurance Integration in Modern Cloud-Based Software Release Pipelines
+GS1	Application of Agentic AI and Large Language Models in Industrial Requirements Engineering
+GS1	Hardware reverse engineering and its implications for hardware protections and hardware trojans
+GS1	Busted!!! microarchitectural side-channel attacks on the MCU bus interconnect
+GS1	Evaluating Presence and Quality of Security Defenses in Embedded Toolchains
+GS2	Tools for dynamic security analysis of web applications
+GS2	Nástroje pro dynamickou bezpečnostní analýzu webových aplikací
+GS3	On the illusion of success: An empirical study of build reruns and silent failures in industrial CI
+GS3	Intelligent detection and diagnosis of anomalies in software delivery pipelines
+GS3	Safety drift in human-centered coding agents: suppression vs. representation shaping after benign adaptation
+GS3	When Passing Tests Hides Vulnerabilities: An Empirical Study of Silent Failures in Agentic Systems
+GS3	Studying CI Quality in GitHub Actions Workflows: Structure, Complexity, and Compliance With LLM-Assisted Auditing
+GS3	Bridging the Gap Between Perceived and Actual Accessibility in Front-End Frameworks
+GS3	Llm-driven sast-genius: A hybrid static analysis framework for comprehensive and actionable security
+GS3	Adversarial testing of automated program repair agents for security vulnerabilities
+GS3	AgentTrust: Runtime safety evaluation and interception for AI agent tool use
+GS3	Operationalizing AI in game development: MLOps infrastructure patterns and frontline insights
+GS3	quantum-safe: Bridging the Post-Quantum Production Gap with a Hybrid-by-Default Python Cryptography Library
+GS3	Understanding Bugs in Quantum Simulators: An Empirical Study
+GS3	False Friends in the Shell: Unveiling the Emoticon Semantic Confusion in Large Language Models
+GS3	Transformation of Vulnerability Management through Artificial Intelligence: An Overview of Generative and Learning Models
+GS3	Runtime Security in Containerized Environments: Architectural Shifts and Enforcement Paradigms
+GS3	Zero-Knowledge VMs: Security and Usability in Practice
+GS3	A Hybrid Software Protection Framework Against Reverse Engineering Using AST Obfuscation and Runtime Code Encryption
+GS3	GenerativeCI: Automating Github Actions Workflow Generation using Large Language Models
+GS3	CIGMA: An Evidence-Grounded Cryptographic Inventory Graph for Reproducible Post-Quantum Migration Prioritization
+GS3	Addressing Inconsistencies Across Software Environments
+GS3	Predictive Analytics with Python
+GS3	Detection and localization of bad randomness vulnerabilities in Ethereum smart contracts
+GS3	Agent harness for large language model agents: A survey
+GS3	Improving the robustness and efficiency of continuous integration and deployment
+GS3	AI Harness Engineering for Cybersecurity: A Reference Architecture and Development Methodology
+GS3	Harmless Yet Harmful: Neutral Prompting Attacks for Stealthy Hallucination Steering in Agent Skills
+GS3	AACR-Bench: Evaluating Automatic Code Review with Holistic Repository-Level Context
+GS3	Orchestrating Multiple AI Agents: Team Coordination
+GS4	Designing a Centralized Scan Factory for Enterprise-scale Static Code Scanning
+GS5	A Unified Correlation Framework for Multi-Layer Security in CI/CD Pipelines Using Context Graph Modeling
+GS5	Reliability and Accuracy of AI-Generated Code in Software Engineering: A Review of Failure Modes and a Layered Validation Framework
+AC2	GADM-Oracle: A Domain-Adaptive Oracle for Detecting Data Bugs in Enterprise Data Stacks
+AC2	SupportAI: A Multimodal AI Platform for Clinical Decision Support
