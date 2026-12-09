@@ -71,7 +71,7 @@ def figure2(metrics, out):
         xs, ys = [], []
         for j, a in enumerate(arms):
             if a in per:
-                xs.append(j + (i - 1) * (bw + gap)); ys.append(100 * per[a]["SPR_cells"]["rate"])
+                xs.append(j + (i - 1) * (bw + gap)); spr = per[a]["SPR_cells"]; ys.append(100 * spr["k"] / spr["n"])  # from counts: the stored rate is rounded
         ax.bar(xs, ys, width=bw, color=color, label=label, zorder=3)
         for x, y in zip(xs, ys):
             ax.text(x, y + 1.2, f"{y:.1f}" if y else "0", ha="center", va="bottom", fontsize=7.5, color=INK)
