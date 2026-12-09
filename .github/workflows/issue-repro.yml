@@ -1,0 +1,54 @@
+# Checks the two maintainer-issue reproductions exactly as drafted. Runs only on this branch.
+name: issue-repro
+on:
+  push:
+    branches: [semester8-issue-repro]
+permissions:
+  contents: read
+jobs:
+  repro:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - name: Install
+        run: python -m pip install --quiet semgrep==1.180.0 pip-audit==2.10.1
+      - name: Semgrep reproduction
+        run: |
+          set +e
+          mkdir -p sg/t && cd sg/t
+          printf 'def run(x):\n    return eval(x)\n' > control.py
+          printf 'def run(x):\n    return eval(x)\n\ndef broken(:\n    pass\n' > eval_before_error.py
+          printf 'def broken(:\n    pass\n\ndef run(x):\n    return eval(x)\n' > eval_after_error.py
+          printf 'def run(x:\n    return eval(x)\n' > eval_inside_broken_function.py
+          printf "s = 'unterminated\n\ndef run(x):\n    return eval(x)\n" > eval_after_unclosed_string.py
+          printf 'def run(x):\n  y = 1\n    return eval(x)\n' > eval_after_bad_indent.py
+          cat > ../rules.yml <<'EOF'
+          rules:
+            - id: eval-call
+              pattern: eval($X)
+              message: eval
+              languages: [python]
+              severity: ERROR
+          EOF
+          semgrep scan --config ../rules.yml --json --metrics=off . > ../default.json; echo "default exit $?"
+          semgrep scan --config ../rules.yml --json --metrics=off --strict . > ../strict.json; echo "strict exit $?"
+          python3 - <<'PY'
+          import json
+          for k in ("default","strict"):
+              d=json.load(open(f"../{k}.json"))
+              print(k,"findings:",sorted(r["path"] for r in d["results"]))
+              print(k,"errors:",[(e.get("path"),e["type"][0] if isinstance(e["type"],list) else e["type"]) for e in d["errors"]])
+          PY
+      - name: pip-audit reproduction (flasky)
+        run: |
+          set +e
+          git clone -q https://github.com/miguelgrinberg/flasky fl && cd fl && git checkout -q 3beedd640b9146b0bd65c8c2ecf402b01798bc33
+          cat requirements.txt
+          for args in "-r requirements.txt --no-deps --disable-pip" "-r requirements.txt --no-deps --disable-pip --strict" "-r requirements/heroku.txt --no-deps --disable-pip"; do
+            pip-audit $args --format json -o out.json 2> err.txt; ec=$?
+            python3 -c "import json;d=json.load(open('out.json'));print('$args','| exit',$ec,'| deps',len(d['dependencies']),'| with vulns',sum(1 for x in d['dependencies'] if x.get('vulns')),'| vulns',sum(len(x.get('vulns',[])) for x in d['dependencies']))"
+            tail -1 err.txt
+          done
