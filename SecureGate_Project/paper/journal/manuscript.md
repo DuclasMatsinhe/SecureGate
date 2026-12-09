@@ -299,7 +299,7 @@ Next, we will extend SecureGate to other ecosystems (JavaScript, containers) and
 
 **Corresponding author.** {{CORRESPONDING_AUTHOR_NAME_AND_EMAIL}}
 
-**ORCID.** Duclas Argentina Francisco Matsinhe: {{ORCID_DUCLAS}}; Dharmendrasinh Zala: 0000-0002-6247-9091.
+**ORCID.** Duclas Argentina Francisco Matsinhe: 0009-0005-2339-7148; Dharmendrasinh Zala: 0000-0002-6247-9091.
 
 ## References
 
