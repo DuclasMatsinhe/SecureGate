@@ -1,4 +1,4 @@
-# Evidence-Aware Security Gating for CI/CD Pipelines: Detecting Silent Passes When SAST, SCA and Secret Scanners Fail in GitHub Actions
+# Evidence-Aware Security Gating for CI/CD Pipelines: Detecting Silent Passes When SAST, SCA and Secret Scanners Fail — A Study of Python Projects on GitHub Actions
 
 **Duclas Argentina Francisco Matsinhe** and Dr. **Dharmendrasinh Zala**
 
