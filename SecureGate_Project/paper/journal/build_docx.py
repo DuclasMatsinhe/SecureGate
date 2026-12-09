@@ -56,7 +56,7 @@ def fld(par, instr):
             it = OxmlElement('w:instrText'); it.set(qn('xml:space'), 'preserve'); it.text = f' {txt} '; r._element.append(it)
 
 hp = sec.header.paragraphs[0]; hp.text = ''
-hr = hp.add_run('Evidence-Aware Security Gating for CI/CD Pipelines'); set_font(hr, 10); hr.italic = True
+hr = hp.add_run(sys.argv[3] if len(sys.argv) > 3 else 'Evidence-Aware Security Gating for CI/CD Pipelines'); set_font(hr, 10); hr.italic = True
 hp.alignment = WD_ALIGN_PARAGRAPH.RIGHT
 fp = sec.footer.paragraphs[0]; fp.text = ''; fp.alignment = WD_ALIGN_PARAGRAPH.CENTER
 fld(fp, 'PAGE')
