@@ -12,7 +12,7 @@ We study security gates for Python projects on GitHub Actions that decide whethe
 
 ## 1 Introduction
 
-A security gate is only as trustworthy as the evidence it reads. DevSecOps guidance recommends running SAST, SCA and secret detection inside CI/CD pipelines and enforcing a policy on their results [1]. The gate that enforces this policy usually reads two things: each scanner's exit code and, sometimes, its report. Both can mislead. A scanner that crashed, timed out, scanned no files or wrote an empty report can look exactly like a scanner that found nothing.
+A security gate is only as trustworthy as the evidence it reads. DevSecOps guidance recommends running SAST, SCA and secret detection inside CI/CD pipelines and enforcing a policy on their results [1]. The gate that enforces this policy usually reads two things: each scanner's exit code and, sometimes, its report. Both can mislead. When a scanner times out, scans no files, or writes an empty report, it can appear as if it found nothing.
 
 From the viewpoint of software quality, a security gate is a verifier. Like a test oracle, it decides whether observed results are acceptable [2], and like a test suite, its verdict means only as much as the evidence behind it [3]. We call a run a *silent pass* when the gate returns PASS although at least one required scanner did not produce valid evidence of a complete analysis: it did not run, ran but wrote no well-formed report, wrote a report that contradicts its exit code, or did not cover all of its input. A silent pass is a defect in the verification process, not in the code under review. Like a flaky test, whose outcome can change without any change to the code [4], [5], it makes a CI verdict depend on something other than the code being checked. This paper measures how often such defects occur and how far validating the evidence prevents them.
 
@@ -33,7 +33,7 @@ We make four contributions:
 - **An evaluation in two parts.** A verification of the design against a catalogue of ten fault classes (F1–F10) realised for Semgrep, pip-audit and Gitleaks, with expected outcomes recorded in a hashed protocol before the final run (one of them, for a Semgrep syntax error, after a pilot had shown the behaviour); a comparison with a hardened exit-code baseline that enables the scanners' own strict options; and three tests on evidence we did not design: a pre-registered transfer to eight unseen public projects, the public p/python rule pack on 13 real projects, and 1,560 random corruptions of real scanner reports.
 - **A replication package:** the gate, harnesses, recorded scanner outputs, per-run manifests and CI workflows with pinned versions.
 
-Section 2 reviews related work. Section 3 describes SecureGate. Section 4 gives the experimental method and Section 5 the results. Section 6 discusses them, Section 7 covers threats to validity, ethics and sustainability, and Section 8 concludes.
+Section 2 reviews related work. Section 3 describes SecureGate. Section 4 gives the experimental method and Section 5 the results. Section 6 discusses them, Section 7 examines threats to validity, ethics, and sustainability, and Section 8 provides the conclusion.
 
 ## 2 Related work
 
@@ -41,7 +41,7 @@ Prior work has integrated scanners into pipelines and measured scanner accuracy,
 
 ### 2.1 Scanner output as evidence
 
-Scanners signal their result in two ways. The exit code is coarse and tool-specific: Semgrep exits 0 even when it has findings unless it runs with `--error` [18] or as `semgrep ci` [11]; Gitleaks uses exit code 1 both for leaks and for errors [19]; and pip-audit documents exit code 1 only for vulnerabilities, with dependency-collection failures failing the audit only under `--strict` [20], although in our runs it also exited 1 when dependency resolution failed (EXP-00, EXP-08). Reports carry more: Semgrep's JSON lists scanned and skipped paths and errors, pip-audit's lists every audited dependency with any skip reason, and Gitleaks logs how many commits it scanned. The SARIF 2.1.0 standard gives each run an array of `invocations` objects, each with an `executionSuccessful` flag and `toolExecutionNotifications`, and an informative appendix describes how a consumer can detect an incomplete result set [21]. The information a gate needs often exists; the question is whether gates read it.
+Scanners show their result in two ways. The exit code is coarse and tool-specific: Semgrep exits 0 even when it has findings unless it runs with `--error` [18] or as `semgrep ci` [11]; Gitleaks uses exit code 1 both for leaks and for errors [19]; and pip-audit documents exit code 1 only for vulnerabilities, with dependency-collection failures failing the audit only under `--strict` [20], although in our runs it also exited 1 when dependency resolution failed (EXP-00, EXP-08). Reports provide more: Semgrep's JSON provides scanned and skipped paths and errors, pip-audit's provides every audited dependency with any skip reason, and Gitleaks logs provide how many commits it scanned. The SARIF 2.1.0 standard gives each run an array of `invocations` objects, each with an `executionSuccessful` flag and `toolExecutionNotifications`, and an informative appendix describes how a consumer can detect an incomplete result set [21]. The reports often provide the information the gate needs; the question is whether gates read it.
 
 ### 2.2 Security gates in CI/CD pipelines
 
@@ -94,7 +94,7 @@ SecureGate treats each scanner's output as evidence that must be validated befor
 
 A TOML file sets the strategy, the blocking severity threshold (per scanner if needed), which scanners are required, per-scanner timeouts, pinned rule sources and expiring suppressions. It is validated strictly; an invalid policy stops the run with exit code 3. Its canonical SHA-256 is recorded in every manifest.
 
-Each scanner runs as an argument list (never through a shell) with its policy timeout; on timeout the whole process group is killed. Raw reports go to a fresh folder per run, so a report left by an earlier run can never be read as current evidence.
+SecureGate starts each scanner directly, not through a shell, and stops it after the time limit set in the policy. When it stops a scanner, it also stops every process that scanner started. Raw reports go to a fresh folder per run, so a report left by an earlier run can never be read as current evidence.
 
 One adapter per scanner knows its success exit codes, report location, report schema, how its exit code relates to its findings, and how it reports coverage. Validation assigns the first failing category of the taxonomy in Table 2, or VALID. Semgrep skips caused by analysis failures count as partial coverage; deliberate skips (ignore files, other languages) do not. Gitleaks coverage is read from its log (commits scanned, "not a git repository").
 
@@ -128,7 +128,7 @@ The strategy decides which checks run and what invalid evidence becomes (Table 3
 | S3 | same checks as S2 | INCOMPLETE |
 | S3P | S3 + independent CPython parse check of the files Semgrep lists as scanned | INCOMPLETE |
 
-Valid evidence with a finding at or above the threshold gives BLOCK. Under S3, any required scanner with invalid evidence gives INCOMPLETE; findings from valid scanners are still listed as blocking reasons, and findings parsed from invalid evidence are kept but marked. A run with a confirmed finding from a valid scanner always fails the job, even when the policy relaxes INCOMPLETE to a warning. The verdict is a deterministic function of the evidence and the policy, which the test suite checks; pip-audit's live advisory data make the evidence itself depend on the date. Exit codes are 0 (PASS), 1 (BLOCK), 2 (INCOMPLETE) and 3 (invalid policy); in CI the exit code alone decides whether the job, and therefore the Docker build, continues.
+If a scanner ran correctly and reported a finding at or above the threshold, the verdict is BLOCK. Under strategy S3, if any required scanner failed validation, the verdict is INCOMPLETE. Findings from scanners that did work still appear as reasons to block, and any findings recovered from a failed scanner's output are kept but labelled as untrusted. Even if the policy turns INCOMPLETE into a warning, a confirmed finding from a scanner that worked still fails the job. The verdict is a deterministic function of the evidence and the policy, which the test suite checks; pip-audit's live advisory data make the evidence itself depend on the date. Exit codes are 0 (PASS), 1 (BLOCK), 2 (INCOMPLETE) and 3 (invalid policy); in CI the exit code alone decides whether the job, and therefore the Docker build, continues.
 
 Formally, let $S$ be the set of enabled scanners and $R \subseteq S$ the required ones. For each scanner $i$, $e_i$ is its evidence category (VALID or one of the failure categories in Table 2), $F_i$ its findings and $\tau_i$ its blocking threshold. The blocking findings and the required scanners with invalid evidence are
 
@@ -179,11 +179,11 @@ Semgrep 1.180.0 (SAST), pip-audit 2.10.1 (SCA) and Gitleaks 8.30.1 (secrets, rel
 
 ### 4.3 Preliminary study (EXP-00)
 
-Before the experiment we ran the real tools on 26 controlled cases (10 controls and 16 failure cases) to ground the fault catalogue in observed behaviour. Three findings shaped the design: Gitleaks run on a folder that is not a git repository exited 0 with an empty report (a real silent pass); pip-audit and Gitleaks (with default settings) use exit code 1 both for findings and for crashes; and Semgrep reported no error for a Python file with a syntax error.
+Before the main experiments, we ran the three scanners on 26 prepared cases: 10 where the correct result was known and 16 designed to make a tool fail. We used what we observed to build the fault catalogue. Three observations affected the design. First, Gitleaks returned exit code 0 and an empty report when the target folder was not a git repository, so it reported success without scanning anything. Second, with default settings, pip-audit and Gitleaks returned exit code 1 both when they found a problem and when they crashed. Third, Semgrep did not report any error for a Python file that contained a syntax error.
 
 ### 4.4 Fault model and evaluation levels
 
-Table 5 lists the ten fault classes and the category the gate is expected to assign, recorded before the final run.
+Table 5 contains the ten fault classes and the category the gate is expected to assign to them, recorded before the final run.
 
 *Table 5. Fault classes and expected evidence category.*
 
