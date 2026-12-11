@@ -23,11 +23,11 @@ A{\"i}dasso, H.%
 \newblock
 \APACrefYearMonthDay{2025}{}{}.
 \newblock
-\APACrefbtitle {On the Illusion of Success: An Empirical Study of Build Reruns
+\APACrefbtitle {On the Illusion of Success: An Empirical Study of Job Reruns
   and Silent Failures in Industrial {CI}.} {On the illusion of success: An
-  empirical study of build reruns and silent failures in industrial {CI}.}
+  empirical study of job reruns and silent failures in industrial {CI}.}
 \newblock
-\APAChowpublished {arXiv preprint arXiv:2509.14347}.
+\APAChowpublished {arXiv preprint arXiv:2509.14347 (v2, October 2026)}.
 \newblock
 \APACrefnote{\url{https://doi.org/10.48550/arXiv.2509.14347}}
 \PrintBackRefs{\CurrentBib}
