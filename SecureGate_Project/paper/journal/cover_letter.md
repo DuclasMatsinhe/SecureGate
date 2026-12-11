@@ -1,6 +1,6 @@
 # Cover letter
 
-Duclas Argentina Francisco Matsinhe and Dharmendrasinh Zala\
+Dharmendrasinh Zala and Duclas Argentina Francisco Matsinhe\
 Department of ICT, Faculty of Engineering and Technology, Marwadi University, Rajkot, Gujarat, India
 
 9 December 2026
@@ -9,7 +9,7 @@ To the Editor-in-Chief, Software Quality Journal
 
 Dear Editor,
 
-We submit the manuscript "Evidence-Aware Security Gating for CI/CD Pipelines: Detecting Silent Passes When SAST, SCA and Secret Scanners Fail — A Study of Python Projects on GitHub Actions" for consideration as a research article in Software Quality Journal.
+We submit the manuscript "Evidence-aware security gating for CI/CD pipelines: detecting silent passes when SAST, SCA and secret scanners fail — a study of Python projects on GitHub Actions" for consideration as a research article in Software Quality Journal.
 
 **Problem.** Security gates in CI/CD pipelines decide whether a change may proceed based on what static analysis, dependency and secret scanners report. When a scanner crashes, times out, writes no report or covers only part of the code, many gates still see a zero exit code and let the change through. We call this a silent pass. The gate's verdict looks like verification evidence, but the evidence was never produced.
 
@@ -17,7 +17,7 @@ We submit the manuscript "Evidence-Aware Security Gating for CI/CD Pipelines: De
 
 **Fit to SQJ.** The paper treats a security gate as a verifier whose own verdict needs verifying. It draws on test-oracle, test-adequacy and flaky-test research, and on fault injection, and it cites earlier SQJ work on CI quality and static analysis rules. We think it fits the journal's interest in software verification, testing and quality assurance in practice.
 
-**Reuse of material.** The manuscript has not been published and is not under consideration elsewhere. It builds on the first author's B.Tech project (Marwadi University, subject 01CT3801), supervised by the second author. The same authors have a separate conference paper in preparation, "Do Security Scanners Report Their Own Failures? An Empirical Study of Silent Coverage Loss in SAST, SCA and Secret Scanners", which measures whether seven scanners report their own failures (EXP-07). That study is not reported in this manuscript, and this manuscript's experiments are not reported there. [CONFIRM: the conference paper's status and venue, that the two papers share no text, and whether the project report is public.] The research data and software are archived on Zenodo, as listed below.
+**Reuse of material.** The manuscript has not been published and is not under consideration elsewhere. It builds on the B.Tech project of Duclas Argentina Francisco Matsinhe (Marwadi University, subject 01CT3801), supervised by Dharmendrasinh Zala. The same authors have a separate conference paper in preparation, "Do Security Scanners Report Their Own Failures? An Empirical Study of Silent Coverage Loss in SAST, SCA and Secret Scanners", which measures whether seven scanners report their own failures (EXP-07). That study is not reported in this manuscript, and this manuscript's experiments are not reported there. [CONFIRM: the conference paper's status and venue, that the two papers share no text, and whether the project report is public.] The research data and software are archived on Zenodo, as listed below.
 
 **Replication package.** All code, frozen protocols, run manifests, scanner outputs and per-run results are public:
 

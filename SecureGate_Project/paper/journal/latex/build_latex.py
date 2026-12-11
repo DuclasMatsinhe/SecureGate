@@ -14,8 +14,8 @@ num2key = json.load(open(mapfile))
 title = re.search(r'^# (.+)$', md, re.M).group(1).strip()
 abstract = md.split('## Abstract\n\n', 1)[1].split('\n', 1)[0].strip()
 keywords = re.search(r'^\*\*Keywords:\*\* (.+)$', md, re.M).group(1).strip()
-body = md[md.index('## 1 Introduction'):md.index('## Statements and Declarations')]
-decl = md[md.index('## Statements and Declarations'):md.index('\n## References')]
+body = md[md.index('## 1 Introduction'):md.index('## Declarations')]
+decl = md[md.index('## Declarations'):md.index('\n## References')]
 
 def para(label):
     m = re.search(r'^\*\*' + re.escape(label) + r'[^*]*\*\* (.+)$', decl, re.M)
@@ -23,13 +23,16 @@ def para(label):
 
 funding = para('Funding.')
 competing = para('Competing interests.')
-ethics = para('Ethics approval.')
-data = para('Data, material and code availability.')
+ethics = para('Ethics approval and consent to participate.')
+data = para('Data availability.')
+code = para('Code availability.')
+ai_use = para('Use of generative AI.')
 contrib = para('Author contributions (CRediT).')
 
 # ---- body transformations (markdown level) ---------------------------------------------------
 # section headings: drop the manual numbers, LaTeX numbers them
 body = re.sub(r'^## \d+ (.+)$', lambda m: '# ' + m.group(1), body, flags=re.M)
+body = re.sub(r'^### \d+\.\d+ (.+)$', lambda m: '## ' + m.group(1), body, flags=re.M)
 
 # citations: [1], [2] or [1], [2], [3] -> \citep{...}
 def cites(m):
@@ -168,11 +171,11 @@ doc = r"""%% SecureGate manuscript for Software Quality Journal (Springer Nature
 
 \begin{document}
 
-\title[Evidence-Aware Security Gating for CI/CD Pipelines]{""" + tex(title) + r"""}
-
-\author[1]{\fnm{Duclas Argentina Francisco} \sur{Matsinhe}}
+\title[Evidence-aware security gating for CI/CD pipelines]{""" + tex(title) + r"""}
 
 \author*[1]{\fnm{Dharmendrasinh} \sur{Zala}}\email{dharmendrasinh.zala@marwadieducation.edu.in}
+
+\author[1]{\fnm{Duclas Argentina Francisco} \sur{Matsinhe}}
 
 \affil*[1]{\orgdiv{Department of Information and Communication Technology, Faculty of Engineering and Technology}, \orgname{Marwadi University}, \orgaddress{\city{Rajkot}, \state{Gujarat}, \country{India}}}
 
@@ -196,11 +199,15 @@ doc = r"""%% SecureGate manuscript for Software Quality Journal (Springer Nature
 
 \bmhead{Consent for publication} Not applicable.
 
-\bmhead{Data, material and code availability} """ + data_text + r"""
-
 \bmhead{Author contributions} """ + tex(contrib) + r"""
 
-\bmhead{ORCID} Duclas Argentina Francisco Matsinhe: 0009-0005-2339-7148; Dharmendrasinh Zala: 0000-0002-6247-9091.
+\bmhead{Use of generative AI} """ + tex(ai_use) + r"""
+
+\bmhead{Data availability} """ + tex(data) + r"""
+
+\bmhead{Code availability} """ + tex(code) + r"""
+
+\bmhead{ORCID} Dharmendrasinh Zala: 0000-0002-6247-9091; Duclas Argentina Francisco Matsinhe: 0009-0005-2339-7148.
 
 \bibliography{refs}
 
