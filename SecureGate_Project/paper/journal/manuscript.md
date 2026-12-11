@@ -401,7 +401,7 @@ Next, we will extend SecureGate to other ecosystems (JavaScript, containers) and
 
 [8] L. Zhao et al., "Software Composition Analysis for Vulnerability Detection: An Empirical Study on Java Projects," in *Proc. ESEC/FSE '23*, San Francisco, CA, USA, Dec. 2023, pp. 960–972, doi: 10.1145/3611643.3616299.
 
-[9] F. Hashmat, Z. A. Aljaali, M. Shen, and A. Machiry, "Insights from Running 24 Static Analysis Tools on Open Source Software Repositories," in *Information Systems Security (ICISS 2024)*, Jaipur, India, Dec. 2024, Lecture Notes in Computer Science, vol. 15416. Springer, 2024, pp. 225–245, doi: 10.1007/978-3-031-80020-7_13.
+[9] F. Hashmat, Z. A. Aljaali, M. Shen, and A. Machiry, "Insights from Running 24 Static Analysis Tools on Open Source Software Repositories," in *Information Systems Security (ICISS 2024)*, Jaipur, India, Dec. 2024, Lecture Notes in Computer Science, vol. 15416. Springer, 2025, pp. 225–245, doi: 10.1007/978-3-031-80020-7_13.
 
 [10] GitLab, "Security gap: failed dependency scanner with allow_failure:true bypasses approval policy," gitlab-org/gitlab issue #604648, last edited Sep. 1, 2026. Accessed: Nov. 2026. [Online]. Available: https://gitlab.com/gitlab-org/gitlab/-/issues/604648
 

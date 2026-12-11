@@ -425,7 +425,7 @@ Hashmat%
 }{%
 Hashmat%
 \ \protect \BOthers {.}}{%
-{\protect \APACyear {2024}}%
+{\protect \APACyear {2025}}%
 }]{%
 hashmat2024insights}
 \APACinsertmetastar {%
@@ -438,7 +438,7 @@ Hashmat, F.%
 \end{APACrefauthors}%
 \unskip\
 \newblock
-\APACrefYearMonthDay{2024}{}{}.
+\APACrefYearMonthDay{2025}{}{}.
 \newblock
 {\BBOQ}\APACrefatitle {Insights from Running 24 Static Analysis Tools on Open
   Source Software Repositories} {Insights from running 24 static analysis tools
