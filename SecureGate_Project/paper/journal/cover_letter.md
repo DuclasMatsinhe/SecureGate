@@ -28,7 +28,7 @@ We submit the manuscript "Evidence-aware security gating for CI/CD pipelines: de
 
 Each experiment folder has a README that explains how to reproduce its numbers.
 
-**Responsible disclosure.** The two scanner behaviours were [CONFIRM after posting: reported to the pip-audit and Semgrep maintainers on DATE, issue links].
+**Responsible disclosure.** The two scanner behaviours (an unreported Semgrep parse failure and a pip-audit audit of zero dependencies) will be reported to the Semgrep and pip-audit maintainers before publication, as stated in Section 7. [If already reported before submission: replace with the date and issue links.]
 
 The authors declare no competing interests and received no specific funding for this work. Both authors approved the submission.
 
