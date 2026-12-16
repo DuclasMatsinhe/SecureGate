@@ -3,7 +3,7 @@
 Dharmendrasinh Zala and Duclas Argentina Francisco Matsinhe\
 Department of ICT, Faculty of Engineering and Technology, Marwadi University, Rajkot, Gujarat, India
 
-9 December 2026
+16 December 2026
 
 To the Editor-in-Chief, Software Quality Journal
 
@@ -17,7 +17,7 @@ We submit the manuscript "Evidence-aware security gating for CI/CD pipelines: de
 
 **Fit to SQJ.** The paper treats a security gate as a verifier whose own verdict needs verifying. It draws on test-oracle, test-adequacy and flaky-test research, and on fault injection, and it cites earlier SQJ work on CI quality and static analysis rules. We think it fits the journal's interest in software verification, testing and quality assurance in practice.
 
-**Reuse of material.** The manuscript has not been published and is not under consideration elsewhere. It builds on the B.Tech project of Duclas Argentina Francisco Matsinhe (Marwadi University, subject 01CT3801), supervised by Dharmendrasinh Zala. The same authors have a separate conference paper in preparation, "Do Security Scanners Report Their Own Failures? An Empirical Study of Silent Coverage Loss in SAST, SCA and Secret Scanners", which measures whether seven scanners report their own failures (EXP-07). That study is not reported in this manuscript, and this manuscript's experiments are not reported there. [CONFIRM: the conference paper's status and venue, that the two papers share no text, and whether the project report is public.] The research data and software are archived on Zenodo, as listed below.
+**Reuse of material.** The manuscript has not been published and is not under consideration elsewhere. It builds on the B.Tech project of Duclas Argentina Francisco Matsinhe (Marwadi University, subject 01CT3801), supervised by Dharmendrasinh Zala. The research data and software are archived on Zenodo, as listed below.
 
 **Replication package.** All code, frozen protocols, run manifests, scanner outputs and per-run results are public:
 
@@ -28,7 +28,7 @@ We submit the manuscript "Evidence-aware security gating for CI/CD pipelines: de
 
 Each experiment folder has a README that explains how to reproduce its numbers.
 
-**Responsible disclosure.** The two scanner behaviours (an unreported Semgrep parse failure and a pip-audit audit of zero dependencies) will be reported to the Semgrep and pip-audit maintainers before publication, as stated in Section 7. [If already reported before submission: replace with the date and issue links.]
+**Responsible disclosure.** The two scanner behaviours (an unreported Semgrep parse failure and a pip-audit audit of zero dependencies) will be reported to the Semgrep and pip-audit maintainers before publication, as stated in Section 7.
 
 The authors declare no competing interests and received no specific funding for this work. Both authors approved the submission.
 
@@ -46,14 +46,16 @@ ORCID 0009-0005-2339-7148
 
 # Suggested reviewers
 
-None of the people below has collaborated with either author, belongs to Marwadi University, or was contacted about this work. Several wrote papers that the manuscript cites, which is not a conflict, but please confirm that neither author knows them personally. Affiliations were checked against public pages on 9 December 2026.
+None of the people below has collaborated with either author, belongs to Marwadi University, or was contacted about this work. Several wrote papers that the manuscript cites, which is not a conflict; neither author knows any of them personally. Affiliations and contacts were checked against public institutional pages on 16 December 2026.
 
 | Name | Institution, country | Contact or record | Expertise relevant to the paper |
 |---|---|---|---|
-| Dr. Fiorella Zampetti | University of Sannio, Italy | https://conf.researchr.org/profile/fiorellazampetti | Continuous integration bad practices, static analysis tools in CI |
+| Dr. Fiorella Zampetti | University of Sannio, Italy | iris.unisannio.it/cris/rp/rp00480 | Continuous integration bad practices, static analysis tools in CI |
 | Dr. Dusica Marijan | Simula Research Laboratory, Norway | dusica@simula.no | Testing in continuous integration, test prioritisation |
 | Prof. Phil McMinn | University of Sheffield, United Kingdom | p.mcminn@sheffield.ac.uk | Test oracles, flaky tests, mutation analysis |
 | Prof. Alexander Pretschner | Technical University of Munich, Germany | alexander.pretschner@tum.de | Software testing and information security; static analyser evaluation |
-| Prof. Santiago Torres-Arias | Purdue University, United States | Purdue ECE faculty page [CONFIRM e-mail] | Software supply chain security, in-toto, CI/CD security guidance |
+| Dr. Santiago Torres-Arias | Purdue University, United States | santiagotorres@purdue.edu | Software supply chain security, in-toto, CI/CD security guidance |
+
+Note: no public institutional e-mail was found for Dr. Zampetti; the link given is her institutional profile and publication record at the University of Sannio.
 
 Note: Thomas Durieux (restarted and flaky CI builds) was considered but left out, because he now works at Endor Labs, a company that sells dependency-scanning tools.
